@@ -116,4 +116,4 @@ if __name__ == "__main__":
     logical_columns = ["parser_pass", "bechdeltest_dubious", "early_draft"]
     bechdel_screenplays.astype({column: "string" for column in logical_columns}).replace(
         {"True": "TRUE", "False": "FALSE"}
-    ).to_csv("bechdel_screenplays.csv", index=False, lineterminator="\n")
+    ).to_csv("bechdel_screenplays.csv", index=False, na_rep="NA", lineterminator="\n")
