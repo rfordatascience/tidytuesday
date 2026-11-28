@@ -1,0 +1,24 @@
+title: "the Bechdel test, computed from 3,711 movie scripts"
+article:
+  title: "I ran 3,711 movie scripts through the Bechdel test. Fans' favorite movies fail it. Critics' don't."
+  url: "https://www.joekarlsson.com/blog/bechdel-test-movie-scripts/"
+data_source:
+  title: "Bechdel Script Test"
+  url: "https://github.com/JoeKarlsson/bechdel-test"
+images:
+- file: "bechdel_by_decade.png"
+  alt: >
+    Line chart titled "Bechdel test pass rates and women's share of dialogue in
+    3,475 screenplays from 1970 to 2026, by release decade". All three lines
+    rise. The pass rate by the parser's verdict goes from 46% in the 1970s to
+    57%, 59%, 62% and 66%, then 76% in the 2020s. The pass rate by
+    bechdeltest.com readers, among the films they rated, runs about 10 points
+    lower: 36%, 45%, 49%, 50%, 59% and 63%. Women's share of the words in the
+    median script sits near a quarter from the 1980s through the 2000s (25%,
+    24%, 24%) after 19% in the 1970s, then climbs to 28% in the 2010s and 37%
+    in the 2020s.
+credit:
+  post: "Joe Karlsson, Bechdel Script Test"
+  bluesky: "https://bsky.app/profile/joekarlsson.com"
+  linkedin: "https://www.linkedin.com/in/joekarlsson"
+  github: "https://github.com/JoeKarlsson"

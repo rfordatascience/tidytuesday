@@ -1,0 +1,11 @@
+This week we're exploring the Bechdel test, run on 3,711 movie screenplays by a parser. A film passes if it has at least two named women who talk to each other about something other than a man. The data comes from [Bechdel Script Test](https://bechdel.joekarlsson.com/), a project I started with my sister in 2015. The parser splits each screenplay into scenes and speakers, matches each character to the film's cast to get their gender, and checks the three rules scene by scene. The [code](https://github.com/JoeKarlsson/bechdel-test) is MIT licensed, and I wrote up what I found in [I ran 3,711 movie scripts through the Bechdel test](https://www.joekarlsson.com/blog/bechdel-test-movie-scripts/).
+
+TidyTuesday covered the Bechdel test before, on [2021-03-09](https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-03-09), with ratings from [bechdeltest.com](https://bechdeltest.com/), where people rate films by hand. In this dataset each verdict is computed from the film's script, and it also measures who gets to talk, in lines, words and speaking parts, by gender. For the 2,314 films bechdeltest.com readers have rated, their rating sits next to the parser's, so you can see where a person and a script parser disagree. They agree on 77% of films, and the parser is more generous: 62% of the screenplays pass by the parser, 53% of the rated films pass by readers. The reader ratings are licensed [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/) by bechdeltest.com.
+
+There's no script text in the data. Cast, crew, genre and rating-site data (IMDb, Metacritic, TMDB) are left out because their terms don't allow redistribution; `imdb_id` lets you join them from a source you have access to. A script is not the film: some scenes were cut or changed on screen, and 223 screenplays are early drafts.
+
+> The better fans rate a movie, the more likely it is to fail the Bechdel test, at least in the 3,711 scripts I've checked. Critics' favorites don't fail more.
+
+- How has women's share of the dialogue changed by release decade, and does it move with the pass rate?
+- Where do the parser and bechdeltest.com readers disagree most, and at which rule?
+- How often does a woman have the most lines in a film that fails the test?
