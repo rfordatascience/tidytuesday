@@ -2,7 +2,7 @@ This week we're exploring the Bechdel test, run on 3,711 movie screenplays by a 
 
 TidyTuesday covered the Bechdel test before, on [2021-03-09](https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-03-09), with ratings from [bechdeltest.com](https://bechdeltest.com/), where people rate films by hand. In this dataset each verdict is computed from the film's script, and it also measures who gets to talk, in lines, words and speaking parts, by gender. For the 2,314 films bechdeltest.com readers have rated, their rating sits next to the parser's, so you can see where a person and a script parser disagree. They agree on 77% of films, and the parser is more generous: 62% of the screenplays pass by the parser, 53% of the rated films pass by readers. The reader ratings are licensed [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/) by bechdeltest.com.
 
-There's no script text in the data. Cast, crew, genre and rating-site data (IMDb, Metacritic, TMDB) are left out because their terms don't allow redistribution; `imdb_id` lets you join them from a source you have access to. A script is not the film: some scenes were cut or changed on screen, and 223 screenplays are early drafts.
+There's no script text in the data. Cast, crew, genre and rating-site data (IMDb, Metacritic, TMDB) are left out because their terms don't allow redistribution; `imdb_id` lets you join them from a source you have access to. A script isn't the film: some scenes were cut or changed on screen, and 223 screenplays are early drafts.
 
 > The better fans rate a movie, the more likely it is to fail the Bechdel test, at least in the 3,711 scripts I've checked. Critics' favorites don't fail more.
 
