@@ -450,7 +450,4 @@ cat(sprintf("\nYear range: %d to %d\n",
             min(combined$year, na.rm = TRUE),
             max(combined$year, na.rm = TRUE)))
 
-# Save
 catholic_miracles <- combined
-write_csv(catholic_miracles, "other/catholic_miracles/catholic_miracles.csv")
-cat("\nDataset saved to other/catholic_miracles/catholic_miracles.csv\n")
