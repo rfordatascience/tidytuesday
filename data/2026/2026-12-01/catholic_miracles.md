@@ -11,3 +11,4 @@
 |details          |character |Full description text as scraped from the source website. |
 |approval_status  |character |Official Church ruling: Approved, No decision, Negative decision, Under investigation, or Approved (medically inexplicable) for Lourdes. |
 |source_reference |character |Website the data was scraped from: miraclehunter.com, miracolieucaristici.org, or lourdes-france.com. |
+

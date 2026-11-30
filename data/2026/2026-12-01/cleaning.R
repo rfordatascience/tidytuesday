@@ -451,3 +451,4 @@ cat(sprintf("\nYear range: %d to %d\n",
             max(combined$year, na.rm = TRUE)))
 
 catholic_miracles <- combined
+

@@ -86,6 +86,7 @@ Our over-arching goal for TidyTuesday is to provide real-world datasets so that 
 |   45|2026-11-10 |[evidence-graded power rankings of fictional characters](data/2026/2026-11-10/readme.md)|[Cited Feats open data (CC BY 4.0)](https://citedfeats.com/data/)                                                       |[The dead, every cited kill, and the ones that didn't stick](https://citedfeats.com/deaths/)                                                              |
 |   46|2026-11-17 |[Cholesterol and Mortality in US Adults](data/2026/2026-11-17/readme.md)|[NHANES (CDC/NCHS) linked to the NCHS Public-Use Linked Mortality Files](https://www.cdc.gov/nchs/nhanes/index.html)    |[Association of high-density lipoprotein cholesterol with all-cause and cause-specific mortality in the general population: insights from NHANES 1999-2018](https://doi.org/10.1186/s12889-025-22251-z)|
 |   47|2026-11-24 |[Filming Locations](data/2026/2026-11-24/readme.md)        |[Movie Scene Map open data, built from Wikidata](https://moviescenemap.com/data/)                                       |[Movie Scene Map](https://moviescenemap.com/)                                                                                                             |
+|48|2026-12-01|[Documented Catholic Miracles](data/2026/2026-12-01/readme.md)|[MiracleHunter.com, Carlo Acutis Exhibition, Lourdes Medical Bureau](https://www.miraclehunter.com)|[The Lourdes Medical Cures Revisited](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3854941/)|
 
 ***  
 

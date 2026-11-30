@@ -7,3 +7,4 @@ The dataset captures both approved events and rejected/uninvestigated claims, gi
 - How do approved vs. rejected Marian apparitions differ in their characteristics?
 - Are there geographic clusters of Eucharistic miracles, incorrupt bodies, or stigmata?
 - What patterns exist in the types of miraculous images across different centuries?
+
