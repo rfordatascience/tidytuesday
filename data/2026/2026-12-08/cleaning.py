@@ -24,3 +24,4 @@ for column in ["no_kill_statewide", "gap_is_upper_bound"]:
 
 # Retain qualifiers such as "<0.1" and "Just over 80%" as published.
 shelter_lifesaving.to_csv(Path(__file__).with_name("shelter_lifesaving.csv"), index=False)
+

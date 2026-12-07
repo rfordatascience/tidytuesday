@@ -8,3 +8,4 @@
 | no_kill_statewide | logical | Whether every shelter in the state reached the 90% save-rate threshold. |
 | save_rate | character | Statewide save rate as published, retaining qualifiers. Missing where unavailable. |
 | save_rate_source | character | Source for the statewide save rate, when available. |
+
