@@ -1,0 +1,23 @@
+title: Esoteric Topics on Wikipedia
+article:
+  title: 3 in 10 Americans consult astrology, tarot cards or fortune tellers
+  url: https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/
+data_source:
+  title: "Esoteric Topics on Wikipedia: Daily Pageviews 2016-2026"
+  url: https://github.com/Rosmaryn-Dev/wikipedia-esoteric-pageviews
+images:
+- file: esoteric_vs_control.png
+  alt: >
+    Line chart of yearly Wikipedia views in six languages, indexed to 100 in
+    2016. Views of esoteric topics rise to 174 in 2020, then fall to 77 in
+    2025. Views of control topics such as astronomy and psychology fall every
+    year, to 34 in 2025.
+- file: astrology_astronomy_en.png
+  alt: >
+    Line chart of weekly views of the English Wikipedia articles Astrology and
+    Astronomy from 2016 to 2026. Both usually stay between 5,000 and 20,000
+    views a week, with Astrology slightly ahead, except for a surge of
+    Astrology views from mid-2022 to early 2024 that peaks near 68,000.
+credit:
+  post: Baptiste Oddos Giamarchi, Rosmaryn Library
+  github: https://github.com/Rosmaryn-Dev
