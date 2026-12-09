@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This dataset has been removed.** At the request of [Parfumo](https://www.parfumo.com/), the website from which these data were scraped, we have removed `parfumo_data_clean.csv` from this repository (including its git history). The original Kaggle dataset is also no longer available. This page is kept as a record of what this TidyTuesday dataset was.
+
 # The Scent of Data - Exploring the Parfumo Fragrance Dataset
 
 This week we're diving into the fascinating world of fragrances with a dataset sourced from [Parfumo](https://www.parfumo.com/), a vibrant community of perfume enthusiasts.  [Olga G.](https://www.kaggle.com/olgagmiufana1) webscraped these data from the various fragrance sections on the Parfumo website. Here is a description from the author:
@@ -18,20 +21,8 @@ Thank you to [Nicolas Foss, Ed.D., MS | Bureau of Emergency Medical and Trauma S
 
 ## The Data
 
-```r
-# Option 1: tidytuesdayR package 
-## install.packages("tidytuesdayR")
-
-tuesdata <- tidytuesdayR::tt_load('2024-12-10')
-## OR
-tuesdata <- tidytuesdayR::tt_load(2024, week = 50)
-
-parfumo_data_clean <- tuesdata$parfumo_data_clean
-
-# Option 2: Read directly from GitHub
-
-parfumo_data_clean <- readr::read_csv('https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_clean.csv')
-```
+> [!WARNING]
+> This dataset is no longer available for download. At the request of Parfumo, `parfumo_data_clean.csv` has been removed from this repository, so it can no longer be loaded with `tidytuesdayR` or read from GitHub. The data dictionary and cleaning script below are retained only to document what the dataset contained and how it was prepared.
 
 ## How to Participate
 
