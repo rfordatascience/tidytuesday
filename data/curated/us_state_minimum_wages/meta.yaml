@@ -1,0 +1,19 @@
+title: "US State Minimum Wages, 1974-2027"
+article:
+  title: "Minimum Wage by State (2027): Jan 1 Rates, With Sources"
+  url: "https://leadchangegroup.com/guides/minimum-wage-by-state/"
+data_source:
+  title: "Historical state minimum wages, extended to 2027 (Zenodo, CC BY 4.0), built on Vaghul and Zipperer's historical minimum wage data (CC0)"
+  url: "https://doi.org/10.5281/zenodo.24844325"
+images:
+- file: "minimum_wage_trends.png"
+  alt: >
+    Line chart of US minimum wages in dollars per hour from 1974 to 2027. The
+    federal minimum rises in steps from $2.00 to $7.25 in 2009 and stays there.
+    The median state minimum tracks the federal floor until the mid-2000s, then
+    climbs to $11.87 in 2027. The highest state minimum rises from $2.50 in 1974
+    to more than $18 in 2026; Washington's $17.73 is the highest rate set for
+    2027 so far.
+credit:
+  post: "LeadChange Research Team (LeadChange Group)"
+  github: "https://github.com/onyx-digital-holdings"
