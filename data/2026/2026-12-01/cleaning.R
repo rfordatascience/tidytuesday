@@ -29,6 +29,32 @@ scrape_mh_pages <- function(base_url, pages, sleep = 0.5) {
 }
 
 # =============================================================================
+# HELPER: Parse the year from a miraclehunter.com date cell
+# =============================================================================
+
+# Date cells look like "Feb 11, 1858", "Dec 17 & 18, 1987", "ca. 48",
+# "6th c." or "End of 16 c.". The first number is often the day, so the year
+# is the first run of 3 or 4 digits. A cell with no such run is a small year
+# ("40", "ca. 48") unless it starts with a month ("May 23"), which has no year.
+# A century becomes its midpoint (11th c. = 1050, as for the
+# miracolieucaristici.org entries).
+parse_year <- function(year_raw) {
+  x <- str_squish(year_raw)
+  century <- as.integer(str_match(x, "(\\d{1,2})(?:st|nd|rd|th)?\\s+c(?:\\.|entury)")[, 2])
+  long_year <- as.integer(str_extract(x, "\\d{3,4}"))
+  short_year <- if_else(
+    str_detect(x, "^[A-Z][a-z]+\\.?\\s*\\d"),
+    NA_integer_,
+    as.integer(str_extract(x, "\\d{1,2}"))
+  )
+  case_when(
+    !is.na(century) ~ (century - 1L) * 100L + 50L,
+    !is.na(long_year) ~ long_year,
+    TRUE ~ short_year
+  )
+}
+
+# =============================================================================
 # 1. MARIAN APPARITIONS (approved/traditional) — miraclehunter.com
 # =============================================================================
 
@@ -87,7 +113,7 @@ marian_all <- bind_rows(
 ) |>
   mutate(
     category = "Marian Apparition",
-    year = as.integer(str_extract(year_raw, "\\d{1,4}")),
+    year = parse_year(year_raw),
     source_reference = "miraclehunter.com"
   ) |>
   filter(!is.na(year))
@@ -112,7 +138,7 @@ euch_mh <- euch_mh_raw |>
   filter(nchar(place) > 1) |>
   mutate(
     category = "Eucharistic Miracle",
-    year = as.integer(str_extract(year_raw, "\\d{1,4}")),
+    year = parse_year(year_raw),
     approval_status = "Approved",
     source_reference = "miraclehunter.com"
   ) |>
@@ -206,7 +232,7 @@ if (nrow(stig_raw) > 0) {
     filter(nchar(place) > 1, !str_detect(year_raw, "^Date$|^$")) |>
     mutate(
       category = "Stigmata",
-      year = as.integer(str_extract(year_raw, "\\d{1,4}")),
+      year = parse_year(year_raw),
       approval_status = NA_character_,
       source_reference = "miraclehunter.com"
     ) |>
@@ -270,7 +296,7 @@ if (nrow(img_raw) > 0) {
     filter(nchar(place) > 1) |>
     mutate(
       category = "Miraculous Image",
-      year = as.integer(str_extract(year_raw, "\\d{1,4}")),
+      year = parse_year(year_raw),
       approval_status = NA_character_,
       source_reference = "miraclehunter.com"
     ) |>
