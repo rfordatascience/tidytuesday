@@ -18,7 +18,7 @@ scrape_mh_pages <- function(base_url, pages, sleep = 0.5) {
   map_dfr(pages, function(p) {
     Sys.sleep(sleep)
     url <- paste0(base_url, p)
-    page <- tryCatch(read_html(url), error = function(e) NULL)
+    page <- tryCatch(read_html(url, encoding = "windows-1252"), error = function(e) NULL)
     if (is.null(page)) return(tibble())
     tables <- page |> html_elements("table")
     if (length(tables) < 9) return(tibble())
@@ -62,7 +62,9 @@ cat(sprintf("  Approved/traditional apparitions: %d rows\n", nrow(marian_approve
 cat("--- [2/8] Scraping Marian apparitions (since 1900) from miraclehunter.com ---\n")
 
 marian_page <- read_html(
-  "https://www.miraclehunter.com/marian_apparitions/approved_apparitions/index.html")
+  "https://www.miraclehunter.com/marian_apparitions/approved_apparitions/index.html",
+  encoding = "windows-1252"
+)
 marian_tables <- marian_page |> html_elements("table")
 marian_modern_raw <- html_table(marian_tables[[9]], fill = TRUE)
 
