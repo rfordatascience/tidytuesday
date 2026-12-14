@@ -88,6 +88,7 @@ Our over-arching goal for TidyTuesday is to provide real-world datasets so that 
 |   47|2026-11-24 |[Filming Locations](data/2026/2026-11-24/readme.md)        |[Movie Scene Map open data, built from Wikidata](https://moviescenemap.com/data/)                                       |[Movie Scene Map](https://moviescenemap.com/)                                                                                                             |
 |48|2026-12-01|[Documented Catholic Miracles](data/2026/2026-12-01/readme.md)|[MiracleHunter.com, Carlo Acutis Exhibition, Lourdes Medical Bureau](https://www.miraclehunter.com)|[The Lourdes Medical Cures Revisited](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3854941/)|
 |49|2026-12-08|[Shelter lifesaving by state in 2025](data/2026/2026-12-08/readme.md)|[Shelter Lifesaving by State, 2025](https://doi.org/10.5281/zenodo.24297214)|[Shelter Lifesaving by State: How Close Is Each State to No-Kill?](https://wagopedia.com/research/shelter-lifesaving-by-state/)|
+|50|2026-12-15|[Time magazine Person of the Year](data/2026/2026-12-15/readme.md)|[Time Person of the Year](https://en.wikipedia.org/wiki/Time_Person_of_the_Year#)|[Time Person of the Year](https://en.wikipedia.org/wiki/Time_Person_of_the_Year#)|
 
 ***  
 
