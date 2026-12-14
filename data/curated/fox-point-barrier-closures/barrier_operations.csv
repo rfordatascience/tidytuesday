@@ -1,0 +1,191 @@
+year,sheet_year,row_no,type,date,closed,opened,hours_closed,pumps_run,n_pumps,pump_times,peak_outside_mllw,peak_inside_mllw,baro_inhg,river_flow_cfs,remarks,flag
+2010,2010,1,FC,2010-02-26,03:25:00,08:25:00,5,4,1,NA,7.4,5.7,29.04,NA,Ran pump 4,2010 sheet has no type column; numbered operation read as FC
+2010,2010,2,FC,2010-02-26,18:00:00,19:30:00,1.5,1 4,2,NA,6.7,6.4,29.35,NA,Ran pumps 4 & 1,2010 sheet has no type column; numbered operation read as FC
+2010,2010,3,FC,2010-02-27,06:48:00,09:16:00,2.47,4,1,NA,6.6,6.23,29.41,NA,Ran pump 4,2010 sheet has no type column; numbered operation read as FC
+2010,2010,4,FC,2010-03-01,19:20:00,23:15:00,3.92,3,1,NA,7.2,6.7,29.63,NA,Ran pump 3,2010 sheet has no type column; numbered operation read as FC
+2010,2010,5,FC,2010-03-29,07:10:00,09:20:00,2.17,2,1,NA,6.8,6.4,29.93,NA,Ran pump 2,2010 sheet has no type column; numbered operation read as FC
+2010,2010,6,FC,2010-03-29,18:45:00,22:50:00,4.08,2 4,2,NA,7.1,6.59,29.75,NA,Ran pumps 4 & 2,2010 sheet has no type column; numbered operation read as FC
+2010,2010,7,FC,2010-03-30,08:15:00,09:30:00,1.25,2 3 4,3,NA,7,6.8,29.64,NA,"Ran pumps 4, 3 & 2",2010 sheet has no type column; numbered operation read as FC
+2010,2010,8,FC,2010-03-30,19:05:00,00:38:00,5.55,2 3 4,3,NA,7.5,6.8,29.4,NA,"Ran pumps 3, 2 & 4",2010 sheet has no type column; numbered operation read as FC
+2010,2010,9,FC,2010-04-27,18:30:00,22:40:00,4.17,NA,1,NA,6.76,6.47,29.34,NA,NA,2010 sheet has no type column; numbered operation read as FC
+2010,2010,10,FC,2010-05-27,19:40:00,20:20:00,0.67,NA,0,NA,6.11,6.08,29.81,NA,NA,2010 sheet has no type column; numbered operation read as FC
+2010,2010,11,FC,2010-09-08,07:30:00,09:55:00,2.42,NA,0,NA,6.67,6.58,29.72,24,NA,2010 sheet has no type column; numbered operation read as FC
+2010,2010,12,FC,2010-09-09,08:24:00,11:24:00,3,NA,0,NA,6.9,6.34,29.67,24,NA,2010 sheet has no type column; numbered operation read as FC
+2010,2010,13,FC,2010-09-10,09:01:00,11:59:00,2.97,NA,0,NA,6.65,6.02,29.75,23,NA,2010 sheet has no type column; numbered operation read as FC
+2010,2010,14,FC,2010-10-07,07:00:00,10:50:00,3.83,3 4,2,NA,7.17,6.7,29.7,163,Ran pumps 3 and 4,2010 sheet has no type column; numbered operation read as FC
+2010,2010,15,FC,2010-11-05,06:25:00,10:32:00,4.12,NA,1,NA,7.14,6.64,29.32,133,Ran Pump 3,2010 sheet has no type column; numbered operation read as FC
+2011,2011,NA,T,2011-03-10,NA,NA,NA,1 3 4,3,NA,NA,NA,NA,NA,"Pump testing day, Pump 2 would not start. Pump 5 offline for rehab.",NA
+2011,2011,NA,T,2011-03-16,NA,NA,NA,2,1,NA,NA,NA,NA,NA,Pump 2 fixed and ran for 10 min,NA
+2011,2011,1,FC,2011-04-17,06:53:00,10:25:00,3.53,2 4,2,NA,7.11,6.73,29.44,917,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,2,FC,2011-05-15,17:54:00,21:55:00,4.02,2,1,NA,6.95,6.43,29.62,85,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,3,FC,2011-05-17,20:18:00,22:52:00,2.57,2 3 4,3,NA,6.46,6.49,30.08,153,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,4,FC,2011-05-18,20:15:00,22:45:00,2.5,3,1,NA,6.4,5.8,30.08,135,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,NA,T,2011-05-26,10:50:00,11:59:00,1.15,3,1,NA,NA,NA,NA,NA,Quarterly test - Training for crew,NA
+2011,2011,NA,W,2011-05-28,18:00:00,01:00:00,7,NA,NA,NA,NA,NA,NA,86,Waterfire,NA
+2011,2011,5,FC,2011-06-13,18:13:00,20:47:00,2.57,4,1,NA,6.43,6.48,29.87,131,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,NA,T,2011-06-23,NA,NA,NA,2 3 4,3,NA,NA,NA,NA,NA,Tested pumps for Periodic Inspection,NA
+2011,2011,NA,T,2011-08-08,NA,NA,NA,1,1,NA,NA,NA,NA,NA,Testing of pump #1 only,NA
+2011,2011,NA,T,2011-08-23,14:30:00,15:26:00,0.93,5,1,NA,NA,NA,NA,NA,Testing of Pump #5 start of 6 hr test after rehab,NA
+2011,2011,6,FC,2011-08-28,05:50:00,11:12:00,5.37,2 3,2,NA,8.39,6.06,NA,NA,Hurricane Irene,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,NA,T,2011-08-28,08:40:00,12:44:00,4.07,5,1,NA,NA,NA,NA,NA,Testing of Pump #5 resume 6 hr test for rehab,date out of sequence on the sheet
+2011,2011,7,FC,2011-08-28,18:50:00,20:48:00,1.97,3,1,NA,6.52,5.83,NA,NA,Hurricane Irene 2nd tide,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,NA,W,2011-09-10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2011,2011,NA,W,2011-09-16,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2011,2011,NA,W,2011-09-24,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2011,2011,8,FC,2011-09-28,08:17:00,11:48:00,3.52,2,1,NA,7.15,6.57,NA,NA,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,9,FC,2011-09-29,09:06:00,12:48:00,3.7,2,1,NA,7.27,6.56,NA,NA,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,10,FC,2011-09-30,10:00:00,13:25:00,3.42,2,1,NA,6.84,6.5,NA,NA,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,11,FC,2011-10-01,11:25:00,14:18:00,2.88,2,1,NA,6.8,6.6,NA,NA,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,NA,W,2011-10-08,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2011,2011,12,FC,2011-10-26,07:30:00,10:03:00,2.55,2,1,NA,6.64,6.51,29.95,210,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2011,2011,13,FC,2011-10-27,07:43:00,11:30:00,3.78,3,1,NA,7.1,6.49,29.62,207,NA,2011 sheet marks only T and W; numbered storm row read as FC
+2012,2012,NA,T,2012-02-07,NA,NA,NA,4 5,2,NA,NA,NA,NA,NA,"Periodic test, ran pumps 4 and 5 for 10 min","2 pump marks packed together; pump numbers not readable, pump numbers taken from the remark"
+2012,2012,NA,T,2012-02-08,NA,NA,NA,2,1,NA,NA,NA,NA,15,"Periodic test, ran pump 2 for 10 min",NA
+2012,2012,1,FC,2012-04-06,20:01:00,22:56:00,2.92,5,1,NA,6.72,6.56,29.91,44,NA,NA
+2012,2012,2,FC,2012-04-07,20:05:00,22:35:00,2.5,4,1,NA,6.95,6.5,29.98,42,NA,NA
+2012,2012,3,FC,2012-04-08,21:16:00,00:41:00,3.42,4,1,NA,6.74,6.58,29.63,37,NA,NA
+2012,2012,4,FC,2012-05-04,18:51:00,21:23:00,2.53,2,1,NA,6.57,6.32,29.91,94,NA,NA
+2012,2012,5,FC,2012-05-06,20:35:00,23:30:00,2.92,4,1,NA,6.74,6.59,30.07,96,NA,NA
+2012,2012,NA,W,2012-05-26,13:00:00,24:00:00,11,NA,NA,NA,NA,NA,NA,110,Waterfire,NA
+2012,2012,NA,W,2012-06-01,20:30:00,24:00:00,3.5,NA,NA,NA,NA,NA,NA,63,Waterfire,NA
+2012,2012,6,FC,2012-06-02,17:23:00,21:00:00,3.62,4,1,NA,7.3,6.3,29.67,314,NA,NA
+2012,2012,7,FC,2012-06-03,19:15:00,22:10:00,2.92,5,1,NA,6.94,6.6,29.64,187,NA,NA
+2012,2012,8,FC,2012-06-04,20:00:00,23:58:00,3.97,5,1,NA,7.37,6.79,29.75,153,NA,NA
+2012,2012,9,FC,2012-06-05,20:54:00,00:15:00,3.35,2,1,NA,7.2,6.57,29.91,107,Gates opened at 00:15 on 06 June,NA
+2012,2012,NA,W,2012-06-09,14:39:00,01:55:00,11.27,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2012,2012,NA,T,2012-06-30,NA,NA,NA,1,1,NA,NA,NA,NA,NA,6-hr test of newly overhauled Pump #1,NA
+2012,2012,NA,T,2012-07-19,NA,NA,NA,2 4 5,3,NA,NA,NA,NA,NA,"Periodic test, ran pumps 2, 4 & 5 for 20 min","3 pump marks packed together; pump numbers not readable, pump numbers taken from the remark"
+2012,2012,NA,W,2012-09-15,20:00:00,01:00:00,5,NA,NA,NA,NA,NA,NA,24,Waterfire,NA
+2012,2012,NA,T,2012-09-19,NA,NA,NA,2 4 5,3,NA,NA,NA,NA,15,"Periodic test, ran pumps 2, 4 & 5 for 10 min","3 pump marks packed together; pump numbers not readable, pump numbers taken from the remark"
+2012,2012,NA,W,2012-09-20,14:15:00,22:00:00,7.75,NA,NA,NA,1.35,3.03,NA,53,Waterfire,NA
+2012,2012,NA,W,2012-09-29,20:58:00,01:44:00,4.77,NA,NA,NA,5.1,NA,NA,NA,Waterfire,NA
+2012,2012,NA,W,2012-10-06,12:15:00,01:45:00,13.5,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2012,2012,10,FC,2012-10-19,10:31:00,12:42:00,2.18,2 4,2,NA,6.78,6.57,NA,NA,NA,NA
+2012,2012,11,FC,2012-10-29,05:10:00,22:10:00,17,NA,2,NA,9.47,5.93,29.5,325,HURRICANE SANDY,"2 pump marks packed together; pump numbers not readable, count only"
+2012,2012,12,FC,2012-10-30,06:52:00,10:52:00,4,5,1,NA,6.66,6.42,NA,NA,NA,NA
+2012,2012,13,FC,2012-12-21,12:27:00,15:45:00,3.3,NA,2,NA,6.92,5.87,NA,NA,NA,"2 pump marks packed together; pump numbers not readable, count only"
+2012,2012,14,FC,2012-12-27,04:50:00,10:40:00,5.83,NA,2,NA,7.24,6.27,29.4,220,NA,"2 pump marks packed together; pump numbers not readable, count only"
+2012,2012,NA,T,2012-12-28,NA,NA,NA,NA,3,NA,NA,NA,NA,NA,Pump Testing w/ Contractor Rep.,"3 pump marks packed together; pump numbers not readable, count only"
+2013,2013,1,FC,2013-01-12,08:30:00,10:35:00,2.08,4,1,NA,6.8,6.6,NA,NA,Confirm the pump used,NA
+2013,2013,NA,T,2013-01-14,NA,NA,NA,5,1,NA,NA,NA,NA,NA,NA,NA
+2013,2013,NA,T,2013-01-25,NA,NA,NA,4,1,NA,NA,NA,NA,NA,NA,NA
+2013,2013,NA,T,2013-02-07,NA,NA,NA,2 5,2,NA,NA,NA,NA,NA,NA,NA
+2013,2013,NA,T,2013-03-07,NA,NA,NA,NA,4,NA,NA,NA,NA,NA,Test run four river pumps,"4 pump marks packed together; pump numbers not readable, count only"
+2013,2013,NA,T,2013-04-16,NA,NA,NA,1 2 3 4 5,5,NA,NA,NA,NA,NA,Test run four river pumps,"five packed marks read in order as pumps 1-5 | remark says 4 pump(s), X marks [1, 2, 3, 4, 5]"
+2013,2013,NA,T,2013-05-08,NA,NA,NA,4,1,NA,NA,NA,NA,NA,NA,NA
+2013,2013,2,FC,2013-07-22,20:11:00,22:53:00,2.7,4,1,NA,6.84,6.8,NA,NA,NA,NA
+2013,2013,3,FC,2013-07-23,20:42:00,23:00:00,2.3,NA,0,NA,6.87,6.8,NA,NA,No river pumps operated,NA
+2013,2013,4,FC,2013-07-24,09:35:00,10:54:00,1.32,NA,0,NA,6.85,6.85,NA,NA,No river pumps operated,NA
+2013,2013,NA,W,2013-09-28,15:30:00,24:00:00,8.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2013,2013,NA,W,2013-11-09,13:30:00,23:00:00,9.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event Veterans Day,NA
+2014,2014,NA,T,2014-05-28,NA,NA,NA,1 2 4 5,4,NA,NA,NA,NA,NA,"Test run four river pumps, Pump 3 being rehabbed.",five packed marks read in order as pumps 1-5
+2014,2014,NA,T,2014-06-04,NA,NA,NA,1 5,2,NA,NA,NA,NA,NA,Test run two river pumps,NA
+2014,2014,NA,W,2014-07-12,18:55:00,23:54:00,4.98,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2014,2014,NA,W,2014-08-09,17:58:00,21:32:00,3.57,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2014,2014,NA,FC,2014-08-13,09:15:00,12:40:00,3.42,NA,2,NA,7.19,6.78,29.78,1720,NA,"2 pump marks packed together; pump numbers not readable, count only"
+2014,2014,NA,W,2014-09-04,17:25:00,01:00:00,7.58,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2014,2014,NA,FC,2014-09-11,10:00:00,11:58:00,1.97,NA,0,NA,6.86,6.88,29.9,14,No pumps,NA
+2014,2014,NA,W,2014-09-19,17:26:00,01:20:00,7.9,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2014,2014,NA,W,2014-10-11,11:27:00,23:24:00,11.95,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2014,2014,NA,W,2014-11-29,14:26:00,00:10:00,9.73,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2015,2015,1,FC,2015-02-19,08:12:00,10:03:00,1.85,3,1,NA,7.07,7.06,NA,86,NA,NA
+2015,2015,2,FC,2015-04-20,20:55:00,01:02:00,4.12,3,1,NA,7.06,6.47,NA,400,NA,NA
+2015,2015,3,T,2015-05-04,NA,NA,NA,1 3 4 5,4,NA,NA,NA,NA,NA,Pumps run to load test one replaced service line,NA
+2015,2015,4,W,2015-05-29,19:00:00,24:00:00,5,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2015,2015,5,T,2015-06-08,NA,NA,NA,1 3 4 5,4,NA,NA,NA,NA,NA,Pumps run to load test 2nd replaced service line,NA
+2015,2015,6,W,2015-06-13,20:00:00,02:00:00,6,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2015,2015,7,FC,2015-08-29,19:30:00,22:35:00,3.08,4,1,NA,6.19,6,NA,NA,Lower criteria to keep waterfire from flooding,NA
+2015,2015,8,W,2015-09-26,21:00:00,01:00:00,4,NA,NA,NA,NA,NA,NA,100,"Waterfire, closed 9pm, openned 0100 on Sun",NA
+2015,2015,9,FC,2015-09-30,08:56:00,13:30:00,4.57,4 5,2,NA,7.69,6.4,NA,NA,NA,NA
+2015,2015,10,W,2015-10-03,13:00:00,24:00:00,11,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2015,2015,11,FC,2015-10-28,08:45:00,11:06:00,2.35,3,1,NA,6.75,6.73,NA,NA,Closed in case of additional surge,NA
+2015,2015,12,FC,2015-10-28,20:17:00,23:54:00,3.62,5,1,NA,7.22,6.48,NA,NA,NA,NA
+2015,2015,13,FC,2015-10-29,08:27:00,12:25:00,3.97,3,1,NA,7,6.4,NA,NA,NA,NA
+2015,2015,14,W,2015-11-07,17:00:00,00:30:00,7.5,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2015,2015,15,W,2015-12-18,15:00:00,22:00:00,7,NA,NA,NA,NA,NA,NA,NA,Waterfire,NA
+2016,2016,1,FC,2016-02-08,18:12:00,22:20:00,4.13,NA,1,NA,6.92,6.45,NA,NA,ran 1 pump,NA
+2016,2016,2,FC,2016-02-09,06:30:00,11:30:00,5,NA,1,NA,7.76,6.32,NA,NA,ran 1 pump,NA
+2016,2016,3,FC,2016-02-10,08:42:00,10:40:00,1.97,NA,1,NA,6.62,6.56,NA,NA,ran 1 pump,NA
+2016,2016,4,W,2016-03-18,18:15:00,01:00:00,6.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2016,2016,5,FC,2016-04-07,19:10:00,22:42:00,3.53,NA,2,NA,7.39,6.88,NA,NA,ran 2 pumps,NA
+2016,2016,6,FC,2016-04-09,22:11:00,00:38:00,2.45,NA,1,NA,6.68,6.54,NA,NA,ran 1 pump,NA
+2016,2016,7,FC,2016-05-05,19:05:00,21:33:00,2.47,NA,1,NA,6.59,6.56,NA,NA,ran 1 pump,NA
+2016,2016,8,FC,2016-05-06,20:00:00,22:44:00,2.73,NA,1,NA,6.88,6.62,NA,NA,ran 1 pump,NA
+2016,2016,9,FC,2016-05-07,20:35:00,23:41:00,3.1,3,1,NA,7,6.4,NA,NA,ran 1 pump,NA
+2016,2016,10,W,2016-05-28,15:00:00,01:00:00,10,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2016,2016,11,FC,2016-06-04,20:19:00,22:35:00,2.27,5,1,NA,6.76,6.48,NA,NA,ran 1 pump,NA
+2016,2016,12,FC,2016-06-05,19:09:00,23:41:00,4.53,3,1,NA,7.24,6.31,NA,NA,ran 1 pump,NA
+2016,2016,13,W,2016-09-24,16:30:00,02:30:00,10,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2016,2016,14,FC,2016-10-17,08:55:00,11:36:00,2.68,4,1,NA,6.66,6.54,NA,NA,Ran 1 pump,NA
+2016,2016,15,FC,2016-10-18,09:07:00,12:44:00,3.62,4,1,NA,7.15,6.67,NA,NA,Ran 1 pump,NA
+2016,2016,16,FC,2016-10-19,10:33:00,13:27:00,2.9,3,1,NA,6.76,6.49,NA,NA,Ran 1 pump,NA
+2016,2016,17,W,2016-11-05,13:00:00,02:00:00,13,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2016,2016,18,FC,2016-11-15,07:26:00,10:24:00,2.97,2,1,NA,6.7,6.5,NA,NA,Ran 1 pump,NA
+2016,2016,19,FC,2016-11-16,08:15:00,11:00:00,2.75,2,1,NA,7.15,6.67,NA,NA,Ran 1 pump,NA
+2016,2016,20,FC,2016-12-14,07:20:00,10:02:00,2.7,2,1,NA,6.8,6.7,NA,NA,Ran 1 pump,NA
+2017,2017,1,W,2017-04-28,21:30:00,23:30:00,2,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,2,W,2017-05-19,16:00:00,23:30:00,7.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,3,FC,2017-05-25,20:03:00,22:50:00,2.78,5,1,NA,7.17,6.66,NA,NA,ran 1 pump,NA
+2017,2017,4,FC,2017-05-26,21:06:00,23:30:00,2.4,3,1,NA,7.07,6.86,NA,NA,ran 1 pump,NA
+2017,2017,5,FC/W,2017-05-27,20:56:00,01:17:00,4.35,1,1,NA,6.9,5.74,NA,NA,"ran 1 pump, combined with Waterfire event",NA
+2017,2017,6,FC,2017-06-23,19:15:00,22:13:00,2.97,3,1,NA,6.97,6.7,NA,NA,ran 1 pump,NA
+2017,2017,7,W,2017-06-24,19:45:00,00:30:00,4.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,8,W,2017-07-14,13:00:00,01:00:00,12,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,9,W,2017-07-22,18:15:00,01:00:00,6.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,10,W,2017-09-30,15:45:00,01:30:00,9.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2017,2017,11,FC,2017-11-05,07:55:00,10:57:00,3.03,3,1,NA,7.17,6.7,NA,NA,ran 1 pump,NA
+2017,2017,12,FC,2017-12-05,08:22:00,11:35:00,3.22,1,1,NA,6.92,6.79,NA,NA,ran 1 pump,NA
+2018,2018,1,FC,2018-03-02,07:46:00,10:10:00,2.4,5,1,NA,7,6.77,NA,NA,ran 1 pump,NA
+2018,2018,2,FC,2018-03-03,07:59:00,12:02:00,4.05,3,1,NA,7.63,6.8,NA,NA,ran 1 pump,NA
+2018,2018,3,FC,2018-03-03,20:05:00,00:09:00,4.07,3,1,NA,7.81,6.64,NA,NA,ran 1 pump,NA
+2018,2018,4,FC,2018-03-04,08:24:00,12:25:00,4.02,5,1,NA,7.14,6.64,NA,NA,ran 1 pump,NA
+2018,2018,5,FC,2018-03-04,21:16:00,00:17:00,3.02,3 5,2,NA,7.1,6.7,NA,NA,ran 2 pumps,NA
+2018,2018,6,FC,2018-03-05,21:43:00,01:20:00,3.62,2,1,NA,6.98,6.5,NA,NA,ran 1 pump,NA
+2018,2018,7,FC,2018-04-16,20:43:00,23:28:00,2.75,3,1,NA,6.8,6.7,NA,NA,ran 1 pump,NA
+2018,2018,8,W,2018-09-08,17:45:00,00:30:00,6.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2018,2018,9,FC,2018-09-10,08:28:00,11:26:00,2.97,3,1,NA,7.19,6.7,NA,NA,ran 1 pump,NA
+2018,2018,10,FC,2018-09-10,20:47:00,23:40:00,2.88,5,1,NA,6.92,6.7,NA,NA,ran 1 pump,NA
+2018,2018,11,W,2018-09-22,20:00:00,01:30:00,5.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2018,2018,12,W,2018-09-29,12:00:00,23:00:00,11,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2018,2018,13,FC,2018-10-27,09:45:00,12:50:00,3.08,2,1,NA,7,6.7,NA,NA,ran 1 pump,NA
+2018,2018,14,W,2018-11-10,11:18:00,21:00:00,9.7,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2019,2019,1,FC,2019-01-20,06:23:00,08:55:00,2.53,3,1,NA,7.06,6.8,NA,NA,ran 1 pump,NA
+2019,2019,2,FC,2019-01-24,11:15:00,13:00:00,1.75,1,1,NA,6.9,6.57,NA,NA,ran 1 pump,NA
+2019,2019,3,FC,2019-03-22,08:58:00,12:08:00,3.17,3,1,NA,6.97,6.48,NA,NA,ran 1 pump,NA
+2019,2019,4,FC,2019-04-18,19:54:00,22:35:00,2.68,3,1,NA,7.02,6.77,NA,NA,ran 1 pump,NA
+2019,2019,5,W,2019-06-12,18:30:00,01:30:00,7,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2019,2019,6,W,2019-08-03,21:45:00,02:30:00,4.75,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2019,2019,7,FC,2019-09-02,10:43:00,12:50:00,2.12,1,1,NA,6.8,6.7,NA,NA,ran 1 pump,NA
+2019,2019,8,W,2019-09-28,19:30:00,23:00:00,3.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2019,2019,9,W,2019-10-05,14:30:00,01:00:00,10.5,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2019,2019,10,FC,2019-10-27,07:25:00,09:47:00,2.37,2,1,NA,7.01,6.8,NA,NA,ran 1 pump,NA
+2019,2019,11,W,2019-11-02,13:00:00,01:00:00,12,NA,NA,NA,NA,NA,NA,NA,Waterfire Event,NA
+2020,2020,1,T,2020-03-10,NA,NA,NA,1 2 3 4 5,5,NA,NA,NA,NA,NA,"Pump Testing, ran all 5 pumps",five packed marks read in order as pumps 1-5
+2020,2020,2,FC,2020-03-13,11:30:00,13:20:00,1.83,4,1,NA,6.62,6.6,NA,NA,ran 1 pump,NA
+2020,2020,3,FC,2020-04-07,19:52:00,22:39:00,2.78,3,1,NA,7.1,6.7,NA,NA,ran 1 pump,NA
+2020,2020,4,FC,2020-04-08,20:36:00,23:39:00,3.05,2,1,NA,7.13,6.7,NA,NA,ran 1 pump,NA
+2020,2020,5,FC,2020-05-06,19:35:00,22:29:00,2.9,5,1,NA,7.15,6.7,NA,NA,ran 1 pump,NA
+2020,2020,6,FC,2020-05-07,19:50:00,23:20:00,3.5,3,1,NA,7.34,6.8,NA,NA,ran 1 pump,NA
+2020,2020,7,FC,2020-09-30,07:28:00,10:37:00,3.15,3,1,NA,7.3,6.9,NA,NA,ran 1 pump,NA
+2020,2020,8,FC,2020-11-16,07:39:00,10:36:00,2.95,3,1,NA,6.7,NA,NA,NA,ran 1 pump,NA
+2021,2021,1,FC,2021-01-16,09:50:00,12:21:00,2.52,2,1,NA,7.79,7.6,NA,NA,ran 1 pump,NA
+2021,2021,2,FC,2021-02-01,22:14:00,01:30:00,3.27,4,1,NA,6.98,6.7,NA,NA,ran 1 pump,NA
+2021,2021,3,FC,2021-02-02,23:30:00,02:14:00,2.73,5,1,NA,6.92,6.74,NA,NA,ran 1 pump,NA
+2021,2021,4,FC,2021-03-28,20:05:00,22:26:00,2.35,2,1,NA,6.85,6.8,NA,NA,ran 1 pump,NA
+2021,2021,5,FC,2021-08-22,07:46:00,09:20:00,1.57,2,1,NA,6.7,6.51,NA,NA,ran 1 pump,NA
+2021,2021,6,FC,2021-12-06,08:38:00,11:57:00,3.32,3,1,NA,6.9,6.77,NA,NA,ran 1 pump,NA
+2022,2022,3,FC,2022-01-02,06:00:00,08:00:00,2,1,1,1:06:12/06:54,7.33,6.71,NA,NA,NA,NA
+2022,2022,2,FC,2022-01-17,05:30:00,09:00:00,3.5,1,1,1:06:25/08:40,8.09,6.76,NA,NA,NA,NA
+2022,2022,1,FC,2022-12-23,04:00:00,11:45:00,7.75,3 4,2,3:07:45/09:45; 4:05:15/07:00,9.38,6.4,NA,NA,NA,NA
+2023,2023,1,T,2023-01-23,NA,NA,NA,3 4 5,3,NA,6.76,6.84,NA,NA,Transformers Test,Closed column marked X; no times on sheet
+2023,2023,3,T,2023-02-06,NA,NA,NA,NA,2,NA,4.37,4.56,NA,NA,Transformers Test,"Closed column marked X; no times on sheet | 2 pump marks packed together; pump numbers not readable, count only | date out of sequence on the sheet"
+2023,2023,2,W,2023-06-03,NA,NA,NA,NA,NA,NA,6.19,5.65,NA,NA,NA,Closed column marked X; no times on sheet
+2023,2023,4,FC,2023-12-11,NA,NA,NA,NA,NA,NA,6.31,6.73,NA,NA,NA,Closed column marked X; no times on sheet
+2023,2023,5,FC,2023-12-18,NA,NA,NA,NA,3,NA,9.37,7.14,NA,NA,NA,"Closed column marked X; no times on sheet | 3 pump marks packed together; pump numbers not readable, count only"
+2024,2024,1,FC,2024-01-10,04:20:00,10:05:00,5.75,3 4 5,3,NA,8.44,7.28,NA,NA,NA,NA
+2024,2024,2,FC,2024-01-13,06:50:00,12:10:00,5.33,1 2 3 4 5,5,NA,8.49,6.92,NA,NA,NA,NA
+2024,2024,3,FC,2024-03-10,07:04:00,11:15:00,4.18,4,1,NA,7.78,6.84,NA,1413,1413 CFS,NA
+2024,2024,4,T,2024-03-23,19:30:00,21:50:00,2.33,1 2 3 5,4,NA,7.19,7.05,NA,NA,Pump Test,NA
+2024,2024,5,W,2024-06-01,18:36:00,22:00:00,3.4,NA,NA,NA,3.61,4.15,NA,NA,Waterfire,NA
+2024,2024,6,T,2024-11-27,NA,NA,NA,1 2 3 4 5,5,NA,4.75,4.75,NA,NA,Pump Test,NA
+2025,2025,1,T,2025-05-10,NA,NA,NA,1 2 3 4 5,5,NA,4.29,4.21,NA,NA,Pump Test,NA
