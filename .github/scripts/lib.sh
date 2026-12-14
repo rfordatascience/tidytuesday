@@ -74,6 +74,31 @@ with Image.open(src) as im:
 ' "$1" "$2" "$3"
 }
 
+# Resize an image so it is under the Bluesky size and Mastodon megapixel limits,
+# writing the result to out (a plain copy if it already fits). If a ratio
+# (percent) is given, resize by exactly that instead. Usage: fit_image in out [percent]
+fit_image() {
+  local in=$1 out=$2 pct=${3:-} size w h
+  if [[ -z ${pct} ]]; then
+    size=$(file_bytes "${in}")
+    read -r w h <<<"$(png_dims "${in}")"
+    [[ -n ${w:-} && -n ${h:-} ]] || return 1
+    # Round down to stay under the limit; file size isn't exactly proportional
+    # to pixel scale, but this errs on the side of being smaller.
+    pct=$(awk -v s="${size}" -v w="${w}" -v h="${h}" -v b="${MAX_BSKY_BYTES}" -v m="${MAX_MASTODON_MP}" 'BEGIN {
+      p = 100
+      if (s >= b) p = b * 90 / s
+      if (w * h / 1e6 > m) { q = sqrt(m * 1e6 / (w * h)) * 95; if (q < p) p = q }
+      printf "%.4f", p
+    }')
+    if [[ ${pct} == 100.0000 ]]; then
+      [[ ${in} == "${out}" ]] || cp "${in}" "${out}"
+      return 0
+    fi
+  fi
+  resize_image "${in}" "${out}" "${pct}"
+}
+
 # File size in bytes.
 file_bytes() {
   wc -c <"$1" | tr -d ' '
