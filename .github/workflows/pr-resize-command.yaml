@@ -1,0 +1,59 @@
+on:
+  issue_comment:
+    types: [created]
+
+name: Resize command
+
+jobs:
+  resize:
+    if: ${{ github.event.issue.pull_request && (github.event.comment.author_association == 'MEMBER' || github.event.comment.author_association == 'OWNER' || github.event.comment.author_association == 'COLLABORATOR') && startsWith(github.event.comment.body, '/resize') }}
+    name: resize
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_COMMENT_BODY: ${{ github.event.comment.body }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: r-lib/actions/pr-fetch@v2
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Find submission folder
+        id: folder
+        run: |
+          folders=$(gh api --paginate "repos/${{ github.repository }}/pulls/${{ github.event.issue.number }}/files" --jq '.[].filename' |
+            sed -n 's|^data/curated/\([^/]*\)/.*|\1|p' | grep -vx template | sort -u)
+          if [[ -z $folders || $(wc -l <<<"$folders") -ne 1 ]]; then
+            echo "❌ Expected changes in exactly one folder under data/curated, found: ${folders:-none}"
+            exit 1
+          fi
+          echo "name=$folders" >> "$GITHUB_OUTPUT"
+        shell: bash
+
+      - name: Resize
+        env:
+          FOLDER: ${{ steps.folder.outputs.name }}
+        run: |
+          read -r _ arg1 arg2 _ <<< "$GITHUB_COMMENT_BODY"
+          image=""
+          ratio=""
+          for a in "$arg1" "$arg2"; do
+            if [[ $a =~ ^[0-9.]+$ ]]; then ratio=$a; elif [[ -n $a ]]; then image=$a; fi
+          done
+          bash .github/scripts/resize_pr_image.sh "$FOLDER" "$image" "$ratio"
+
+      - name: commit
+        run: |
+          git config --local user.name "$GITHUB_ACTOR"
+          git config --local user.email "$GITHUB_ACTOR@users.noreply.github.com"
+          git add --all
+          git commit -m 'chore: resize image'
+
+      - uses: r-lib/actions/pr-push@v2
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}

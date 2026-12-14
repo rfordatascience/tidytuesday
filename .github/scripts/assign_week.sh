@@ -130,15 +130,7 @@ for image in "${image_files[@]}"; do
     die "Image ${image} in meta.yaml must be a plain filename inside the submission folder."
   original=${src_dir}/${image}
   [[ -f ${original} ]] || die "Image ${image} listed in meta.yaml does not exist."
-  size=$(file_bytes "${original}")
-  if ((size >= MAX_BSKY_BYTES)); then
-    # Round down to stay under the limit; file size isn't exactly proportional
-    # to pixel scale, but this errs on the side of being smaller.
-    ratio=$((MAX_BSKY_BYTES * 90 / size))
-    resize_image "${original}" "${target_dir}/${image}" "${ratio}"
-  else
-    cp "${original}" "${target_dir}/"
-  fi
+  fit_image "${original}" "${target_dir}/${image}"
 done
 
 # Create readme ---------------------------------------------------------------
