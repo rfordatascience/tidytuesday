@@ -1,0 +1,776 @@
+date,state,state_abb,state_fips,minimum_wage,minimum_wage_health_insurance,minimum_wage_small_business,minimum_wage_youth,data_source,rate_status,source,source_url,source_notes
+1959-07-28,Alaska,AK,2,1.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2016,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date."
+1963-09-01,Alaska,AK,2,1.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2017,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date."
+1968-02-01,Alaska,AK,2,2.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2018,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date."
+1974-05-01,Alaska,AK,2,2.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2019,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date. In this particular case, it appears that Quester has more data than the Alaska Dept. of Labor, and since Meer and West also has this data, we have decided to use it."
+1975-01-01,Alaska,AK,2,2.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2020,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date. In this particular case, it appears that Quester has more data than the Alaska Dept. of Labor, and since Meer and West also has this data, we have decided to use it."
+1976-01-01,Alaska,AK,2,2.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2021,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date. In this particular case, it appears that Quester has more data than the Alaska Dept. of Labor, and since Meer and West also has this data, we have decided to use it."
+1978-03-01,Alaska,AK,2,3.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2022,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date. In this particular case, it appears that Quester has more data than the Alaska Dept. of Labor, and since Meer and West also has this data, we have decided to use it. It appears that Meer and West have a date change that is different than Quester."
+1979-01-01,Alaska,AK,2,3.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - Report - Legislative Research Report on the Minimum Wage - 01.14.2023,NA,"To find the minimumw wages, we first checked what was available from the first listed source, then we found whether it matched source_2's reported value. If it did, we used source_2's available change date. In this particular case, it appears that Quester has more data than the Alaska Dept. of Labor, and since Meer and West also has this data, we have decided to use it."
+1980-01-01,Alaska,AK,2,3.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1981-01-01,Alaska,AK,2,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,NA
+1990-04-01,Alaska,AK,2,4.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1991-04-01,Alaska,AK,2,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2016,NA,NA
+1996-10-01,Alaska,AK,2,5.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2017,NA,NA
+1997-09-01,Alaska,AK,2,5.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2018,NA,NA
+2003-01-01,Alaska,AK,2,7.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2019,NA,NA
+2009-07-24,Alaska,AK,2,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2020,NA,NA
+2010-01-01,Alaska,AK,2,7.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2021,NA,NA
+2015-01-01,Alaska,AK,2,8.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2022,NA,NA
+2016-01-01,Alaska,AK,2,9.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2023,NA,NA
+2017-01-01,Alaska,AK,2,9.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Alaska - State Website - Historical Minimum Wages - 01.14.2023,NA,NA
+2018-01-01,Alaska,AK,2,9.84,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.alaska.gov/lss/whact.htm,NA,NA
+2019-01-01,Alaska,AK,2,9.89,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.alaska.gov/lss/whact.htm,NA,NA
+2020-01-01,Alaska,AK,2,10.19,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.alaska.gov/lss/whact.htm,NA,NA
+2021-01-01,Alaska,AK,2,10.34,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.alaska.gov/lss/whact.htm,NA,NA
+2023-01-01,Alaska,AK,2,10.85,NA,NA,NA,Hiring Cost Atlas extension,in force,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/lss/whact.htm,Per Alaska Department of Labor and Workforce Development: “01/01/2023 $10.85”
+2024-01-01,Alaska,AK,2,11.73,NA,NA,NA,Hiring Cost Atlas extension,in force,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/lss/whact.htm,Per Alaska Department of Labor and Workforce Development: “01/01/2024 $11.73”
+2025-01-01,Alaska,AK,2,11.91,NA,NA,NA,Hiring Cost Atlas extension,in force,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/lss/whact.htm,Per Alaska Department of Labor and Workforce Development: “01/01/2025 $11.91”
+2025-07-01,Alaska,AK,2,13.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/lss/whact.htm,Per Alaska Department of Labor and Workforce Development: “07/01/2025 $13.00”
+2026-07-01,Alaska,AK,2,14.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/lss/whhome.htm,"Per Alaska Department of Labor and Workforce Development: “As of July 1, 2026, The Alaska minimum wage is increasing from $13.00 to $14.00 per hour.”"
+2027-07-01,Alaska,AK,2,15.0,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Alaska Department of Labor and Workforce Development,https://labor.alaska.gov/news/2025/news25-11.htm,"Per Alaska Department of Labor and Workforce Development: “It will subsequently increase to $14.00 on July 1, 2026, and to $15.00 on July 1, 2027.”"
+2007-01-01,Arizona,AZ,4,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Legislation - Section 23-363 - 01.14.2016,NA,NA
+2008-01-01,Arizona,AZ,4,6.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Article - Tuscon Citizen 2007 - 01.14.2016,NA,NA
+2009-01-01,Arizona,AZ,4,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2008 - 01.14.2016,NA,NA
+2011-01-01,Arizona,AZ,4,7.3500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Resolution - Minimum Wage Resolution 2011 - 01.14.2016,NA,NA
+2012-01-01,Arizona,AZ,4,7.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Resolution - Minimum Wage Resolution 2012 - 01.14.2016,NA,NA
+2013-01-01,Arizona,AZ,4,7.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Resolution - Minimum Wage Resolution 2013 - 01.14.2016,NA,NA
+2014-01-01,Arizona,AZ,4,7.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Resolution - Minimum Wage Resolution 2014 - 01.14.2016,NA,NA
+2015-01-01,Arizona,AZ,4,8.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Resolution - Minimum Wage Resolution 2015 - 01.14.2016,NA,NA
+2017-01-01,Arizona,AZ,4,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Referendum – Fair Wages and Healthy Families Act,NA,http://apps.azsos.gov/election/2016/general/ballotmeasuretext/I-24-2016.pdf
+2018-01-01,Arizona,AZ,4,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Referendum – Fair Wages and Healthy Families Act,NA,http://apps.azsos.gov/election/2016/general/ballotmeasuretext/I-24-2016.pdf
+2019-01-01,Arizona,AZ,4,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Referendum – Fair Wages and Healthy Families Act,NA,http://apps.azsos.gov/election/2016/general/ballotmeasuretext/I-24-2016.pdf
+2020-01-01,Arizona,AZ,4,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arizona - Referendum – Fair Wages and Healthy Families Act,NA,http://apps.azsos.gov/election/2016/general/ballotmeasuretext/I-24-2016.pdf
+2021-01-01,Arizona,AZ,4,12.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.azica.gov/labor-minimum-wage-main-page,NA,NA
+2022-01-01,Arizona,AZ,4,12.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.azica.gov/labor-minimum-wage-main-page,NA,NA
+2023-01-01,Arizona,AZ,4,13.85,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGAZ,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2023-01-01 13.85”"
+2024-01-01,Arizona,AZ,4,14.35,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGAZ,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2024-01-01 14.35”"
+2025-01-01,Arizona,AZ,4,14.7,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGAZ,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2025-01-01 14.70”"
+2026-01-01,Arizona,AZ,4,15.15,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGAZ,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2026-01-01 15.15”"
+2027-01-01,Arizona,AZ,4,15.65,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Industrial Commission of Arizona,https://www.azica.gov/sites/default/files/2026-09/2027%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT_1.pdf,"Per Industrial Commission of Arizona: “Effective January 1, 2027, Arizona's Minimum Wage Is: $15.65 per hour”"
+1980-01-01,Arkansas,AR,5,2.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1981-01-01,Arkansas,AR,5,2.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1982-01-01,Arkansas,AR,5,2.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,NA
+1983-01-01,Arkansas,AR,5,2.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,NA
+1984-01-01,Arkansas,AR,5,3.0500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1983 - 01.14.2016,NA,NA
+1985-01-01,Arkansas,AR,5,3.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1983 - 01.14.2016,NA,NA
+1988-01-01,Arkansas,AR,5,3.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1987 - 01.14.2016,NA,NA
+1989-01-01,Arkansas,AR,5,3.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1987 - 01.14.2016,NA,NA
+1991-07-01,Arkansas,AR,5,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1991 - 01.14.2016,NA,NA
+1992-07-01,Arkansas,AR,5,4.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1991 - 01.14.2016,NA,NA
+1993-08-01,Arkansas,AR,5,4.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1993 - 01.14.2016,NA,NA
+1994-07-01,Arkansas,AR,5,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1993 - 01.14.2016,NA,NA
+1997-07-01,Arkansas,AR,5,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2016,NA,NA
+1997-10-01,Arkansas,AR,5,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2016,NA,NA
+2006-10-01,Arkansas,AR,5,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arkansas - Legislation - Section 010.14-100 - 01.14.2016,NA,NA
+2015-01-01,Arkansas,AR,5,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arkansas - Legislation - Section 010.14-100 – 01.14.2016,NA,NA
+2016-01-01,Arkansas,AR,5,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arkansas - Legislation - Section 010.14-100 – 01.14.2016,NA,NA
+2017-01-01,Arkansas,AR,5,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Arkansas - Legislation - Section 010.14-100 – 01.14.2016,NA,NA
+2019-01-01,Arkansas,AR,5,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.labor.arkansas.gov/Websites/labor/images/2018%20Initiated%20Act%20Issue%205.pdf,NA,NA
+2020-01-01,Arkansas,AR,5,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.labor.arkansas.gov/Websites/labor/images/2018%20Initiated%20Act%20Issue%205.pdf,NA,NA
+2021-01-01,Arkansas,AR,5,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.labor.arkansas.gov/Websites/labor/images/2018%20Initiated%20Act%20Issue%205.pdf,NA,NA
+1943-02-08,California,CA,6,0.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1947-06-01,California,CA,6,0.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1952-08-01,California,CA,6,0.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1957-11-15,California,CA,6,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1963-08-30,California,CA,6,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1964-08-30,California,CA,6,1.6500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1968-02-01,California,CA,6,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1976-10-18,California,CA,6,2.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1978-04-01,California,CA,6,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1979-01-01,California,CA,6,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1980-01-01,California,CA,6,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1981-01-01,California,CA,6,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1988-07-01,California,CA,6,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1996-10-01,California,CA,6,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1997-03-01,California,CA,6,5.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1997-09-01,California,CA,6,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+1998-03-01,California,CA,6,5.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2001-01-01,California,CA,6,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2002-01-01,California,CA,6,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2007-01-01,California,CA,6,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2008-01-01,California,CA,6,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2014-07-01,California,CA,6,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2016-01-01,California,CA,6,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,California - State Website - History of California Minimum Wage - 01.14.2016,NA,NA
+2017-01-01,California,CA,6,10.5,NA,10.0,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2018-01-01,California,CA,6,11.0,NA,10.5,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2019-01-01,California,CA,6,12.0,NA,11.0,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2020-01-01,California,CA,6,13.0,NA,12.0,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2021-01-01,California,CA,6,14.0,NA,13.0,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2022-01-01,California,CA,6,15.0,NA,14.0,NA,Vaghul and Zipperer (2016),NA,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,NA,small business=25 emp or less
+2023-01-01,California,CA,6,15.5,NA,NA,NA,Hiring Cost Atlas extension,in force,California Department of Industrial Relations,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,"Same rate for employers with 26 or more employees and with 25 or fewer. Per California Department of Industrial Relations: “January 1, 2023 $15.50/hour $15.50/hour”"
+2024-01-01,California,CA,6,16.0,NA,NA,NA,Hiring Cost Atlas extension,in force,California Department of Industrial Relations,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,"Per California Department of Industrial Relations: “January 1, 2024 $16.00/hour $16.00/hour”"
+2025-01-01,California,CA,6,16.5,NA,NA,NA,Hiring Cost Atlas extension,in force,California Department of Industrial Relations,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,"Per California Department of Industrial Relations: “January 1, 2025 $16.50/hour $16.50/hour”"
+2026-01-01,California,CA,6,16.9,NA,NA,NA,Hiring Cost Atlas extension,in force,California Department of Industrial Relations,https://www.dir.ca.gov/dlse/faq_minimumwage.htm,"Per California Department of Industrial Relations: “Effective January 1, 2026, the minimum wage is $16.90 per hour for all employers, not otherwise covered by a higher minimum wage specific to an industry or a locality.”"
+2027-01-01,California,CA,6,17.4,NA,NA,NA,Hiring Cost Atlas extension,scheduled,California Department of Industrial Relations,https://www.dir.ca.gov/DIRNews/2026/2026-66.html,"Per California Department of Industrial Relations: “Beginning January 1, 2027, California’s statewide minimum wage will increase to $17.40 per hour”"
+1997-08-08,Colorado,CO,8,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2016",NA,"There appears to be an issue with the year in the Colorado DOL's listing. Upong checking it in the BLS state by state changes documents, it appears the change is for 1997, not 1998. The actual day of change has been preserved, though."
+2007-01-01,Colorado,CO,8,6.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2017",NA,NA
+2008-01-01,Colorado,CO,8,7.0200000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2018",NA,NA
+2009-01-01,Colorado,CO,8,7.28,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2019",NA,NA
+2010-01-01,Colorado,CO,8,7.24,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2020",NA,NA
+2011-01-01,Colorado,CO,8,7.36,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2021",NA,NA
+2012-01-01,Colorado,CO,8,7.640000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2022",NA,NA
+2013-01-01,Colorado,CO,8,7.78,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2023",NA,NA
+2014-01-01,Colorado,CO,8,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2024",NA,NA
+2015-01-01,Colorado,CO,8,8.23,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage - 01.14.2025",NA,NA
+2016-01-01,Colorado,CO,8,8.31,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage 2016 - 06.27.2016",NA,NA
+2017-01-01,Colorado,CO,8,9.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Colorado - State Website - Department of Labor and Employment, Minimum Wage 2016 - 06.27.2016",NA,NA
+2018-01-01,Colorado,CO,8,10.200000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.colorado.gov/pacific/cdle/minimumwage,NA,NA
+2019-01-01,Colorado,CO,8,11.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.colorado.gov/pacific/cdle/minimumwage,NA,NA
+2020-01-01,Colorado,CO,8,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://cdle.colorado.gov/wage-and-hour-law/minimum-wage,NA,NA
+2021-01-01,Colorado,CO,8,12.32,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://cdle.colorado.gov/wage-and-hour-law/minimum-wage,NA,NA
+2022-01-01,Colorado,CO,8,12.56,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://cdle.colorado.gov/wage-and-hour-law/minimum-wage,NA,NA
+2023-01-01,Colorado,CO,8,13.65,NA,NA,NA,Hiring Cost Atlas extension,in force,Colorado Department of Labor and Employment,https://cdle.colorado.gov/sites/cdle/files/7%20CCR%201103-14%202023%20PAY%20CALC%20Order%20(2023)%20[accessible].pdf,Per Colorado Department of Labor and Employment: “Full Colorado minimum wage $13.65 per hour”
+2024-01-01,Colorado,CO,8,14.42,NA,NA,NA,Hiring Cost Atlas extension,in force,Colorado Department of Labor and Employment,https://cdle.colorado.gov/sites/cdle/files/2024%20COMPS%20Order%20%2339%20Poster%20English%20%5Baccessible%5D.pdf,Per Colorado Department of Labor and Employment: “Colorado Minimum Wage: inflation-adjusted annually; $14.42/hour in 2024”
+2025-01-01,Colorado,CO,8,14.81,NA,NA,NA,Hiring Cost Atlas extension,in force,Colorado Department of Labor and Employment,https://cdle.colorado.gov/sites/cdle/files/info_%2319_local_min_wages_6.17.25_accessible.pdf,Per Colorado Department of Labor and Employment: “Colorado (annually adjusted for inflation; $14.81 in 2025”
+2026-01-01,Colorado,CO,8,15.16,NA,NA,NA,Hiring Cost Atlas extension,in force,Colorado Department of Labor and Employment,https://cdle.colorado.gov/press-releases/press-release-colorado-minimum-wage-will-increase-to-1571/hour-in-2027,Per Colorado Department of Labor and Employment: “$15.71 per hour is a 3.6% increase from the current minimum wage of $15.16”
+2027-01-01,Colorado,CO,8,15.71,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Colorado Department of Labor and Employment,https://cdle.colorado.gov/press-releases/press-release-colorado-minimum-wage-will-increase-to-1571/hour-in-2027,Per Colorado Department of Labor and Employment: “Press Release: Colorado Minimum Wage will Increase to $15.71/hour in 2027”
+1951-07-01,Connecticut,CT,9,0.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2016,NA,NA
+1957-10-01,Connecticut,CT,9,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2017,NA,NA
+1961-10-01,Connecticut,CT,9,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2018,NA,NA
+1963-10-01,Connecticut,CT,9,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2019,NA,NA
+1967-07-01,Connecticut,CT,9,1.4000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2020,NA,NA
+1968-07-01,Connecticut,CT,9,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2021,NA,NA
+1971-04-19,Connecticut,CT,9,1.61,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2022,NA,NA
+1971-10-01,Connecticut,CT,9,1.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2023,NA,NA
+1974-05-01,Connecticut,CT,9,2.0100000000000002,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2024,NA,NA
+1975-01-01,Connecticut,CT,9,2.0100000000000002,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2025,NA,NA
+1976-01-01,Connecticut,CT,9,2.21,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2026,NA,NA
+1977-01-01,Connecticut,CT,9,2.31,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2027,NA,NA
+1978-01-01,Connecticut,CT,9,2.66,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2028,NA,NA
+1979-01-01,Connecticut,CT,9,2.91,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2029,NA,NA
+1980-01-01,Connecticut,CT,9,3.12,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2030,NA,NA
+1981-01-01,Connecticut,CT,9,3.37,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2031,NA,NA
+1987-10-01,Connecticut,CT,9,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2032,NA,NA
+1988-10-01,Connecticut,CT,9,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2033,NA,NA
+1991-04-01,Connecticut,CT,9,4.2700000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2034,NA,NA
+1996-10-01,Connecticut,CT,9,4.7700000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2035,NA,NA
+1997-09-01,Connecticut,CT,9,5.18,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2036,NA,NA
+1999-01-01,Connecticut,CT,9,5.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2037,NA,NA
+2000-01-01,Connecticut,CT,9,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2038,NA,NA
+2001-01-01,Connecticut,CT,9,6.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2039,NA,NA
+2002-01-01,Connecticut,CT,9,6.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2040,NA,NA
+2003-01-01,Connecticut,CT,9,6.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2041,NA,NA
+2004-01-01,Connecticut,CT,9,7.1000000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2042,NA,NA
+2006-01-01,Connecticut,CT,9,7.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2043,NA,NA
+2007-01-01,Connecticut,CT,9,7.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2044,NA,NA
+2009-01-01,Connecticut,CT,9,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2045,NA,NA
+2010-01-01,Connecticut,CT,9,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2046,NA,NA
+2014-01-01,Connecticut,CT,9,8.700000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2047,NA,NA
+2015-01-01,Connecticut,CT,9,9.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - State Website - Department of Labor History of Minimum Wage Rates - 01.14.2048,NA,NA
+2016-01-01,Connecticut,CT,9,9.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - Legislation - Section 31-60 - 06.27.2016,NA,NA
+2017-01-01,Connecticut,CT,9,10.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Connecticut - Legislation - Section 31-58 – accessed 04-01-2017,NA,https://www.cga.ct.gov/2014/ACT/PA/2014PA-00001-R00SB-00032-PA.htm
+2019-10-01,Connecticut,CT,9,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www1.ctdol.state.ct.us/lmi/ctminimumwage.asp,NA,NA
+2020-09-01,Connecticut,CT,9,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www1.ctdol.state.ct.us/lmi/ctminimumwage.asp,NA,NA
+2021-08-01,Connecticut,CT,9,13.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www1.ctdol.state.ct.us/lmi/ctminimumwage.asp,NA,NA
+2022-07-01,Connecticut,CT,9,14.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www1.ctdol.state.ct.us/lmi/ctminimumwage.asp,NA,NA
+2023-06-01,Connecticut,CT,9,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Connecticut Department of Labor,https://portal.ct.gov/dol/divisions/wage-and-workplace-standards,"Per Connecticut Department of Labor: “$15.00 effective on June 1, 2023”"
+2024-01-01,Connecticut,CT,9,15.69,NA,NA,NA,Hiring Cost Atlas extension,in force,Connecticut Department of Labor,https://portal.ct.gov/dol/divisions/wage-and-workplace-standards,"Per Connecticut Department of Labor: “$15.69 effective on January 1, 2024”"
+2025-01-01,Connecticut,CT,9,16.35,NA,NA,NA,Hiring Cost Atlas extension,in force,Connecticut Department of Labor,https://portal.ct.gov/dol/divisions/wage-and-workplace-standards,"Per Connecticut Department of Labor: “$16.35 effective on January 1, 2025”"
+2026-01-01,Connecticut,CT,9,16.94,NA,NA,NA,Hiring Cost Atlas extension,in force,Office of the Governor of Connecticut,https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase,"Per Office of the Governor of Connecticut: “Connecticut's minimum wage will adjust to $17.48 per hour beginning January 1, 2027—an increase from the 2026 rate of $16.94 per hour.”"
+2027-01-01,Connecticut,CT,9,17.48,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Office of the Governor of Connecticut,https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase,"Per Office of the Governor of Connecticut: “Governor Lamont Announces Connecticut’s Minimum Wage Will Increase to $17.48 on January 1, 2027”"
+1987-05-20,Delaware,DE,10,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1987 - 01.14.2016,NA,NA
+1996-04-15,Delaware,DE,10,4.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+1997-01-01,Delaware,DE,10,5.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+1999-05-01,Delaware,DE,10,5.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1999 - 01.14.2016,NA,NA
+2000-10-01,Delaware,DE,10,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2000 - 01.14.2016,NA,NA
+2007-01-01,Delaware,DE,10,6.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2006 - 01.14.2016,NA,NA
+2008-01-01,Delaware,DE,10,7.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2006 - 01.14.2017,NA,NA
+2014-06-01,Delaware,DE,10,7.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Delaware - State Website - Governor Signs Legislation to Raise Minimum Wage 2014 - 01.14.2016,NA,NA
+2015-06-01,Delaware,DE,10,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Delaware - State Website - Department of Labor Minimum Wage 2015 - 01.14.2016,NA,NA
+2019-01-01,Delaware,DE,10,8.75,NA,NA,8.25,Vaghul and Zipperer (2016),NA,https://dia.delawareworks.com/labor-law/documents/Labor%20Law%20Poster.pdf?20180928,NA,NA
+2019-10-01,Delaware,DE,10,9.25,NA,NA,8.75,Vaghul and Zipperer (2016),NA,https://dia.delawareworks.com/labor-law/documents/Labor%20Law%20Poster.pdf?20180928,NA,NA
+2022-01-01,Delaware,DE,10,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://laborfiles.delaware.gov/main/dia/olle/Labor%20Law%20Poster.pdf,NA,NA
+2023-01-01,Delaware,DE,10,11.75,NA,NA,NA,Hiring Cost Atlas extension,in force,"Delaware General Assembly, Delaware Code",https://delcode.delaware.gov/title19/c009/index.html,"Per Delaware General Assembly, Delaware Code: “Not less than $11.75 per hour effective January 1, 2023;”"
+2024-01-01,Delaware,DE,10,13.25,NA,NA,NA,Hiring Cost Atlas extension,in force,"Delaware General Assembly, Delaware Code",https://delcode.delaware.gov/title19/c009/index.html,"Per Delaware General Assembly, Delaware Code: “Not less than $13.25 per hour effective January 1, 2024;”"
+2025-01-01,Delaware,DE,10,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Delaware Department of Labor,https://industrialaffairs.delaware.gov/en-us/knowledgebase-employee/what-is-the-current-minimum-wage-in-delaware,"Per Delaware Department of Labor: “As of January 1, 2025, the minimum wage is $15.00 per hour.”"
+1980-03-17,District of Columbia,DC,11,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,Only basic minimum wage changes (occupation-specific changes are not included in our series)
+1981-10-31,District of Columbia,DC,11,3.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,Only basic minimum wage changes (occupation-specific changes are not included in our series)
+1987-12-18,District of Columbia,DC,11,4.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1987 - 01.14.2016,NA,Only basic minimum wage changes (occupation-specific changes are not included in our series)
+1993-10-01,District of Columbia,DC,11,5.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1993 - 01.14.2016,NA,NA
+1996-10-01,District of Columbia,DC,11,5.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+1997-09-01,District of Columbia,DC,11,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+2005-01-01,District of Columbia,DC,11,6.6000000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - Legislation - Section 32–1003 - 01.14.2016,NA,NA
+2006-01-01,District of Columbia,DC,11,7.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - Legislation - Section 32–1003 - 01.14.2016,NA,NA
+2008-07-24,District of Columbia,DC,11,7.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster 2008 - 01.14.2016,NA,NA
+2009-07-24,District of Columbia,DC,11,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster 2008 - 01.14.2017,NA,"Since this information is based on the code that says DC's minimum wage is the Federal Minimum wage plus $1, when the federal minimum wage changed to 7.25 on 7/24/2009, we assumed this change was effective on 7/24."
+2014-07-01,District of Columbia,DC,11,9.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster 2014 - 01.14.2016,NA,NA
+2015-07-01,District of Columbia,DC,11,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster 2014 - 01.14.2017,NA,NA
+2016-07-01,District of Columbia,DC,11,11.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster 2014 - 01.14.2018,NA,NA
+2017-07-01,District of Columbia,DC,11,12.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster,NA,NA
+2018-07-01,District of Columbia,DC,11,13.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster,NA,NA
+2019-07-01,District of Columbia,DC,11,14.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster,NA,NA
+2020-07-01,District of Columbia,DC,11,15.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster,NA,NA
+2021-07-01,District of Columbia,DC,11,15.200000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,District of Columbia - State Website - Minimum Wage Poster,NA,NA
+2023-07-01,District of Columbia,DC,11,17.0,NA,NA,NA,Hiring Cost Atlas extension,in force,DC Department of Employment Services,https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2023%20Minimum%20Wage%20Increase%20Notice%20FINAL.pdf,"Per DC Department of Employment Services: “Beginning July 1, 2023, the minimum wage in the District of Columbia will increase from $16.10 per hour to $17.00 per hour for all workers”"
+2024-07-01,District of Columbia,DC,11,17.5,NA,NA,NA,Hiring Cost Atlas extension,in force,DC Department of Employment Services,https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/DOES_OWH%202024%20Minimum%20Wage%20Increase%20Notice.pdf,"Per DC Department of Employment Services: “$17.00 per hour to $17.50 per hour for all workers, regardless of size of employer”"
+2025-07-01,District of Columbia,DC,11,17.95,NA,NA,NA,Hiring Cost Atlas extension,in force,DC Department of Employment Services,https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2025%20Minimum%20Wage%20Increase%20Notice_8-29-25.pdf,"Per DC Department of Employment Services: “increase from $17.50 per hour to $17.95 per hour for all workers, regardless of size of employer”"
+2026-07-01,District of Columbia,DC,11,18.4,NA,NA,NA,Hiring Cost Atlas extension,in force,DC Department of Employment Services,https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2026%20Minimum%20Wage%20Increase%20Notice.pdf,"Per DC Department of Employment Services: “Beginning July 1, 2026, the minimum wage in the District of Columbia will increase from $17.95 per hour to $18.40 per hour for all workers, regardless of size of employer.”"
+2005-05-02,Florida,FL,12,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2016,NA,NA
+2006-01-01,Florida,FL,12,6.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2017,NA,NA
+2007-01-01,Florida,FL,12,6.67,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2018,NA,NA
+2008-01-01,Florida,FL,12,6.79,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2019,NA,NA
+2009-01-01,Florida,FL,12,7.21,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2020,NA,NA
+2009-07-24,Florida,FL,12,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2021,NA,NA
+2011-06-01,Florida,FL,12,7.3100000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2022,NA,NA
+2012-01-01,Florida,FL,12,7.67,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2023,NA,NA
+2013-01-01,Florida,FL,12,7.79,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2024,NA,NA
+2014-01-01,Florida,FL,12,7.930000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2025,NA,NA
+2015-01-01,Florida,FL,12,8.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2026,NA,NA
+2017-01-01,Florida,FL,12,8.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida - State Website - Department of Economic Opportunity Minimum Wage History - 01.14.2026,NA,NA
+2018-01-01,Florida,FL,12,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida min wage poster,NA,NA
+2019-01-01,Florida,FL,12,8.46,NA,NA,NA,Vaghul and Zipperer (2016),NA,Florida min wage poster,NA,NA
+2020-01-01,Florida,FL,12,8.56,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://floridajobs.org/docs/default-source/business-growth-and-partnerships/for-employers/posters-and-required-notices/2021-minimum-wage/poster-fl-minimum-wage-2021-english.pdf?sfvrsn=74a4bb0_2,NA,NA
+2021-09-30,Florida,FL,12,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://floridajobs.org/docs/default-source/business-growth-and-partnerships/for-employers/posters-and-required-notices/2021-minimum-wage/september-2021/florida-minimum-wage-september-2021-announcement.pdf?sfvrsn=c12151b0_4,NA,NA
+2022-09-30,Florida,FL,12,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://floridajobs.org/docs/default-source/business-growth-and-partnerships/for-employers/posters-and-required-notices/2021-minimum-wage/september-2021/florida-minimum-wage-september-2021-announcement.pdf?sfvrsn=c12151b0_4,NA,NA
+2023-09-30,Florida,FL,12,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,FloridaCommerce,https://floridajobs.org/docs/business-growth-and-partnerships/for-employers/posters-and-required-notices/2026-minimum-wage/2000-2026-florida-minimum-wage-history5da9bc5887b74ff9979513db8aead815.pdf?sfvrsn=c91ef3b4_1,Per FloridaCommerce: “2023 $7.25 $12.00 $1.00 9/30/2023 – 9/29/2024”
+2024-09-30,Florida,FL,12,13.0,NA,NA,NA,Hiring Cost Atlas extension,in force,FloridaCommerce,https://floridajobs.org/docs/business-growth-and-partnerships/for-employers/posters-and-required-notices/2026-minimum-wage/2000-2026-florida-minimum-wage-history5da9bc5887b74ff9979513db8aead815.pdf?sfvrsn=c91ef3b4_1,Per FloridaCommerce: “2024 $7.25 $13.00 $1.00 9/30/2024 – 9/29/2025”
+2025-09-30,Florida,FL,12,14.0,NA,NA,NA,Hiring Cost Atlas extension,in force,FloridaCommerce,https://floridajobs.org/docs/business-growth-and-partnerships/for-employers/posters-and-required-notices/2026-minimum-wage/2000-2026-florida-minimum-wage-history5da9bc5887b74ff9979513db8aead815.pdf?sfvrsn=c91ef3b4_1,Per FloridaCommerce: “2025 $7.25 $14.00 $1.00 9/30/2025 – 9/29/2026”
+2026-09-30,Florida,FL,12,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,FloridaCommerce,https://floridajobs.org/florida-minimum-wage,"Per FloridaCommerce: “Effective September 30, 2026, the Florida minimum wage will be $15.00 per hour.”"
+2022-12-31,Georgia,GA,13,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,NA,NA,NA
+1945-07-01,Hawaii,HI,15,0.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2016,NA,NA
+1958-07-01,Hawaii,HI,15,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2017,NA,NA
+1962-07-01,Hawaii,HI,15,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2018,NA,NA
+1964-01-01,Hawaii,HI,15,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2019,NA,NA
+1969-07-01,Hawaii,HI,15,1.4000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2020,NA,NA
+1970-01-01,Hawaii,HI,15,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2021,NA,NA
+1974-07-01,Hawaii,HI,15,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2022,NA,NA
+1975-01-01,Hawaii,HI,15,2.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2023,NA,NA
+1978-07-01,Hawaii,HI,15,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2024,NA,NA
+1979-07-01,Hawaii,HI,15,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2025,NA,NA
+1980-07-01,Hawaii,HI,15,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2026,NA,NA
+1981-07-01,Hawaii,HI,15,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2027,NA,NA
+1988-01-01,Hawaii,HI,15,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2028,NA,NA
+1992-04-01,Hawaii,HI,15,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2029,NA,NA
+1993-01-01,Hawaii,HI,15,5.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2030,NA,NA
+2002-01-01,Hawaii,HI,15,5.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2031,NA,NA
+2003-01-01,Hawaii,HI,15,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2032,NA,NA
+2006-01-01,Hawaii,HI,15,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2033,NA,NA
+2007-01-01,Hawaii,HI,15,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2034,NA,NA
+2015-01-01,Hawaii,HI,15,7.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - A Short History of the Minimum Wage - 01.14.2035,NA,NA
+2016-01-01,Hawaii,HI,15,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - Minimum Wage and Overtime - 06.27.2016,NA,NA
+2017-01-01,Hawaii,HI,15,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - Minimum Wage and Overtime - 06.27.2016,NA,NA
+2018-01-01,Hawaii,HI,15,10.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - Minimum Wage and Overtime - 06.27.2016,NA,NA
+2022-10-01,Hawaii,HI,15,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Hawaii - State Website - Minimum Wage and Overtime - 06.27.2016,NA,NA
+2024-01-01,Hawaii,HI,15,14.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Hawaii Department of Labor and Industrial Relations,https://labor.hawaii.gov/wsd/minimum-wage/,"Per Hawaii Department of Labor and Industrial Relations: “$14.00 per hour beginning January 1, 2024;”"
+2026-01-01,Hawaii,HI,15,16.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Hawaii Department of Labor and Industrial Relations,https://labor.hawaii.gov/wsd/minimum-wage/,"Per Hawaii Department of Labor and Industrial Relations: “$16.00 per hour beginning January 1, 2026; and”"
+2022-12-31,Idaho,ID,16,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,NA,NA,NA
+1984-01-01,Illinois,IL,17,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1983 - 01.14.2016,NA,NA
+1985-07-01,Illinois,IL,17,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1983 - 01.14.2016,NA,NA
+2004-01-01,Illinois,IL,17,5.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2003 - 01.14.2016,NA,NA
+2005-01-01,Illinois,IL,17,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2003 - 01.14.2016,NA,NA
+2007-07-01,Illinois,IL,17,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2008-07-01,Illinois,IL,17,7.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2009-07-01,Illinois,IL,17,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2010-07-01,Illinois,IL,17,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2020-01-01,Illinois,IL,17,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www2.illinois.gov/idol/Laws-Rules/FLS/Pages/minimum-wage-rates-by-year.aspx,NA,NA
+2020-07-01,Illinois,IL,17,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www2.illinois.gov/idol/Laws-Rules/FLS/Pages/minimum-wage-rates-by-year.aspx,NA,NA
+2021-01-01,Illinois,IL,17,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www2.illinois.gov/idol/Laws-Rules/FLS/Pages/minimum-wage-rates-by-year.aspx,NA,NA
+2022-01-01,Illinois,IL,17,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www2.illinois.gov/idol/Laws-Rules/FLS/Pages/minimum-wage-rates-by-year.aspx,NA,NA
+2023-01-01,Illinois,IL,17,13.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Illinois Department of Labor,https://labor.illinois.gov/content/dam/soi/en/web/idol/news/documents/12.28.2022%202023%20Minimum%20Wage%20Increase.pdf,"Per Illinois Department of Labor: “1, 2023, making the new required minimum wage $13 an hour.”"
+2024-01-01,Illinois,IL,17,14.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGIL,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2024-01-01 14.00”"
+2025-01-01,Illinois,IL,17,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Illinois Department of Labor,https://labor.illinois.gov/news/press-release.30747.html,Per Illinois Department of Labor: “Workers will see an increase of $1 per hour from $14 to $15. The minimum wage for tipped workers will rise to $9 per hour”
+1989-07-01,Iowa,IA,19,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1990-01-01,Iowa,IA,19,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1991-01-01,Iowa,IA,19,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1992-01-01,Iowa,IA,19,4.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1996-10-01,Iowa,IA,19,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+1997-09-01,Iowa,IA,19,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+2007-04-01,Iowa,IA,19,6.2,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2008-01-01,Iowa,IA,19,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2007-06-26,Kentucky,KY,21,5.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Kentucky - State Website - New Minimum Wage Takes Effect June 26, 2007 - 01.14.2016",NA,NA
+2008-07-01,Kentucky,KY,21,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Kentucky - State Website - New Minimum Wage Takes Effect June 26, 2007 - 01.14.2017",NA,NA
+2009-07-01,Kentucky,KY,21,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Kentucky - State Website - New Minimum Wage Takes Effect June 26, 2007 - 01.14.2018",NA,NA
+1959-10-15,Maine,ME,23,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2016,NA,NA
+1965-10-15,Maine,ME,23,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2017,NA,NA
+1966-10-15,Maine,ME,23,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2018,NA,NA
+1967-10-15,Maine,ME,23,1.4000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2019,NA,NA
+1968-10-15,Maine,ME,23,1.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2020,NA,NA
+1969-10-15,Maine,ME,23,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2021,NA,NA
+1971-09-23,Maine,ME,23,1.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2022,NA,NA
+1973-10-03,Maine,ME,23,1.9000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2023,NA,NA
+1974-05-01,Maine,ME,23,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2024,NA,NA
+1975-01-01,Maine,ME,23,2.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2025,NA,NA
+1975-10-01,Maine,ME,23,2.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2026,NA,NA
+1978-01-01,Maine,ME,23,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2027,NA,NA
+1979-01-01,Maine,ME,23,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2028,NA,NA
+1980-01-01,Maine,ME,23,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2029,NA,NA
+1981-01-01,Maine,ME,23,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2030,NA,NA
+1985-01-01,Maine,ME,23,3.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2031,NA,NA
+1986-01-01,Maine,ME,23,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2032,NA,NA
+1987-01-01,Maine,ME,23,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2033,NA,NA
+1989-01-01,Maine,ME,23,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2034,NA,NA
+1990-01-01,Maine,ME,23,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2035,NA,NA
+1991-04-01,Maine,ME,23,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2036,NA,NA
+1996-10-01,Maine,ME,23,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2037,NA,NA
+1997-09-01,Maine,ME,23,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2038,NA,NA
+2002-01-01,Maine,ME,23,5.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2039,NA,NA
+2003-01-01,Maine,ME,23,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2040,NA,NA
+2004-10-01,Maine,ME,23,6.3500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2041,NA,NA
+2005-10-01,Maine,ME,23,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2042,NA,NA
+2006-10-01,Maine,ME,23,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2043,NA,NA
+2007-10-01,Maine,ME,23,7.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2044,NA,NA
+2008-10-01,Maine,ME,23,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2045,NA,NA
+2009-10-01,Maine,ME,23,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website - Department of Labor History of Maine's Minimum Wage Rate - 01.14.2046,NA,NA
+2017-01-01,Maine,ME,23,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website – Department of Labor,NA,NA
+2018-01-01,Maine,ME,23,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website – Department of Labor,NA,NA
+2019-01-01,Maine,ME,23,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website – Department of Labor,NA,NA
+2020-01-01,Maine,ME,23,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website – Department of Labor,NA,NA
+2021-01-01,Maine,ME,23,12.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maine - State Website – Department of Labor,NA,NA
+2022-01-01,Maine,ME,23,12.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.maine.gov/labor/news_events/article.shtml?id=5636664,NA,NA
+2023-01-01,Maine,ME,23,13.8,NA,NA,NA,Hiring Cost Atlas extension,in force,Maine Department of Labor,https://www.maine.gov/labor/labor_laws/minwagehistory.html,Per Maine Department of Labor: “01-01-23 $13.80”
+2024-01-01,Maine,ME,23,14.15,NA,NA,NA,Hiring Cost Atlas extension,in force,Maine Department of Labor,https://www.maine.gov/labor/labor_laws/minwagehistory.html,Per Maine Department of Labor: “01-01-24 $14.15”
+2025-01-01,Maine,ME,23,14.65,NA,NA,NA,Hiring Cost Atlas extension,in force,Maine Department of Labor,https://www.maine.gov/labor/labor_laws/minwagehistory.html,Per Maine Department of Labor: “01-01-25 $14.65”
+2026-01-01,Maine,ME,23,15.1,NA,NA,NA,Hiring Cost Atlas extension,in force,Maine Department of Labor,https://www.maine.gov/labor/docs/2027/posters/English_minimum_wage.pdf,"Per Maine Department of Labor: “Agriculture and Non-Agriculture Minimum Wage is $15.10 per hour effective January 1, 2026”"
+2027-01-01,Maine,ME,23,15.7,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Maine Department of Labor,https://www.maine.gov/labor/docs/2027/posters/English_minimum_wage.pdf,"Per Maine Department of Labor: “As of January 1, 2027, the Agriculture and Non-Agriculture minimum wage will increase to $15.70”"
+2007-01-01,Maryland,MD,24,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2006 - 01.14.2016,NA,NA
+2008-07-24,Maryland,MD,24,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2008 - 01.14.2016,NA,NA
+2015-01-01,Maryland,MD,24,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maryland - State Website - History of Minimum Wage - 01.14.2016,NA,NA
+2015-07-01,Maryland,MD,24,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maryland - State Website - History of Minimum Wage - 01.14.2017,NA,NA
+2016-07-01,Maryland,MD,24,8.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maryland - State Website - Minimum Wage and Overtime Law - 06.27.2016,NA,NA
+2017-07-01,Maryland,MD,24,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maryland - State Website - Minimum Wage and Overtime Law - 06.27.2016,NA,NA
+2018-07-01,Maryland,MD,24,10.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Maryland - State Website - Minimum Wage and Overtime Law - 06.27.2016,NA,NA
+2020-01-01,Maryland,MD,24,11.0,NA,11.0,NA,Vaghul and Zipperer (2016),NA,https://www.dllr.state.md.us/labor/wages/wagehrfacts.shtml,NA,NA
+2021-01-01,Maryland,MD,24,11.75,NA,11.6,NA,Vaghul and Zipperer (2016),NA,https://www.dllr.state.md.us/labor/wages/wagehrfacts.shtml,NA,NA
+2022-01-01,Maryland,MD,24,12.5,NA,12.200000000000001,NA,Vaghul and Zipperer (2016),NA,https://www.dllr.state.md.us/labor/wages/wagehrfacts.shtml,NA,NA
+2023-01-01,Maryland,MD,24,13.25,NA,NA,NA,Hiring Cost Atlas extension,in force,"Maryland General Assembly, Maryland Code",https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-413&enactments=false,"Per Maryland General Assembly, Maryland Code: “for the 12–month period beginning January 1, 2023, $13.25 per hour;”"
+2024-01-01,Maryland,MD,24,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Maryland Department of Labor,https://www.labor.maryland.gov/labor/wages/wagehrfacts.shtml,Per Maryland Department of Labor: “Most employees must be paid at least the Maryland State Minimum Wage Rate of $15 per hour”
+1981-01-01,Massachusetts,MA,25,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1986-07-01,Massachusetts,MA,25,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1987-07-01,Massachusetts,MA,25,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1988-07-01,Massachusetts,MA,25,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1996-01-01,Massachusetts,MA,25,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1995 - 01.14.2016,NA,NA
+1997-01-01,Massachusetts,MA,25,5.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1995 - 01.14.2016,NA,NA
+2000-01-01,Massachusetts,MA,25,6.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1999 - 01.14.2016,NA,NA
+2001-01-01,Massachusetts,MA,25,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1999 - 01.14.2016,NA,NA
+2007-01-01,Massachusetts,MA,25,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2006 - 01.14.2016,NA,NA
+2008-01-01,Massachusetts,MA,25,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Massachusetts - Report - Current Minimum Wage 2008 - 01.14.2016,NA,NA
+2015-01-01,Massachusetts,MA,25,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Massachusetts - Article - Minimum Wage Rate to Increase Starting January 1, 2015 - 01.14.2016",NA,NA
+2016-01-01,Massachusetts,MA,25,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Massachusetts - Legislation - Chapter 151, Section 1 - 01.14.2016",NA,NA
+2017-01-01,Massachusetts,MA,25,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://malegislature.gov/Laws/SessionLaws/Acts/2014/Chapter144,NA,NA
+2019-01-01,Massachusetts,MA,25,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage,NA,NA
+2020-01-01,Massachusetts,MA,25,12.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage,NA,NA
+2021-01-01,Massachusetts,MA,25,13.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage,NA,NA
+2022-01-01,Massachusetts,MA,25,14.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage,NA,NA
+2023-01-01,Massachusetts,MA,25,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Massachusetts Attorney General’s Office,https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage,"Per Massachusetts Attorney General’s Office: “Effective January 1, 2023, the minimum wage is $15.00 per hour and the service rate is $6.75”"
+1997-05-01,Michigan,MI,26,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2016,NA,NA
+1997-09-01,Michigan,MI,26,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2017,NA,NA
+2006-10-01,Michigan,MI,26,6.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Michigan - State Website - Minimum Wage Rate Set to Increase on July 1, 2008 - 01.14.2016",NA,NA
+2007-07-01,Michigan,MI,26,7.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Michigan - State Website - Minimum Wage Rate Set to Increase on July 1, 2008 - 01.14.2016",NA,NA
+2008-07-01,Michigan,MI,26,7.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Michigan - State Website - Minimum Wage Rate Set to Increase on July 1, 2008 - 01.14.2016",NA,NA
+2014-09-01,Michigan,MI,26,8.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Michigan - State Website - What is the Michigan Minimum Wage? - 01.14.2016,NA,NA
+2016-01-01,Michigan,MI,26,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Michigan - State Website - What is the Michigan Minimum Wage? - 01.14.2016,NA,NA
+2017-01-01,Michigan,MI,26,8.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Michigan - State Website - What is the Michigan Minimum Wage? - 01.14.2016,NA,NA
+2018-01-01,Michigan,MI,26,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Michigan - State Website - What is the Michigan Minimum Wage? - 01.14.2016,NA,NA
+2019-04-01,Michigan,MI,26,9.450000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://www.michigan.gov/ag/0,4534,7-359-81903_82404_82407---,00.html",NA,NA
+2020-01-01,Michigan,MI,26,9.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://www.michigan.gov/leo/0,5863,7-336-94422_59886_102649-486303--,00.html",NA,NA
+2021-01-01,Michigan,MI,26,9.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://www.michigan.gov/leo/0,5863,7-336-94422_59886_102649-486303--,00.html",NA,no change due to high unemployment
+2022-01-01,Michigan,MI,26,9.870000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://www.michigan.gov/leo/0,5863,7-336-76741-573361--,00.html",NA,NA
+2023-01-01,Michigan,MI,26,10.1,NA,NA,NA,Hiring Cost Atlas extension,in force,Michigan Department of Labor and Economic Opportunity,https://www.michigan.gov/leo/news/2022/12/05/michigan-minimum-wage-set-to-increase-on-january-1-2023,"Per Michigan Department of Labor and Economic Opportunity: “On January 1, 2023, Michigan's minimum wage rate will increase from $9.87 to $10.10 per hour”"
+2024-01-01,Michigan,MI,26,10.33,NA,NA,NA,Hiring Cost Atlas extension,in force,Michigan Department of Labor and Economic Opportunity,https://www.michigan.gov/leo/news/2023/11/03/michigan-minimum-wage-set-to-increase-on-january-1-2024,"Per Michigan Department of Labor and Economic Opportunity: “On January 1, 2024, Michigan's minimum wage rate will increase from $10.10 to $10.33 per hour”"
+2025-02-21,Michigan,MI,26,12.48,NA,NA,NA,Hiring Cost Atlas extension,in force,Michigan Department of Labor and Economic Opportunity,https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/WAGE-HOUR/WHD-99xx-Information-Sheets/WHD-9904-MW-optional-posting/whd9904_MW-posting-Required_single-page_-schedule-Updated-to-2202025.pdf,"Per Michigan Department of Labor and Economic Opportunity: “February 21, 2025 $12.48”"
+2026-01-01,Michigan,MI,26,13.73,NA,NA,NA,Hiring Cost Atlas extension,in force,Michigan Department of Labor and Economic Opportunity,https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/WAGE-HOUR/WHD-99xx-Information-Sheets/WHD-9904-MW-optional-posting/whd9904_MW-posting-Required_single-page_-schedule-Updated-to-2202025.pdf,"Per Michigan Department of Labor and Economic Opportunity: “January 1, 2026 $13.73 $5.49 $8.24 $11.67”"
+2027-01-01,Michigan,MI,26,15.0,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Michigan Department of Labor and Economic Opportunity,https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/min-wage,"Per Michigan Department of Labor and Economic Opportunity: “Effective January 1, 2027, the minimum wage rate is $15.00 per hour.”"
+1974-01-01,Minnesota,MN,27,1.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2016,NA,NA
+1976-01-01,Minnesota,MN,27,2.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2016,NA,NA
+1980-01-01,Minnesota,MN,27,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1981-01-01,Minnesota,MN,27,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1982-01-01,Minnesota,MN,27,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1988-01-01,Minnesota,MN,27,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1988 - 01.14.2016,NA,NA
+1989-01-01,Minnesota,MN,27,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2016,NA,NA
+1990-01-01,Minnesota,MN,27,3.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2016,NA,NA
+1991-01-01,Minnesota,MN,27,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1997-09-01,Minnesota,MN,27,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2016,NA,NA
+1998-01-01,Minnesota,MN,27,5.15,NA,4.9,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2017,NA,NA
+2005-08-01,Minnesota,MN,27,6.15,NA,5.25,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2018,NA,NA
+2008-07-24,Minnesota,MN,27,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2019,NA,NA
+2009-07-24,Minnesota,MN,27,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Minnesota - Report - Minimum Wage 2013 - 01.14.2020,NA,NA
+2014-08-01,Minnesota,MN,27,8.0,NA,6.5,NA,Vaghul and Zipperer (2016),NA,"Minnesota - State Website - Minnesota Minimum Wage Increases August 1, 2014 - 01.14.2016",NA,NA
+2015-08-01,Minnesota,MN,27,9.0,NA,7.25,NA,Vaghul and Zipperer (2016),NA,"Minnesota - State Website - Minimum Wage increases August 1, 2015 - 01.14.2016",NA,NA
+2016-08-01,Minnesota,MN,27,9.5,NA,7.75,7.75,Vaghul and Zipperer (2016),NA,Minnesota - State Website - Minimum Wage Poster 2015 - 01.14.2016,NA,NA
+2018-01-01,Minnesota,MN,27,9.65,NA,7.87,7.87,Vaghul and Zipperer (2016),NA,Minnesota - State Website,NA,NA
+2019-01-01,Minnesota,MN,27,9.86,NA,8.040000000000001,8.04,Vaghul and Zipperer (2016),NA,https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota,NA,NA
+2020-01-01,Minnesota,MN,27,10.0,NA,8.15,8.15,Vaghul and Zipperer (2016),NA,https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota,NA,NA
+2021-01-01,Minnesota,MN,27,10.08,NA,8.21,8.21,Vaghul and Zipperer (2016),NA,https://www.dli.mn.gov/news/new-year-new-minimum-wage-rate-jan-1-2021,NA,NA
+2022-01-01,Minnesota,MN,27,10.33,NA,8.42,8.42,Vaghul and Zipperer (2016),NA,"https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota#:~:text=Minnesota's%20minimum%2Dwage%20rates%20will,for%20other%20state%20minimum%20wages.",NA,NA
+2023-01-01,Minnesota,MN,27,10.59,NA,NA,NA,Hiring Cost Atlas extension,in force,Minnesota Department of Labor and Industry,https://www.dli.mn.gov/sites/default/files/pdf/minimum_wage_report_2025.pdf,"Large-employer rate (one rate for all employers from Jan. 1, 2025). Per Minnesota Department of Labor and Industry: “1/1/2023 $10.59 $8.63”"
+2024-01-01,Minnesota,MN,27,10.85,NA,NA,NA,Hiring Cost Atlas extension,in force,Minnesota Department of Labor and Industry,https://www.dli.mn.gov/news/new-year-new-minimum-wage-rates-jan-1-2024,"Large-employer rate (one rate for all employers from Jan. 1, 2025). Per Minnesota Department of Labor and Industry: “Large employers – with annual gross revenues of at least $500,000 – must pay at least $10.85 an hour.”"
+2025-01-01,Minnesota,MN,27,11.13,NA,NA,NA,Hiring Cost Atlas extension,in force,Minnesota Department of Labor and Industry,https://www.dli.mn.gov/news/new-year-new-minimum-wage-rates-jan-1-2025,"Per Minnesota Department of Labor and Industry: “Minnesota's minimum-wage rates will be adjusted for inflation Jan. 1, 2025, to $11.13 an hour for all employers”"
+2026-01-01,Minnesota,MN,27,11.41,NA,NA,NA,Hiring Cost Atlas extension,in force,Minnesota Department of Labor and Industry,https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota,"Per Minnesota Department of Labor and Industry: “Amount as of Jan. 1, 2026 Amount as of Jan. 1, 2027 State minimum wage $11.41 an hour $11.87 an hour”"
+2027-01-01,Minnesota,MN,27,11.87,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Minnesota Department of Labor and Industry,https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota,"Per Minnesota Department of Labor and Industry: “Effective Jan. 1, 2027 , Minnesota’s minimum-wage rate will be adjusted for inflation to $11.87 an hour for all employers in the state.”"
+2007-01-01,Missouri,MO,29,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2006 - 01.14.2016,NA,NA
+2008-01-01,Missouri,MO,29,6.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Missouri - State Website - Minimum Wage Poster 2008 - 01.14.2016,NA,NA
+2009-01-01,Missouri,MO,29,7.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2008 - 01.14.2016,NA,NA
+2013-01-01,Missouri,MO,29,7.3500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Missouri - Article - CBS St. Louis 2013 - 01.14.2016,NA,NA
+2014-01-01,Missouri,MO,29,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Missouri - Article - The Kansas City Star 2014 - 01.14.2016,NA,"We are making the assumption that this minimum wage change occurs on the first of the month. Unfortunately, there doesn't seem to be hard evidence in news sources or any legal documents that tracks this change online. Based on the progression of changes since 2013 and data for 2015, it's likely that the change is on January 1, 2014."
+2015-01-01,Missouri,MO,29,7.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.mo.gov/news/press-releases/2015-missouri-minimum-wage-rate-set,NA,NA
+2017-01-01,Missouri,MO,29,7.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.mo.gov/DLS/MinimumWage,NA,NA
+2018-01-01,Missouri,MO,29,7.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.mo.gov/DLS/MinimumWage,NA,NA
+2019-01-01,Missouri,MO,29,8.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.mo.gov/DLS/MinimumWage,NA,NA
+2020-01-01,Missouri,MO,29,9.450000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://ballotpedia.org/Missouri_Proposition_B,_$12_Minimum_Wage_Initiative_(2018)",NA,NA
+2021-01-01,Missouri,MO,29,10.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://ballotpedia.org/Missouri_Proposition_B,_$12_Minimum_Wage_Initiative_(2018)",NA,NA
+2022-01-01,Missouri,MO,29,11.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://ballotpedia.org/Missouri_Proposition_B,_$12_Minimum_Wage_Initiative_(2018)",NA,NA
+2023-01-01,Missouri,MO,29,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Missouri Department of Labor and Industrial Relations,https://labor.mo.gov/dls/minimum-wage,Per Missouri Department of Labor and Industrial Relations: “2023 $12.00”
+2024-01-01,Missouri,MO,29,12.3,NA,NA,NA,Hiring Cost Atlas extension,in force,Missouri Department of Labor and Industrial Relations,https://labor.mo.gov/dls/minimum-wage,Per Missouri Department of Labor and Industrial Relations: “2024 $12.30”
+2025-01-01,Missouri,MO,29,13.75,NA,NA,NA,Hiring Cost Atlas extension,in force,Missouri Department of Labor and Industrial Relations,https://labor.mo.gov/dls/minimum-wage,Per Missouri Department of Labor and Industrial Relations: “2025 $13.75”
+2026-01-01,Missouri,MO,29,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Missouri Department of Labor and Industrial Relations,https://labor.mo.gov/DLS/MinimumWage,Per Missouri Department of Labor and Industrial Relations: “$15.00 MISSOURI MINIMUM WAGE IN EFFECT FOR 2026”
+1971-07-01,Montana,MT,30,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2016,NA,NA
+1975-07-01,Montana,MT,30,1.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2017,NA,NA
+1976-07-01,Montana,MT,30,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2018,NA,NA
+1981-07-01,Montana,MT,30,2.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2019,NA,NA
+1982-07-01,Montana,MT,30,2.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2020,NA,NA
+1985-10-01,Montana,MT,30,3.0500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2021,NA,NA
+1986-10-01,Montana,MT,30,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2022,NA,NA
+1990-04-01,Montana,MT,30,3.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2023,NA,NA
+1991-04-01,Montana,MT,30,4.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2024,NA,NA
+1991-04-26,Montana,MT,30,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2025,NA,NA
+1996-10-01,Montana,MT,30,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2026,NA,NA
+1997-09-01,Montana,MT,30,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2027,NA,NA
+2007-01-01,Montana,MT,30,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2028,NA,NA
+2008-01-01,Montana,MT,30,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2029,NA,NA
+2008-07-24,Montana,MT,30,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2030,NA,NA
+2009-01-01,Montana,MT,30,6.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2031,NA,NA
+2009-07-24,Montana,MT,30,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2032,NA,NA
+2011-01-01,Montana,MT,30,7.3500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2033,NA,NA
+2012-01-01,Montana,MT,30,7.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2034,NA,NA
+2013-01-01,Montana,MT,30,7.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2035,NA,NA
+2014-01-01,Montana,MT,30,7.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2036,NA,NA
+2015-01-01,Montana,MT,30,8.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History - 01.14.2037,NA,NA
+2017-01-01,Montana,MT,30,8.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Montana - State Website - Minimum Wage History – 04.01.2017,NA,NA
+2018-01-01,Montana,MT,30,8.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://erd.dli.mt.gov/Portals/54/Documents/Labor-Standards/dli-erd-ls011.pdf,NA,NA
+2019-01-01,Montana,MT,30,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage,NA,NA
+2020-01-01,Montana,MT,30,8.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage,NA,NA
+2021-01-01,Montana,MT,30,8.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage,NA,NA
+2022-01-01,Montana,MT,30,9.200000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://erd.dli.mt.gov/_docs/labor-standards/2022-min-wage-poster.pdf,NA,NA
+2023-01-01,Montana,MT,30,9.95,NA,NA,NA,Hiring Cost Atlas extension,in force,Montana Department of Labor & Industry,https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/minimum-wage-history,Per Montana Department of Labor & Industry: “$9.95/hr* 01/01/2023 - 12/31/2023”
+2024-01-01,Montana,MT,30,10.3,NA,NA,NA,Hiring Cost Atlas extension,in force,Montana Department of Labor & Industry,https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/minimum-wage-history,Per Montana Department of Labor & Industry: “$10.30/hr* 01/01/2024 - 12/31/2024”
+2025-01-01,Montana,MT,30,10.55,NA,NA,NA,Hiring Cost Atlas extension,in force,Montana Department of Labor & Industry,https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/minimum-wage-history,Per Montana Department of Labor & Industry: “$10.55/hr* 01/01/2025 - 12/31/2025”
+2026-01-01,Montana,MT,30,10.85,NA,NA,NA,Hiring Cost Atlas extension,in force,Montana Department of Labor & Industry,https://erd.dli.mt.gov/_docs/labor-standards/2026-MINIMUM-WAGE-POSTER.pdf,Per Montana Department of Labor & Industry: “MONTANA'S MINIMUM WAGE (Effective 1/1/2026) $10.85*”
+2027-01-01,Montana,MT,30,11.2,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Montana Department of Labor & Industry,https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage,Per Montana Department of Labor & Industry: “(Effective 1/1/2027: $11.20)”
+2015-01-01,Nebraska,NE,31,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Nebraska - Legislation - Section 48-1201 - 01.14.2016,NA,NA
+2016-01-01,Nebraska,NE,31,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Nebraska - Legislation - Section 48-1201 - 01.14.2017,NA,NA
+2023-01-01,Nebraska,NE,31,10.5,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGNE,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2023-01-01 10.50”"
+2024-01-01,Nebraska,NE,31,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGNE,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2024-01-01 12.00”"
+2025-01-01,Nebraska,NE,31,13.5,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGNE,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2025-01-01 13.50”"
+2026-01-01,Nebraska,NE,31,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGNE,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2026-01-01 15.00”"
+2027-01-01,Nebraska,NE,31,15.26,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Nebraska Department of Labor,https://dol.nebraska.gov/webdocs/getfile/18bc2309-85ed-4957-b072-e899caeaca99,"Per Nebraska Department of Labor: “January 1, 2027 $15.26”"
+1987-09-10,Nevada,NV,32,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1987 - 01.14.2016,NA,NA
+1990-04-01,Nevada,NV,32,3.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+2006-11-28,Nevada,NV,32,6.15,5.15,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2007-07-01,Nevada,NV,32,6.33,5.3,NA,NA,Vaghul and Zipperer (2016),NA,Nevada - Article - How The New Minimum Wage Affects Employers 2007 - 01.14.2016,NA,NA
+2008-07-01,Nevada,NV,32,6.8500000000000005,5.8500000000000005,NA,NA,Vaghul and Zipperer (2016),NA,Nevada - Article - Minimum Wage Increase Announced 2008 - 01.14.2016,NA,NA
+2009-07-01,Nevada,NV,32,7.55,6.55,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2009 - 01.14.2016,NA,NA
+2010-07-01,Nevada,NV,32,8.25,7.25,NA,NA,Vaghul and Zipperer (2016),NA,Nevada - State Website - Minimum Wage Poster 2015 - 01.14.2016,NA,NA
+2020-07-01,Nevada,NV,32,9.0,8.0,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/2020%20Annual%20Minimum%20Wage%20Bulletin.pdf,NA,NA
+2021-07-01,Nevada,NV,32,9.75,8.75,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/2020%20Annual%20Minimum%20Wage%20Bulletin.pdf,NA,NA
+2022-07-01,Nevada,NV,32,10.5,9.5,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/2020%20Annual%20Minimum%20Wage%20Bulletin.pdf,NA,NA
+2023-07-01,Nevada,NV,32,11.25,NA,NA,NA,Hiring Cost Atlas extension,in force,"Nevada Department of Business and Industry, Office of the Labor Commissioner",https://www.business.nv.gov/news-media/press-releases/2023/labor/nevada-s-minimum-wage-and-daily-overtime-rates-to-increase-july-1-2023/,"Rate for employees not offered qualifying health benefits (the higher of the two tiers until July 1, 2024). Per Nevada Department of Business and Industry, Office of the Labor Commissioner: “For the period covering July 1, 2023, through June 30, 2024 … $11.25 per hour if the employee is not offered qualifying health benefits.”"
+2024-07-01,Nevada,NV,32,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"Nevada Constitution, Article 15, § 16",https://www.leg.state.nv.us/const/nvconst.html,"Per Nevada Constitution, Article 15, § 16: “1. Except as otherwise provided in this section, beginning July 1, 2024, each employer shall pay a wage to each employee of not less than twelve dollars ($12) per hour worked. 2. If, at any time, the amount of the federal minimum wage is greater than twelve dollars ($12) per hour worked, each employer must pay a wage to each employee of not less than the hourly rate established for the federal minimum wage.”"
+1981-01-01,New Hampshire,NH,33,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,NA
+1987-01-01,New Hampshire,NH,33,3.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1988-01-01,New Hampshire,NH,33,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1989-01-01,New Hampshire,NH,33,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1986 - 01.14.2016,NA,NA
+1990-01-01,New Hampshire,NH,33,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1991-01-01,New Hampshire,NH,33,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+2007-09-01,New Hampshire,NH,33,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+2008-09-01,New Hampshire,NH,33,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2007 - 01.14.2016,NA,NA
+1980-01-01,New Jersey,NJ,34,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1981-01-01,New Jersey,NJ,34,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1981 - 01.14.2016,NA,NA
+1990-05-03,New Jersey,NJ,34,3.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1991-04-01,New Jersey,NJ,34,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1992-04-01,New Jersey,NJ,34,5.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1990 - 01.14.2016,NA,NA
+1999-01-21,New Jersey,NJ,34,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1999 - 01.14.2016,NA,NA
+2005-10-01,New Jersey,NJ,34,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Jersey - Report - Minimum Wage Advisory Commission 2007 - 01.14.2016,NA,NA
+2006-10-01,New Jersey,NJ,34,7.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Jersey - Report - Minimum Wage Advisory Commission 2007 - 01.14.2016,NA,NA
+2009-07-24,New Jersey,NJ,34,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Jersey - Report - Minimum Wage Advisory Commission 2011 - 01.14.2016,NA,NA
+2014-01-01,New Jersey,NJ,34,8.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Jersey - Legislation - Section 12-56-3.1 - 01.14.2016,NA,NA
+2015-01-01,New Jersey,NJ,34,8.38,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Jersey - Legislation - Section 12-56-3.1 - 01.14.2016,NA,NA
+2017-01-01,New Jersey,NJ,34,8.44,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://lwd.dol.state.nj.us/labor/forms_pdfs/lwdhome/MinWage.pdf,NA,NA
+2018-01-01,New Jersey,NJ,34,8.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.nj.gov/labor/forms_pdfs/lwdhome/MinWage.pdf,NA,NA
+2023-01-01,New Jersey,NJ,34,14.13,NA,NA,NA,Hiring Cost Atlas extension,in force,New Jersey Department of Labor and Workforce Development,https://www.nj.gov/labor/lwdhome/press/2022/20220920_minimumwage.shtml,"Per New Jersey Department of Labor and Workforce Development: “New Jersey’s statewide minimum wage will increase by $1.13 to $14.13 per hour for most employees, effective January 1, 2023.”"
+2024-01-01,New Jersey,NJ,34,15.13,NA,NA,NA,Hiring Cost Atlas extension,in force,New Jersey Department of Labor and Workforce Development,https://www.nj.gov/labor/lwdhome/press/2023/20230926_minwage.shtml,"Per New Jersey Department of Labor and Workforce Development: “New Jersey’s statewide minimum wage will increase by $1 to $15.13 per hour for most employees on Jan. 1, 2024.”"
+2025-01-01,New Jersey,NJ,34,15.49,NA,NA,NA,Hiring Cost Atlas extension,in force,New Jersey Department of Labor and Workforce Development,https://www.nj.gov/labor/lwdhome/press/2024/20241008_minwage.shtml,Per New Jersey Department of Labor and Workforce Development: “New Jersey’s Minimum Wage to Increase to $15.49/Hour for Most Employees on Jan. 1”
+2026-01-01,New Jersey,NJ,34,15.92,NA,NA,NA,Hiring Cost Atlas extension,in force,New Jersey Department of Labor and Workforce Development,https://www.nj.gov/labor/lwdhome/press/2025/20251001_Minimum_Wage.shtml,"Per New Jersey Department of Labor and Workforce Development: “New Jersey's statewide minimum wage will increase by $0.43 to $15.92 per hour for most employees, effective January 1, 2026. … Under the law, the minimum wage rate for employees of seasonal and small employers will continue to increase gradually until 2028 to lessen the impact on those businesses. The minimum hourly wage for these employees will increase to $15.23 on Jan. 1, up from $14.53.”"
+2027-01-01,New Jersey,NJ,34,16.48,NA,NA,NA,Hiring Cost Atlas extension,scheduled,New Jersey Department of Labor and Workforce Development,https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml,"Per New Jersey Department of Labor and Workforce Development: “New Jersey’s statewide minimum wage will increase by $0.56 to $16.48 per hour for most employees, effective January 1, 2027. … The rate for employees of seasonal and small employers (less than six employees) will increase to $16.25 on Jan. 1, up from $15.23.”"
+2008-01-01,New Mexico,NM,35,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Mexico - State Website - Minimum Wage Information - 01.14.2017,NA,NA
+2008-07-24,New Mexico,NM,35,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Mexico - State Website - Minimum Wage Information - 01.14.2018,NA,NA
+2009-01-01,New Mexico,NM,35,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,New Mexico - State Website - Minimum Wage Poster 2009 - 01.14.2016,NA,NA
+2020-01-01,New Mexico,NM,35,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.dws.state.nm.us/Minimum-Wage-Information,NA,NA
+2021-01-01,New Mexico,NM,35,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.dws.state.nm.us/Minimum-Wage-Information,NA,NA
+2022-01-01,New Mexico,NM,35,11.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.dws.state.nm.us/Minimum-Wage-Information,NA,NA
+2023-01-01,New Mexico,NM,35,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, Wage and Hour Division (official federal table of state minimum wages)",https://www.dol.gov/agencies/whd/minimum-wage/state,"Per U.S. Department of Labor, Wage and Hour Division (official federal table of state minimum wages): “New Mexico Basic Minimum Rate (per hour): $12.00”"
+1962-10-15,New York,NY,36,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2016,NA,NA
+1964-10-15,New York,NY,36,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2017,NA,NA
+1967-01-01,New York,NY,36,1.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2018,NA,NA
+1968-02-01,New York,NY,36,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2019,NA,NA
+1970-07-01,New York,NY,36,1.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2020,NA,NA
+1974-05-01,New York,NY,36,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2021,NA,NA
+1975-01-01,New York,NY,36,2.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2022,NA,NA
+1976-01-01,New York,NY,36,2.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2023,NA,NA
+1978-10-06,New York,NY,36,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2024,NA,NA
+1979-01-01,New York,NY,36,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2025,NA,NA
+1980-01-01,New York,NY,36,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2026,NA,NA
+1981-01-01,New York,NY,36,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2027,NA,NA
+1990-04-01,New York,NY,36,3.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2028,NA,NA
+1991-04-01,New York,NY,36,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2029,NA,NA
+2000-03-31,New York,NY,36,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2030,NA,NA
+2005-01-01,New York,NY,36,6.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2031,NA,NA
+2006-01-01,New York,NY,36,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2032,NA,NA
+2007-01-01,New York,NY,36,7.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2033,NA,NA
+2009-07-24,New York,NY,36,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2034,NA,NA
+2013-12-31,New York,NY,36,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2035,NA,NA
+2014-12-31,New York,NY,36,8.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2036,NA,NA
+2015-12-31,New York,NY,36,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,New York - State Website - Department of Labor History of the Hourly Minimum Wage - 01.14.2037,NA,NA
+2016-12-31,New York,NY,36,9.700000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"New York - State Website - Department of Labor, Minimum Wage - 06.27.2016",NA,NA
+2017-12-31,New York,NY,36,10.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,"New York - State Website - Department of Labor, Minimum Wage - 06.27.2016",NA,NA
+2018-12-31,New York,NY,36,11.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,"New York - State Website - Department of Labor, Minimum Wage - 06.27.2016",NA,NA
+2019-12-31,New York,NY,36,11.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,"New York - State Website - Department of Labor, Minimum Wage - 06.27.2016",NA,NA
+2020-12-31,New York,NY,36,12.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,"New York - State Website - Department of Labor, Minimum Wage - 06.27.2016",NA,NA
+2021-12-31,New York,NY,36,13.200000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,"https://www.ny.gov/new-york-states-minimum-wage/new-york-states-minimum-wage#:~:text=The%20Minimum%20Wage%20Act%20(Article,they%20reach%20%2415.00%20per%20hour.",NA,NA
+2024-01-01,New York,NY,36,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,New York State Department of Labor,https://dol.ny.gov/history-minimum-wage-new-york-state,"Rate for the remainder of the state, outside New York City and Nassau, Suffolk and Westchester counties. Per New York State Department of Labor: “Remainder of state (outside of New York City and Nassau, Suffolk, and Westchester counties): … $14.20 per hour on and after December 31, 2022; $15.00 per hour on and after January 1, 2024;”"
+2025-01-01,New York,NY,36,15.5,NA,NA,NA,Hiring Cost Atlas extension,in force,New York State Department of Labor,https://dol.ny.gov/history-minimum-wage-new-york-state,"Rate for the remainder of the state, outside New York City and Nassau, Suffolk and Westchester counties. Per New York State Department of Labor: “Remainder of state (outside of New York City and Nassau, Suffolk, and Westchester counties): … $14.20 per hour on and after December 31, 2022; $15.00 per hour on and after January 1, 2024; $15.50 per hour on and after January 1, 2025;”"
+2026-01-01,New York,NY,36,16.0,NA,NA,NA,Hiring Cost Atlas extension,in force,New York State Department of Labor,https://dol.ny.gov/history-minimum-wage-new-york-state,"Rate for the remainder of the state, outside New York City and Nassau, Suffolk and Westchester counties. Per New York State Department of Labor: “$15.50 per hour on and after January 1, 2025; $16.00 per hour on and after January 1, 2026. Minimum Hourly Rates for Fast Food Employees”"
+1960-01-01,North Carolina,NC,37,0.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2016,NA,NA
+1964-01-01,North Carolina,NC,37,0.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2017,NA,NA
+1966-01-01,North Carolina,NC,37,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2018,NA,NA
+1969-07-01,North Carolina,NC,37,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2019,NA,NA
+1971-07-01,North Carolina,NC,37,1.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2020,NA,NA
+1972-07-01,North Carolina,NC,37,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2021,NA,NA
+1973-09-02,North Carolina,NC,37,1.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2022,NA,NA
+1976-01-01,North Carolina,NC,37,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2023,NA,NA
+1977-07-01,North Carolina,NC,37,2.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2024,NA,NA
+1978-01-01,North Carolina,NC,37,2.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2025,NA,NA
+1979-07-01,North Carolina,NC,37,2.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2026,NA,NA
+1980-07-01,North Carolina,NC,37,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2027,NA,NA
+1982-01-01,North Carolina,NC,37,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2028,NA,NA
+1983-01-01,North Carolina,NC,37,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2029,NA,NA
+1992-01-01,North Carolina,NC,37,3.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2030,NA,NA
+1993-01-01,North Carolina,NC,37,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2031,NA,NA
+1997-08-01,North Carolina,NC,37,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2032,NA,NA
+1997-09-01,North Carolina,NC,37,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2033,NA,NA
+2007-01-01,North Carolina,NC,37,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,North Carolina - State Website - Department of Labor Minimum Wage Rate History - 01.14.2034,NA,NA
+1989-08-14,North Dakota,ND,38,3.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1991-08-01,North Dakota,ND,38,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1991 - 01.14.2016,NA,NA
+2007-01-01,Ohio,OH,39,6.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - Legislation - State Issue 2 Election Results for Raising the Minimum Wage - 01.14.2016,NA,NA
+2008-01-01,Ohio,OH,39,7.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,"Ohio - Article - Minimum Wage Will Increase January 1, 2008 - 01.14.2016",NA,law firm source
+2009-01-01,Ohio,OH,39,7.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - Article - Ohio Sets New Minimum Wage for 2009 - 01.14.2016,NA,media source
+2011-01-01,Ohio,OH,39,7.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2011 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 1"
+2012-01-01,Ohio,OH,39,7.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2012 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 2"
+2013-01-01,Ohio,OH,39,7.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2013 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 3"
+2014-01-01,Ohio,OH,39,7.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2014 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 4"
+2015-01-01,Ohio,OH,39,8.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2015 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 5"
+2017-01-01,Ohio,OH,39,8.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio - State Website - Minimum Wage Poster 2015 - 01.14.2016,NA,"because of the 2006 ruling, we know all changes occur January 5"
+2018-01-01,Ohio,OH,39,8.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,Ohio – State poster,NA,NA
+2019-01-01,Ohio,OH,39,8.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.com.ohio.gov/documents/dico_2019MinimumWageposter.pdf,NA,NA
+2020-01-01,Ohio,OH,39,8.700000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.com.ohio.gov/documents/dico_2020MinimumWageposter.pdf,NA,NA
+2021-01-01,Ohio,OH,39,8.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.com.ohio.gov/documents/dico_2021MinimumWageposter.pdf,NA,NA
+2022-01-01,Ohio,OH,39,9.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.com.ohio.gov/documents/dico_2022MinimumWageposter.pdf,NA,NA
+2023-01-01,Ohio,OH,39,10.1,NA,NA,NA,Hiring Cost Atlas extension,in force,Ohio Department of Commerce,https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-to-increase-in-2024,Per Ohio Department of Commerce: “The current 2023 minimum wage is $10.10 per hour for non-tipped employees”
+2024-01-01,Ohio,OH,39,10.45,NA,NA,NA,Hiring Cost Atlas extension,in force,Ohio Department of Commerce,https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-to-increase-in-2024,"Per Ohio Department of Commerce: “Ohio’s minimum wage is scheduled to increase Jan. 1, 2024, to $10.45 per hour for non-tipped employees”"
+2025-01-01,Ohio,OH,39,10.7,NA,NA,NA,Hiring Cost Atlas extension,in force,Ohio Department of Commerce,https://com.ohio.gov/about-us/media-center/news/ohio-minimum-wage-set-to-increase-in-2025,"Per Ohio Department of Commerce: “Ohio’s minimum wage is scheduled to increase Jan. 1, 2025, to $10.70 per hour for non-tipped employees”"
+2026-01-01,Ohio,OH,39,11.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Ohio Department of Commerce,https://com.ohio.gov/about-us/media-center/news/ohio+minimum+wage+set+to+increase+in+2026,"Per Ohio Department of Commerce: “Starting Jan. 1, 2026, Ohio's minimum wage is scheduled to increase to $11 per hour for non-tipped employees and $5.50 per hour for tipped employees. … Effective Jan. 1, 2026, the Ohio minimum wage will apply to businesses with annual gross receipts of more than $405,000 … the state minimum wage remains tied to the federal minimum wage of $7.25 per hour.”"
+2027-01-01,Ohio,OH,39,11.4,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Ohio Department of Commerce,https://com.ohio.gov/about-us/media-center/news/Ohio-Minimum-Wage-to-Increase-in-2027,"Per Ohio Department of Commerce: “announces that Ohio’s minimum wage will officially increase on Jan. 1, 2027. The adjusted amounts, $11.40 per hour for non-tipped employees and $5.70 per hour for tipped”"
+1981-01-01,Oregon,OR,41,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2016,NA,NA
+1986-01-01,Oregon,OR,41,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2017,NA,NA
+1989-09-01,Oregon,OR,41,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2018,NA,"There was an issue with the level listed on the Oregon DOL site, so we reverted to the BLS as a source."
+1990-01-01,Oregon,OR,41,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2019,NA,NA
+1991-01-01,Oregon,OR,41,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2020,NA,NA
+1997-01-01,Oregon,OR,41,5.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2021,NA,NA
+1998-01-01,Oregon,OR,41,6.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2022,NA,NA
+1999-01-01,Oregon,OR,41,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2023,NA,NA
+2003-01-01,Oregon,OR,41,6.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2024,NA,NA
+2004-01-01,Oregon,OR,41,7.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2025,NA,NA
+2005-01-01,Oregon,OR,41,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2026,NA,NA
+2006-01-01,Oregon,OR,41,7.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2027,NA,NA
+2007-01-01,Oregon,OR,41,7.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2028,NA,NA
+2008-01-01,Oregon,OR,41,7.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2029,NA,NA
+2009-01-01,Oregon,OR,41,8.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2030,NA,NA
+2011-01-01,Oregon,OR,41,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2031,NA,NA
+2012-01-01,Oregon,OR,41,8.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2032,NA,NA
+2013-01-01,Oregon,OR,41,8.950000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2033,NA,NA
+2014-01-01,Oregon,OR,41,9.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2034,NA,NA
+2015-01-01,Oregon,OR,41,9.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Oregon - State Website - Historical Minimum Wages - 01.14.2035,NA,NA
+2016-07-01,Oregon,OR,41,9.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2017-07-01,Oregon,OR,41,10.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2018-07-01,Oregon,OR,41,10.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2019-07-01,Oregon,OR,41,11.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2020-07-01,Oregon,OR,41,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2021-07-01,Oregon,OR,41,12.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2022-07-01,Oregon,OR,41,13.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.oregon.gov/boli/WHD/OMW/Pages/Minimum-Wage-Rate-Summary.aspx,NA,NA
+2023-07-01,Oregon,OR,41,14.2,NA,NA,NA,Hiring Cost Atlas extension,in force,Oregon Bureau of Labor and Industries,https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx,"Standard rate (Portland metro and non-urban counties have their own rates). Per Oregon Bureau of Labor and Industries: “Standard … July 1, 2023 $14.20 $15.45 $13.20”"
+2024-07-01,Oregon,OR,41,14.7,NA,NA,NA,Hiring Cost Atlas extension,in force,Oregon Bureau of Labor and Industries,https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx,"Standard rate (Portland metro and non-urban counties have their own rates). Per Oregon Bureau of Labor and Industries: “Standard … July 1, 2024 $14.70 $15.95 $13.70”"
+2025-07-01,Oregon,OR,41,15.05,NA,NA,NA,Hiring Cost Atlas extension,in force,Oregon Bureau of Labor and Industries,https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx,"Standard rate (Portland metro and non-urban counties have their own rates). Per Oregon Bureau of Labor and Industries: “Standard … July 1, 2025 $15.05 $16.30 $14.05”"
+2026-07-01,Oregon,OR,41,15.55,NA,NA,NA,Hiring Cost Atlas extension,in force,Oregon Bureau of Labor and Industries,https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx,"Per Oregon Bureau of Labor and Industries: “Oregon's minimum wage depends on work location. For July 1, 2026, through June 30, 2027, those rates are: $16.80 per hour - Portland metro … $15.55 per hour - Standard … $14.55 per hour - Non-urban”"
+1979-01-01,Pennsylvania,PA,42,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 4 - 01.14.2016,NA,NA
+1980-01-01,Pennsylvania,PA,42,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 4 - 01.14.2017,NA,NA
+1981-01-01,Pennsylvania,PA,42,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 4 - 01.14.2018,NA,NA
+1989-02-01,Pennsylvania,PA,42,3.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 4 - 01.14.2019,NA,NA
+1997-09-01,Pennsylvania,PA,42,5.15,NA,5.15,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 4 - 01.14.2020,NA,NA
+2007-01-01,Pennsylvania,PA,42,6.25,NA,5.65,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 231.101 - 01.14.2016,NA,NA
+2007-07-01,Pennsylvania,PA,42,7.15,NA,6.65,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 231.101 - 01.14.2017,NA,NA
+2008-07-01,Pennsylvania,PA,42,7.15,NA,7.15,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 231.101 - 01.14.2018,NA,NA
+2009-07-24,Pennsylvania,PA,42,7.25,NA,7.25,NA,Vaghul and Zipperer (2016),NA,Pennsylvania - Legislation - Section 231.101 - 01.14.2019,NA,NA
+1956-10-01,Rhode Island,RI,44,0.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2016,NA,NA
+1957-10-01,Rhode Island,RI,44,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2017,NA,NA
+1962-09-03,Rhode Island,RI,44,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2018,NA,NA
+1963-09-03,Rhode Island,RI,44,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2019,NA,NA
+1967-07-01,Rhode Island,RI,44,1.4000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2020,NA,NA
+1968-07-01,Rhode Island,RI,44,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2021,NA,NA
+1974-07-01,Rhode Island,RI,44,2.05,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2022,NA,NA
+1976-01-01,Rhode Island,RI,44,2.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2023,NA,NA
+1979-07-01,Rhode Island,RI,44,2.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2024,NA,NA
+1980-07-01,Rhode Island,RI,44,2.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2025,NA,NA
+1981-07-01,Rhode Island,RI,44,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2026,NA,NA
+1982-07-01,Rhode Island,RI,44,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2027,NA,NA
+1986-07-01,Rhode Island,RI,44,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2028,NA,NA
+1987-07-01,Rhode Island,RI,44,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2029,NA,NA
+1988-07-01,Rhode Island,RI,44,4.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2030,NA,NA
+1989-08-01,Rhode Island,RI,44,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2031,NA,NA
+1991-04-01,Rhode Island,RI,44,4.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2032,NA,NA
+1996-09-01,Rhode Island,RI,44,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2033,NA,NA
+1997-01-01,Rhode Island,RI,44,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2034,NA,NA
+1999-07-01,Rhode Island,RI,44,5.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2035,NA,NA
+2000-09-01,Rhode Island,RI,44,6.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2036,NA,NA
+2004-01-01,Rhode Island,RI,44,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2037,NA,NA
+2006-03-01,Rhode Island,RI,44,7.1000000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2038,NA,NA
+2007-01-01,Rhode Island,RI,44,7.4,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2039,NA,NA
+2013-01-01,Rhode Island,RI,44,7.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2040,NA,NA
+2014-01-01,Rhode Island,RI,44,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2041,NA,NA
+2015-01-01,Rhode Island,RI,44,9.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Report - Statistical and Fiscal Digest - 01.14.2042,NA,NA
+2016-01-01,Rhode Island,RI,44,9.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Rhode Island - Legislation - Section 28-12-3 - 06.27.2016,NA,NA
+2018-01-01,Rhode Island,RI,44,10.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.dlt.ri.gov/ls/minwage.htm,NA,NA
+2019-01-01,Rhode Island,RI,44,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.dlt.ri.gov/ls/minwage.htm,NA,NA
+2020-10-01,Rhode Island,RI,44,11.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.dlt.ri.gov/ls/minwage.htm,NA,NA
+2022-01-01,Rhode Island,RI,44,12.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://www.ri.gov/press/view/41170,NA,NA
+2023-01-01,Rhode Island,RI,44,13.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGRI,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2023-01-01 13.00”"
+2024-01-01,Rhode Island,RI,44,14.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGRI,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2024-01-01 14.00”"
+2025-01-01,Rhode Island,RI,44,15.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGRI,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2025-01-01 15.00”"
+2026-01-01,Rhode Island,RI,44,16.0,NA,NA,NA,Hiring Cost Atlas extension,in force,"U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis)",https://fred.stlouisfed.org/data/STTMINWGRI,"Per U.S. Department of Labor, via FRED (Federal Reserve Bank of St. Louis): “2026-01-01 16.00”"
+2027-01-01,Rhode Island,RI,44,17.0,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Rhode Island Department of Labor and Training,https://dlt.ri.gov/regulation-and-safety/labor-standards/minimum-wage,"Per Rhode Island Department of Labor and Training: “Commencing January 1, 2027: $17.00 per hour”"
+2015-01-01,South Dakota,SD,46,8.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,South Dakota - State Website - Department of Labor Minimum Wage - 01.14.2015,NA,NA
+2016-01-01,South Dakota,SD,46,8.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,South Dakota - State Website - Department of Labor Minimum Wage - 01.14.2015,NA,NA
+2017-01-01,South Dakota,SD,46,8.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2018-01-01,South Dakota,SD,46,8.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2019-01-01,South Dakota,SD,46,9.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2020-01-01,South Dakota,SD,46,9.3,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2021-01-01,South Dakota,SD,46,9.450000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2022-01-01,South Dakota,SD,46,9.950000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,NA,NA
+2023-01-01,South Dakota,SD,46,10.8,NA,NA,NA,Hiring Cost Atlas extension,in force,South Dakota Department of Labor & Regulation,https://dlr.sd.gov/news/releases22/2022_09_28_minimum_wage_increase.pdf,Per South Dakota Department of Labor & Regulation: “The state minimum wage will increase from $9.95/hour to $10.80/hour”
+2024-01-01,South Dakota,SD,46,11.2,NA,NA,NA,Hiring Cost Atlas extension,in force,South Dakota Department of Labor & Regulation,https://dlr.sd.gov/news/releases23/nr_2023_10_13_minimum_wage_increase.pdf,Per South Dakota Department of Labor & Regulation: “The state minimum wage will increase from $10.80/hour to $11.20/hour”
+2025-01-01,South Dakota,SD,46,11.5,NA,NA,NA,Hiring Cost Atlas extension,in force,South Dakota Department of Labor & Regulation,https://dlr.sd.gov/news/releases24/2024_10_22_nr_minimum_wage_increase.pdf,"Per South Dakota Department of Labor & Regulation: “$11.20/hour to $11.50/hour effective Jan. 1, 2025.”"
+2026-01-01,South Dakota,SD,46,11.85,NA,NA,NA,Hiring Cost Atlas extension,in force,South Dakota Department of Labor & Regulation,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,"Per South Dakota Department of Labor & Regulation: “The minimum wage for non-tipped employees in South Dakota is $11.85/hour . (Effective Jan. 1, 2026.)”"
+2027-01-01,South Dakota,SD,46,12.3,NA,NA,NA,Hiring Cost Atlas extension,scheduled,South Dakota Department of Labor & Regulation,https://dlr.sd.gov/employment_laws/minimum_wage.aspx,"Per South Dakota Department of Labor & Regulation: “Effective Jan. 1, 2027 , the minimum wage for non-tipped employees in South Dakota will be $12.30/hour .”"
+1980-01-01,Vermont,VT,50,3.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1981-01-01,Vermont,VT,50,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1980 - 01.14.2016,NA,NA
+1986-07-01,Vermont,VT,50,3.45,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1985 - 01.14.2016,NA,NA
+1987-07-01,Vermont,VT,50,3.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1985 - 01.14.2016,NA,NA
+1988-07-01,Vermont,VT,50,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1985 - 01.14.2016,NA,NA
+1989-07-02,Vermont,VT,50,3.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1990-07-02,Vermont,VT,50,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1991-07-02,Vermont,VT,50,3.95,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1989 - 01.14.2016,NA,NA
+1995-01-02,Vermont,VT,50,4.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1994 - 01.14.2016,NA,NA
+1996-01-02,Vermont,VT,50,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1994 - 01.14.2016,NA,NA
+1997-01-02,Vermont,VT,50,5.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1996 - 01.14.2016,NA,NA
+1997-07-01,Vermont,VT,50,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2016,NA,NA
+1997-10-01,Vermont,VT,50,5.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1997 - 01.14.2016,NA,NA
+1999-10-01,Vermont,VT,50,5.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 1999 - 01.14.2016,NA,NA
+2001-01-01,Vermont,VT,50,6.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Federal - BLS - State Labor Legislation Enacted in 2001 - 01.14.2016,NA,NA
+2004-01-01,Vermont,VT,50,6.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2016,NA,media source
+2005-01-01,Vermont,VT,50,7.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2017,NA,media source
+2006-01-01,Vermont,VT,50,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2018,NA,media source
+2007-01-01,Vermont,VT,50,7.53,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2019,NA,media source
+2008-01-01,Vermont,VT,50,7.68,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2020,NA,media source
+2009-01-01,Vermont,VT,50,8.06,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - Article - Minimum Wage Increases Today 2009 - 01.14.2021,NA,media source
+2011-01-01,Vermont,VT,50,8.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2011 - 01.14.2016,NA,NA
+2012-01-01,Vermont,VT,50,8.46,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2011 - 01.14.2017,NA,NA
+2013-01-01,Vermont,VT,50,8.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2011 - 01.14.2018,NA,NA
+2014-01-01,Vermont,VT,50,8.73,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2011 - 01.14.2019,NA,NA
+2015-01-01,Vermont,VT,50,9.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2014 - 01.14.2021,NA,NA
+2016-01-01,Vermont,VT,50,9.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2014 - 01.14.2021,NA,NA
+2017-01-01,Vermont,VT,50,10.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2014 - 01.14.2021,NA,NA
+2018-01-01,Vermont,VT,50,10.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Vermont - State Website - Minimum Wage Poster 2014 - 01.14.2022,NA,NA
+2019-01-01,Vermont,VT,50,10.78,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://labor.vermont.gov/wordpress/wp-content/uploads/Minimum-Wage-Poster.pdf,NA,NA
+2020-01-01,Vermont,VT,50,10.96,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.vermont.gov/wage-and-hour,NA,NA
+2021-01-01,Vermont,VT,50,11.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.vermont.gov/rights-and-wages,NA,NA
+2022-01-01,Vermont,VT,50,12.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://labor.vermont.gov/rights-and-wages,NA,NA
+2023-01-01,Vermont,VT,50,13.18,NA,NA,NA,Hiring Cost Atlas extension,in force,Vermont Department of Labor,https://labor.vermont.gov/sites/labor/files/documents/Min%20Wage%20Poster%202025-1%20(1).pdf,Per Vermont Department of Labor: “Effective 01/01/23 $13.18 per hour”
+2024-01-01,Vermont,VT,50,13.67,NA,NA,NA,Hiring Cost Atlas extension,in force,Vermont Department of Labor,https://labor.vermont.gov/sites/labor/files/documents/Min%20Wage%20Poster%202025-1%20(1).pdf,Per Vermont Department of Labor: “Effective 01/01/24 $13.67 per hour”
+2025-01-01,Vermont,VT,50,14.01,NA,NA,NA,Hiring Cost Atlas extension,in force,Vermont Department of Labor,https://labor.vermont.gov/sites/labor/files/documents/Min%20Wage%20Poster%202025-1%20(1).pdf,Per Vermont Department of Labor: “Effective 01/01/25 $14.01 per hour”
+2026-01-01,Vermont,VT,50,14.42,NA,NA,NA,Hiring Cost Atlas extension,in force,Vermont Department of Labor,https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2026,"Per Vermont Department of Labor: “Beginning January 1, 2026, the State's minimum wage will increase from $14.01 to $14.42 per hour”"
+2027-01-01,Vermont,VT,50,14.91,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Vermont Department of Labor,https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2027,"Per Vermont Department of Labor: “Beginning January 1, 2027, the State’s minimum wage will increase from $14.42 to $14.91 per hour - an increase of $0.49.”"
+2021-05-01,Virginia,VA,51,9.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://law.lis.virginia.gov/vacode/40.1-28.10/,NA,NA
+2022-01-01,Virginia,VA,51,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://law.lis.virginia.gov/vacode/40.1-28.10/,NA,NA
+2023-01-01,Virginia,VA,51,12.0,NA,NA,NA,Hiring Cost Atlas extension,in force,Virginia Department of Labor and Industry,https://doli.virginia.gov/2022/11/28/minimum-wage-increases-to-12-00-per-hour/,"Per Virginia Department of Labor and Industry: “Effective January 1, 2023, the Virginia minimum wage will increase to $12.00 per hour.”"
+2025-01-01,Virginia,VA,51,12.41,NA,NA,NA,Hiring Cost Atlas extension,in force,Virginia Department of Labor and Industry,https://doli.virginia.gov/wp-content/uploads/2024/08/Minimum-Wage-Memo-to-Employers.pdf,"Per Virginia Department of Labor and Industry: “the new adjusted minimum wage shall be $12 plus 3.4% of $12 which equals $12.41. This will be applicable to employers for all employees effective January 1, 2025.”"
+2026-01-01,Virginia,VA,51,12.77,NA,NA,NA,Hiring Cost Atlas extension,in force,Office of the Governor of Virginia,https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116004-en.html,"Per Office of the Governor of Virginia: “Signed by the Governor, SB1 and HB1 codify the adjusted state hourly minimum wage of $12.77 per hour that went into effect on January 1, 2026.”"
+2027-01-01,Virginia,VA,51,13.75,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Office of the Governor of Virginia,https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116004-en.html,"Per Office of the Governor of Virginia: “The legislation will then increase the minimum wage to $13.75 per hour on January 1, 2027”"
+1961-06-30,Washington,WA,53,1.1500000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2016,NA,NA
+1962-01-01,Washington,WA,53,1.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2017,NA,NA
+1968-01-01,Washington,WA,53,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2018,NA,NA
+1974-01-01,Washington,WA,53,1.8,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2019,NA,NA
+1975-09-01,Washington,WA,53,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2020,NA,NA
+1976-01-01,Washington,WA,53,2.3000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2021,NA,NA
+1989-01-01,Washington,WA,53,3.85,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2022,NA,NA
+1990-01-01,Washington,WA,53,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2023,NA,NA
+1994-01-01,Washington,WA,53,4.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2024,NA,NA
+1997-09-01,Washington,WA,53,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2025,NA,NA
+1999-01-01,Washington,WA,53,5.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2026,NA,NA
+2000-01-01,Washington,WA,53,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2027,NA,NA
+2001-01-01,Washington,WA,53,6.72,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2028,NA,NA
+2002-01-01,Washington,WA,53,6.9,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2029,NA,NA
+2003-01-01,Washington,WA,53,7.01,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2030,NA,NA
+2004-01-01,Washington,WA,53,7.16,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2031,NA,NA
+2005-01-01,Washington,WA,53,7.3500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2032,NA,NA
+2006-01-01,Washington,WA,53,7.63,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2033,NA,NA
+2007-01-01,Washington,WA,53,7.930000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2034,NA,NA
+2008-01-01,Washington,WA,53,8.07,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2035,NA,NA
+2009-01-01,Washington,WA,53,8.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2036,NA,NA
+2011-01-01,Washington,WA,53,8.67,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2037,NA,NA
+2012-01-01,Washington,WA,53,9.040000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2038,NA,NA
+2013-01-01,Washington,WA,53,9.19,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2039,NA,NA
+2014-01-01,Washington,WA,53,9.32,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2040,NA,NA
+2015-01-01,Washington,WA,53,9.47,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2041,NA,NA
+2017-01-01,Washington,WA,53,11.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Washington - State Website - History of Washington Minimum Wage - 01.14.2041,NA,NA
+2018-01-01,Washington,WA,53,11.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.lni.wa.gov/WorkplaceRights/Wages/Minimum/History/default.asp,NA,NA
+2019-01-01,Washington,WA,53,12.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.lni.wa.gov/WorkplaceRights/Wages/Minimum/History/default.asp,NA,NA
+2020-01-01,Washington,WA,53,13.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,http://www.lni.wa.gov/WorkplaceRights/Wages/Minimum/History/default.asp,NA,NA
+2021-01-01,Washington,WA,53,13.96,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://lni.wa.gov/workers-rights/wages/minimum-wage/,NA,NA
+2022-01-01,Washington,WA,53,14.49,NA,NA,NA,Vaghul and Zipperer (2016),NA,https://lni.wa.gov/workers-rights/_docs/FY22-084-2022MinimumWageAnnouncement.pdf,NA,NA
+2023-01-01,Washington,WA,53,15.74,NA,NA,NA,Hiring Cost Atlas extension,in force,Washington Department of Labor & Industries,https://lni.wa.gov/workers-rights/wages/minimum-wage/history-of-washington-states-minimum-wage,"Per Washington Department of Labor & Industries: “January 1, 2023 $15.74”"
+2024-01-01,Washington,WA,53,16.28,NA,NA,NA,Hiring Cost Atlas extension,in force,Washington Department of Labor & Industries,https://lni.wa.gov/workers-rights/wages/minimum-wage/history-of-washington-states-minimum-wage,"Per Washington Department of Labor & Industries: “January 1, 2024 $16.28”"
+2025-01-01,Washington,WA,53,16.66,NA,NA,NA,Hiring Cost Atlas extension,in force,Washington Department of Labor & Industries,https://lni.wa.gov/workers-rights/wages/minimum-wage/history-of-washington-states-minimum-wage,"Per Washington Department of Labor & Industries: “January 1, 2025 $16.66”"
+2026-01-01,Washington,WA,53,17.13,NA,NA,NA,Hiring Cost Atlas extension,in force,Washington Department of Labor & Industries,https://lni.wa.gov/workers-rights/wages/minimum-wage/,Per Washington Department of Labor & Industries: “The 2026 minimum wage in the state of Washington is $17.13 per hour.”
+2027-01-01,Washington,WA,53,17.73,NA,NA,NA,Hiring Cost Atlas extension,scheduled,Washington Department of Labor & Industries,https://lni.wa.gov/workers-rights/wages/minimum-wage/,Per Washington Department of Labor & Industries: “The new minimum wage for 2027 will be $17.73 an hour for most workers.”
+1969-01-01,West Virginia,WV,54,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2016,NA,NA
+1971-01-01,West Virginia,WV,54,1.2,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2017,NA,NA
+1972-07-01,West Virginia,WV,54,1.4000000000000001,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2018,NA,NA
+1973-07-01,West Virginia,WV,54,1.6,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2019,NA,NA
+1975-07-01,West Virginia,WV,54,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2021,NA,NA
+1976-07-01,West Virginia,WV,54,2.2,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2022,NA,NA
+1981-07-01,West Virginia,WV,54,2.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2023,NA,NA
+1982-07-01,West Virginia,WV,54,3.0500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2024,NA,NA
+1984-07-01,West Virginia,WV,54,1.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2020,NA,NA
+1986-07-01,West Virginia,WV,54,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2025,NA,NA
+1992-04-01,West Virginia,WV,54,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2026,NA,NA
+1997-10-01,West Virginia,WV,54,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2027,NA,NA
+1998-09-01,West Virginia,WV,54,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2028,NA,NA
+2006-07-01,West Virginia,WV,54,5.8500000000000005,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2029,NA,NA
+2007-07-01,West Virginia,WV,54,6.55,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2030,NA,NA
+2008-07-01,West Virginia,WV,54,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage History - 01.14.2031,NA,NA
+2015-01-01,West Virginia,WV,54,8.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage Poster 2015 - 06.27.2016,NA,NA
+2016-01-01,West Virginia,WV,54,8.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,West Virginia - State Website - Minimum Wage Poster 2015 - 06.27.2016,NA,NA
+1975-07-01,Wisconsin,WI,55,2.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2016,NA,NA
+1976-01-01,Wisconsin,WI,55,2.1,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2017,NA,NA
+1977-01-01,Wisconsin,WI,55,2.2,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2018,NA,NA
+1978-08-01,Wisconsin,WI,55,2.5500000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2019,NA,NA
+1979-01-01,Wisconsin,WI,55,2.8000000000000003,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2020,NA,NA
+1980-01-01,Wisconsin,WI,55,3.0,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2021,NA,NA
+1981-01-01,Wisconsin,WI,55,3.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2022,NA,NA
+1987-09-01,Wisconsin,WI,55,3.35,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2023,NA,NA
+1989-07-01,Wisconsin,WI,55,3.65,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2024,NA,NA
+1992-03-01,Wisconsin,WI,55,4.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2025,NA,NA
+1996-10-01,Wisconsin,WI,55,4.75,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2026,NA,NA
+1997-09-01,Wisconsin,WI,55,5.15,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2027,NA,NA
+2005-06-01,Wisconsin,WI,55,5.7,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2028,NA,NA
+2006-06-01,Wisconsin,WI,55,6.5,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2029,NA,NA
+2009-07-24,Wisconsin,WI,55,7.25,NA,NA,NA,Vaghul and Zipperer (2016),NA,Wisconsin - Report - Historical Resume of the Minimum Wage Regulations - 01.14.2030,NA,NA
