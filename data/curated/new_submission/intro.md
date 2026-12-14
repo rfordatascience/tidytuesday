@@ -7,6 +7,6 @@ Time Person of the Year. (2026, December 10). In Wikipedia. https://en.wikipedia
 
 **Questions**
 - How many women have been named Person of the Year (POTY) by Time magazine compared to men? 
-- What kind of roles have POTY have throughout the decades? For example, look at key words like "President", "Athlete", "CEO", etc. and see if there are patterns throughout the years. 
+- What kinds of roles have POTY had throughout the decades? For example, look at key words like "President", "Athlete", "CEO", etc. and see if there are patterns throughout the years. 
 - How many were under 30 when named POTY?
 
