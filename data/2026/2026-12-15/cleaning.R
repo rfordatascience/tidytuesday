@@ -96,4 +96,5 @@ print(clean_table |> filter(gender == "Woman") |> select(year, name))
 # how many times each gender (group, man, woman) appears 
 print(count(clean_table, gender))
 
-## End 
+## End
+
