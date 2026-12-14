@@ -383,5 +383,38 @@ else
   echo "SKIP: yq/jq not found; skipping check_curated.sh tests" >&2
 fi
 
+# fit_image and resize_pr_image.sh ---------------------------------------------
+if command -v python3 >/dev/null 2>&1; then
+  d=$(new_dir)
+  cp "${fixtures}/oversized.png" "${d}/big.png"
+  fit_image "${d}/big.png" "${d}/out.png"
+  assert_true "fit_image: oversized shrinks under Bluesky limit" \
+    test "$(file_bytes "${d}/out.png")" -lt "${MAX_BSKY_BYTES}"
+
+  perl -e 'print "\x89PNG\r\n\x1a\n", pack("N", 13), "IHDR", pack("NN", 1, 1), "\x08\x02\x00\x00\x00", "\0\0\0\0"' >"${d}/small.png"
+  fit_image "${d}/small.png" "${d}/small_out.png"
+  assert_true "fit_image: small image copied unchanged" cmp -s "${d}/small.png" "${d}/small_out.png"
+
+  # Run the resize script against a throwaway copy of the repo layout.
+  repo=$(new_dir)
+  mkdir -p "${repo}/.github/scripts" "${repo}/data/curated/sub" "${repo}/data/curated/empty"
+  cp "${script_dir}/lib.sh" "${script_dir}/resize_pr_image.sh" "${repo}/.github/scripts/"
+  resize="${repo}/.github/scripts/resize_pr_image.sh"
+  cp "${fixtures}/oversized.png" "${repo}/data/curated/sub/image.png"
+
+  assert_false "resize: no images errors" bash "${resize}" empty
+  assert_false "resize: bad ratio rejected" bash "${resize}" sub image.png 2
+  assert_false "resize: unsafe image rejected" bash "${resize}" sub ../image.png
+  assert_true "resize: ratio" bash "${resize}" sub image.png 0.5
+  assert_eq "resize: ratio halves width" "1000 300" \
+    "$(png_dims "${repo}/data/curated/sub/image.png")"
+  cp "${fixtures}/oversized.png" "${repo}/data/curated/sub/image.png"
+  assert_true "resize: default fits all pngs" bash "${resize}" sub
+  assert_true "resize: default result under limit" \
+    test "$(file_bytes "${repo}/data/curated/sub/image.png")" -lt "${MAX_BSKY_BYTES}"
+else
+  echo "SKIP: python3 not found; skipping resize tests" >&2
+fi
+
 echo "${passed} passed, ${failed} failed"
 [[ ${failed} -eq 0 ]]
