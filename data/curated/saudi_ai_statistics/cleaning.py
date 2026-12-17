@@ -9,14 +9,16 @@ statistics (Ministry of Commerce via SPA, SDAIA, GASTAT, UK CMA, Meta).
 Canonical page: https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/
 Open-data portal: https://saudiwe.com/en/data/
 
-This script reads the published CSV and reshapes it into two tidy tables:
+This script downloads the published CSV (from the source repository
+below; the same file is archived under the DOI above) and reshapes it
+into two tidy tables:
 
 1. saudi_ai_indicators.csv — one row per indicator-year for the numeric
-   indicators (registrations, awareness, training, adoption). Where an
-   official source publishes two years (GASTAT establishment AI use:
-   27.6% in 2024, 33.1% in 2025), both years appear as separate rows.
-   Year-on-year changes published by the source are kept in `change_note`
-   rather than back-computing unpublished prior-year counts.
+indicators (registrations, awareness, training, adoption). Where an
+official source publishes two years (GASTAT establishment AI use:
+27.6% in 2024, 33.1% in 2025), both years appear as separate rows.
+Year-on-year changes published by the source are kept in `change_note`
+rather than back-computing unpublished prior-year counts.
 2. saudi_ai_events.csv — one row per dated policy/ecosystem event.
 
 No values are imputed or derived; every number is transcribed from the
@@ -25,9 +27,11 @@ source dataset, which cites its primary source per row.
 
 import csv
 import re
+import urllib.request
 from pathlib import Path
 
-SRC = Path(__file__).resolve().parent.parent.parent / "dataset-saudi-ai-statistics-2026" / "saudi-arabia-ai-statistics-2026.csv"
+SRC_URL = "https://raw.githubusercontent.com/saudiwe/saudi-arabia-ai-statistics-2026/main/saudi-arabia-ai-statistics-2026.csv"
+SRC = Path(__file__).resolve().parent / "saudi-arabia-ai-statistics-2026.csv"
 OUT = Path(__file__).resolve().parent
 
 # indicator -> (tidy name, category, unit)
@@ -62,6 +66,8 @@ def year_of(as_of: str) -> int:
 
 
 def main() -> None:
+    if not SRC.exists():
+        urllib.request.urlretrieve(SRC_URL, SRC)
     with SRC.open(encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
 
