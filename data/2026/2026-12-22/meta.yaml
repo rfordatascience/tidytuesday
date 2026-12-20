@@ -1,0 +1,18 @@
+title: "Reported Treasure Finds"
+article:
+  title: "Looking for Treasure..."
+  url: "https://bigbookoftorcs.com/2025/11/04/looking-for-treasure/"
+data_source:
+  title: "Treasure and portable antiquities statistics"
+  url: "https://www.gov.uk/government/collections/treasure-and-portable-antiquities-statistics"
+images:
+# Please include at least one image, and up to three images
+- file: "line_chart.png"
+  alt: >
+    Line chart showing number of reported treasure finds across England, Wales, and Northern Ireland from late 1990s to present day. It is trending upwards. Annotations point out when definition of treasure cases changed in 2023, and different policy changes in 1996 and 1997.
+credit:
+  post: "Nicola Rennie"
+  github: "@nrennie"
+  bluesky: "@nrennie.bsky.social"
+  linkedin: "@nicola-rennie"
+  mastodon: "@nrennie@fosstodon.org"
