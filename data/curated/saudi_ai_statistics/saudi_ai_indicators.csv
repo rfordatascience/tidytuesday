@@ -1,0 +1,16 @@
+indicator,indicator_label,category,year,value,unit,change_note,source,source_url,as_of
+ai_business_registrations,AI-related business registrations (active),business_registrations,2026,24693,count,+31% YoY,Saudi Ministry of Commerce via SPA,https://spa.gov.sa/en/N2735093,2026-Q3
+cloud_business_registrations,Cloud computing business registrations (active),business_registrations,2026,7362,count,+35% YoY,Saudi Ministry of Commerce via SPA,https://spa.gov.sa/en/N2735093,2026-Q3
+cybersecurity_business_registrations,Cybersecurity business registrations (active),business_registrations,2026,11274,count,+22% YoY,Saudi Ministry of Commerce via SPA,https://spa.gov.sa/en/N2735093,2026-Q3
+establishment_ai_use,AI use among internet-using establishments (%),establishment_adoption,2024,27.6,percent,,GASTAT,https://jornews.com/post/160621,2024
+establishment_ai_use,AI use among internet-using establishments (%),establishment_adoption,2025,33.1,percent,27.6% in 2024,GASTAT,https://jornews.com/post/160621,2025
+ict_sector_ai_use,AI use in ICT sector (%),establishment_adoption,2025,61.1,percent,,GASTAT,https://jornews.com/post/160621,2025
+gov_bodies_ai_strategy,Government bodies with an AI strategy (%),government,2026,90,percent,,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026
+gov_bodies_using_or_developing_ai,Government bodies using or developing AI (%),government,2026,97,percent,,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026
+know_real_world_ai_uses,Know real-world AI uses (% of Saudis surveyed),public_awareness,2026,74,percent,,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026
+know_what_ai_is,Know what AI is (% of Saudis surveyed),public_awareness,2026,84,percent,,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026
+ai_talent_density_growth,AI talent density growth (% per year),talent,2026,15,percent_per_year,,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026
+tech_graduates_2021_2025,Tech graduates 2021-2025,talent,2025,69300,count,69.3K+,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2025
+humain_plus_places_per_year,HUMAIN+ Riyadh learner places per year,training,2026,1500,count,,Arab News,https://www.arabnews.com/eye-on-ai/humain-targets-saudi-arabias-ai-skills-gap-with-hands-on-training-3012443,2026-11
+people_trained_samai,People trained under SAMAI,training,2026,1200000,count,1.2M+ by July 2026,SDAIA State of AI study,https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf,2026-07
+total_training_beneficiaries,Total AI training beneficiaries,training,2026,1560000,count,1.56M+ incl. 14495+ specialists,SDAIA June 2026 statement,https://me.peoplemattersglobal.com/news/economy-policy/saudi-arabia-expands-ai-push-as-training-reaches-more-than-15-million-citizens-52251,2026-06
