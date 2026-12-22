@@ -1,0 +1,16 @@
+title: "Open Access Article Processing Charges"
+article:
+  title: "The oligopoly’s shift to open access: How the big five academic publishers profit from article processing charges"
+  url: "https://direct.mit.edu/qss/article/4/4/778/118070/The-oligopoly-s-shift-to-open-access-How-the-big"
+data_source:
+  title: "Zenodo"
+  url: "https://zenodo.org/records/7086420?preview_file=undefined"
+images:
+# Please include at least one image, and up to three images
+- file: "top50.png"
+  alt: >
+    Bar chart of the 50 journals earning the most from article processing charges, 2015–2018, coloured by publisher. Two Springer Nature journals dwarf the rest: Scientific Reports ($105.1 million) and Nature Communications ($71.1 million). Third-placed Cell Reports, from Elsevier, earned $10.3 million.
+credit:
+  post: "Jen Richmond"
+  github: "@jenrichmond"
+  bluesky: "@jenrichmondPhD"
