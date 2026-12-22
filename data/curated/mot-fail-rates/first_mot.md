@@ -5,7 +5,7 @@
 |segment                              |character |Body type, e.g. `Small car`, `Family SUV`, `Van`. |
 |first_mot_tests                      |double    |First MOTs counted for the model, 2022 to 2024: tests taken 3 to 4 years after first registration, retests left out. |
 |first_mot_fail_rate_pct              |double    |Share of those first MOTs that failed at the first attempt, in per cent. A car that passed after a repair during the test counts as a fail. |
-|times_national_rate                  |double    |`first_mot_fail_rate_pct` divided by the national first MOT fail rate (12.3%). |
+|times_national_rate                  |double    |`first_mot_fail_rate_pct` divided by the national first MOT fail rate (13%). |
 |median_miles_at_first_mot            |double    |Median odometer reading recorded at the first MOT, in miles. |
 |all_ages_fail_rate_pct               |double    |The model's first-time fail rate across MOTs at every age, 2022 to 2024, in per cent. |
 |all_ages_vs_same_age_and_mileage_pct |double    |That all-ages rate against vehicles of the same age and 20,000-mile band, in per cent. Negative is better than average, e.g. `-20` means 20% fewer fails than expected. |

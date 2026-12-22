@@ -32,16 +32,16 @@ def fetch_csv(file_name: str) -> pd.DataFrame:
 
 
 # First MOT (a test at age three): one row per model.
-# DOI: https://doi.org/10.5281/zenodo.24358242
+# DOI: https://doi.org/10.5281/zenodo.25001318
 first_mot = fetch_csv("uk-first-mot-fail-rates-2022-2024.csv").drop(columns="page")
 first_mot["ranked"] = first_mot["ranked"].map({"yes": "TRUE", "no": "FALSE"})
 
 # Every MOT, one row per model and year of first registration with 1,000 or
-# more tests. DOI: https://doi.org/10.5281/zenodo.24449105
+# more tests. DOI: https://doi.org/10.5281/zenodo.25001274
 model_years = fetch_csv("uk-mot-reliability-by-model-and-year-2022-2024.csv").drop(columns="page")
 
 # What each model fails on: the MOT's areas and its ten most common DVSA
-# reasons for rejection. DOI: https://doi.org/10.5281/zenodo.24449109
+# reasons for rejection. DOI: https://doi.org/10.5281/zenodo.25001275
 failures = fetch_csv("uk-mot-failures-by-model-2022-2024.csv").drop(columns="page")
 failures["dvsa_reason_code"] = failures["dvsa_reason_code"].astype("Int64")
 failures["dvsa_wording"] = failures["dvsa_wording"].str.strip()
