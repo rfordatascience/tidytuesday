@@ -58,3 +58,17 @@ data = tt_load("{{date}}")
 {{{dataset_name}}} = CSV.read("https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/{{year}}/{{date}}/{{dataset_file}}", DataFrame)
 {{/datasets}}
 ```
+
+### Excel
+
+Right-click a CSV link below and choose **Save link as** to download the file.
+
+{{#datasets}}
+- [{{dataset_file}}](https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/{{year}}/{{date}}/{{dataset_file}})
+{{/datasets}}
+
+**Excel for the web**  Upload the CSV to OneDrive and open it in Excel for the web.
+
+**Excel for Windows** Select **Data > From Text/CSV** and choose the downloaded file. To import directly, copy the CSV link above and paste it into **Data > From Web** if available. Check the preview and select **Load**.
+
+If accents or dashes look wrong, open the original CSV in a text editor, save a copy as **UTF-8 with BOM**, and reopen or upload the copy.
