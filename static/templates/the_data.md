@@ -58,3 +58,11 @@ data = tt_load("{{date}}")
 {{{dataset_name}}} = CSV.read("https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/{{year}}/{{date}}/{{dataset_file}}", DataFrame)
 {{/datasets}}
 ```
+
+### Google Sheets
+
+Paste the formula for the CSV you want into cell A1 of an empty sheet. Use a separate sheet for each CSV.
+
+{{#datasets}}
+- `{{{dataset_file}}}`: `=IMPORTDATA("https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/{{year}}/{{date}}/{{dataset_file}}")`
+{{/datasets}}
