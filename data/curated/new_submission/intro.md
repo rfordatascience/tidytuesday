@@ -1,4 +1,4 @@
-This week we are exploring how much researchers pay to publish their work open access journals. 
+This week we are exploring how much researchers pay to publish their work in open access journals. 
 The data is available on [Zenodo](https://doi.org/10.5281/zenodo.7086420) and comes from 
 a paper by [Butler and colleagues (2023)](https://direct.mit.edu/qss/article/4/4/778/118070/The-oligopoly-s-shift-to-open-access-How-the-big).  
 This study estimated the article processing charges (APCs) collected by five big academic 
