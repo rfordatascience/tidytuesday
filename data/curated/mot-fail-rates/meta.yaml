@@ -1,0 +1,21 @@
+title: "MOT Test Results in Great Britain"
+article:
+  title: "The UK cars most likely to fail their first MOT"
+  url: "https://getfreecarcheck.co.uk/research/first-mot-fail-rates"
+data_source:
+  title: "GetFreeCarCheck open MOT data, built from DVSA anonymised MOT tests and results"
+  url: "https://getfreecarcheck.co.uk/data"
+images:
+- file: "first_mot_fail_rates.png"
+  alt: >
+    Horizontal bar chart titled "First MOT fail rates of the 20 most common
+    cars in Great Britain", from DVSA MOT tests at age three, 2022 to 2024. A
+    dashed line marks the national rate of 13%. The Vauxhall Corsa fails most
+    often at 19.0%, followed by the Nissan Juke and Kia Sportage at 14.3% and
+    the Hyundai Tucson at 14.2%, the only four above the national rate. The
+    Ford Focus, BMW 3 Series and Ford Fiesta sit just under it at 12.5%, 12.4%
+    and 12.1%. The Toyota Aygo fails least often at 9.6%, then the MINI Hatch
+    at 10.2% and the Volkswagen Golf at 10.3%.
+credit:
+  post: "Bez, GetFreeCarCheck"
+  github: "https://github.com/behoss"

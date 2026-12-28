@@ -1,0 +1,337 @@
+make,model,segment,first_mot_tests,first_mot_fail_rate_pct,times_national_rate,median_miles_at_first_mot,all_ages_fail_rate_pct,all_ages_vs_same_age_and_mileage_pct,ranked
+Abarth,124 Spider,Sports car and convertible,840,8.7,0.67,16130,10.2,-20.7,FALSE
+Abarth,595,City car,6921,13.0,1.0,19287,20.4,25.3,TRUE
+Alfa Romeo,Giulia,Executive car,3313,12.8,0.98,26805,15.1,-5.2,TRUE
+Alfa Romeo,Giulietta,Family hatchback,1571,13.5,1.04,25652,30.9,3.8,TRUE
+Alfa Romeo,Mito,Small car,314,15.0,1.15,19175,37.5,16.7,FALSE
+Alfa Romeo,Stelvio,Family SUV,2607,11.1,0.85,28941,11.8,-20.9,TRUE
+Aston Martin,DB11,Sports car and convertible,1161,4.2,0.32,11152,4.9,-56.0,TRUE
+Aston Martin,Vantage,Sports car and convertible,1261,5.1,0.39,11562,7.1,-59.5,TRUE
+Audi,A1,Small car,48964,10.3,0.79,23901,22.1,-5.9,TRUE
+Audi,A3,Family hatchback,59212,10.9,0.84,28799,25.7,-16.6,TRUE
+Audi,A4,Executive car,31376,11.9,0.92,32922,27.6,-18.4,TRUE
+Audi,A5,Executive car,23550,11.7,0.9,29575,21.4,-25.3,TRUE
+Audi,A6,Executive car,19217,9.9,0.76,35713,21.3,-32.9,TRUE
+Audi,A7,Executive car,3175,11.8,0.91,32859,15.6,-41.5,TRUE
+Audi,A8,Luxury car,1842,7.7,0.59,32485,14.3,-55.8,TRUE
+Audi,e-tron,Family SUV,7102,9.0,0.69,30710,9.3,-31.0,TRUE
+Audi,Q2,Small SUV,43208,8.2,0.63,26176,9.7,-34.3,TRUE
+Audi,Q3,Family SUV,36402,8.0,0.62,27028,16.4,-26.4,TRUE
+Audi,Q5,Family SUV,32246,8.9,0.68,31484,16.7,-33.2,TRUE
+Audi,Q7,Large SUV,11524,10.8,0.83,34252,18.4,-36.1,TRUE
+Audi,Q8,Large SUV,3211,8.8,0.68,32817,9.3,-37.9,TRUE
+Audi,R8,Sports car and convertible,419,6.9,0.53,11960,10.1,-54.8,FALSE
+Audi,S3,Family hatchback,1161,8.6,0.66,26400,20.8,-38.8,TRUE
+Audi,S4,Executive car,877,8.6,0.66,34279,18.8,-44.3,FALSE
+Audi,TT,Sports car and convertible,10616,8.4,0.65,21308,24.5,-25.3,TRUE
+Bentley,Bentayga,Large SUV,1195,4.9,0.38,22220,5.3,-65.0,TRUE
+Bentley,Continental,Luxury car,1926,5.0,0.38,12481,9.2,-65.2,TRUE
+BMW,1 Series,Family hatchback,73751,10.8,0.83,27819,24.5,-16.7,TRUE
+BMW,2 Series,Family hatchback,46226,11.1,0.85,25097,15.2,-16.0,TRUE
+BMW,3 Series,Executive car,67406,12.4,0.95,34281,25.8,-23.4,TRUE
+BMW,4 Series,Executive car,26917,11.7,0.9,28312,15.4,-26.7,TRUE
+BMW,5 Series,Executive car,38961,11.6,0.89,35415,21.8,-31.4,TRUE
+BMW,6 Series,Executive car,2660,10.5,0.81,32102,20.5,-34.6,TRUE
+BMW,7 Series,Luxury car,3973,7.5,0.58,33500,18.0,-42.0,TRUE
+BMW,8 Series,Luxury car,3472,13.8,1.06,24875,14.7,-9.1,TRUE
+BMW,i3,Small car,11111,10.0,0.77,21678,12.2,-26.1,TRUE
+BMW,i8,Sports car and convertible,535,9.2,0.71,13832,10.3,-38.5,FALSE
+BMW,M2,Executive car,1161,8.3,0.64,21551,11.0,-27.6,TRUE
+BMW,M3,Executive car,769,7.4,0.57,21543,14.9,-56.9,FALSE
+BMW,M4,Executive car,4396,11.1,0.85,20866,12.8,-25.2,TRUE
+BMW,X1,Small SUV,32094,10.0,0.77,25945,17.2,-24.7,TRUE
+BMW,X2,Small SUV,14341,15.3,1.18,26871,15.4,10.0,TRUE
+BMW,X3,Family SUV,30866,9.3,0.72,29102,21.6,-21.3,TRUE
+BMW,X4,Family SUV,7242,10.0,0.77,30238,15.1,-21.9,TRUE
+BMW,X5,Large SUV,19023,13.0,1.0,33116,22.7,-29.5,TRUE
+BMW,X6,Large SUV,3285,12.8,0.98,31220,17.2,-37.1,TRUE
+BMW,Z4,Sports car and convertible,3215,9.8,0.75,17617,23.9,-29.8,TRUE
+Citroën,Berlingo,Van,37318,29.3,2.25,42903,42.4,37.6,FALSE
+Citroën,Berlingo Multispace,MPV and people carrier,948,19.1,1.47,17704,24.7,52.4,FALSE
+Citroën,C1,City car,13578,9.9,0.76,16594,29.6,6.3,TRUE
+Citroën,C3,Small car,33327,10.8,0.83,23216,35.8,26.0,TRUE
+Citroën,C3 Aircross,Small SUV,21647,10.8,0.83,22336,14.1,7.4,TRUE
+Citroën,C4,Family hatchback,9901,16.9,1.3,27180,39.5,28.6,TRUE
+Citroën,C4 Cactus,Small SUV,9295,14.8,1.14,25436,25.1,53.0,TRUE
+Citroën,C4 Grand Picasso,MPV and people carrier,1975,19.1,1.47,33070,28.5,49.2,TRUE
+Citroën,C4 Picasso,MPV and people carrier,831,12.8,0.98,26197,23.7,23.5,FALSE
+Citroën,C5,Large family car,11461,15.4,1.18,25709,31.4,7.1,TRUE
+Citroën,Dispatch,Van,10905,28.1,2.16,49222,42.1,37.9,FALSE
+Citroën,Relay,Van,1428,21.4,1.65,28691,36.8,13.7,FALSE
+Citroën,Spacetourer,MPV and people carrier,1766,22.0,1.69,31367,22.3,38.4,TRUE
+Dacia,Duster,Small SUV,31053,17.8,1.37,25691,27.2,37.9,TRUE
+Dacia,Logan,Small car,4358,21.9,1.68,27679,28.9,36.1,TRUE
+Dacia,Sandero,Small car,30905,19.8,1.52,20691,30.9,59.8,TRUE
+DS,DS3,Small car,5915,16.3,1.25,23254,29.9,61.7,TRUE
+DS,DS4,Family hatchback,242,16.5,1.27,25993,29.9,46.8,FALSE
+DS,DS7,Family SUV,2682,13.5,1.04,30357,17.1,16.8,TRUE
+Fiat,124,Sports car and convertible,910,9.5,0.73,16203,12.9,-3.5,FALSE
+Fiat,500,City car,46910,11.8,0.91,18239,31.5,27.7,TRUE
+Fiat,500C,City car,1676,11.8,0.91,16937,32.4,27.5,TRUE
+Fiat,500L,Small car,622,18.8,1.45,19958,33.6,27.5,FALSE
+Fiat,500X,Small SUV,7692,9.0,0.69,23031,21.4,12.4,TRUE
+Fiat,Doblo,Van,4608,24.7,1.9,38464,36.1,16.4,FALSE
+Fiat,Ducato,Van,5439,12.9,0.99,17731,26.2,-8.1,FALSE
+Fiat,Fiorino,Van,1610,28.3,2.18,36938,39.7,32.2,FALSE
+Fiat,Fullback,Pickup,886,15.5,1.19,42099,17.6,-6.5,FALSE
+Fiat,Panda,City car,6368,10.4,0.8,16305,35.1,19.4,TRUE
+Fiat,Punto,Small car,211,19.4,1.49,20450,44.4,21.5,FALSE
+Fiat,Qubo,Small car,221,14.9,1.15,15323,34.9,17.6,FALSE
+Fiat,Tipo,Family hatchback,4059,19.4,1.49,26569,26.3,51.6,TRUE
+Ford,B-Max,Small car,423,10.4,0.8,20521,27.2,19.6,FALSE
+Ford,C-Max,MPV and people carrier,6014,16.2,1.25,18842,29.9,-2.6,TRUE
+Ford,EcoSport,Small SUV,51406,11.6,0.89,19845,20.2,26.7,TRUE
+Ford,Edge,Family SUV,1985,11.5,0.88,29047,14.7,-19.7,TRUE
+Ford,Fiesta,Small car,198730,12.1,0.93,22698,34.2,18.0,TRUE
+Ford,Focus,Family hatchback,127003,12.5,0.96,27375,32.3,2.2,TRUE
+Ford,Galaxy,MPV and people carrier,6810,19.3,1.48,37269,37.4,9.2,TRUE
+Ford,Grand C-Max,MPV and people carrier,2940,22.0,1.69,24453,31.1,14.3,TRUE
+Ford,Ka,City car,18096,9.8,0.75,17555,32.7,20.5,TRUE
+Ford,Kuga,Family SUV,86995,11.9,0.92,26652,20.9,-10.2,TRUE
+Ford,Mondeo,Large family car,12126,16.6,1.28,41634,33.6,-5.6,TRUE
+Ford,Mustang,Sports car and convertible,3586,13.5,1.04,15610,16.4,-8.7,TRUE
+Ford,Puma,Small SUV,29400,8.0,0.62,23959,8.2,-29.6,TRUE
+Ford,Ranger,Pickup,37724,18.1,1.39,41402,29.8,11.2,FALSE
+Ford,S-Max,MPV and people carrier,5304,18.4,1.42,30976,35.0,1.7,TRUE
+Ford,Tourneo,MPV and people carrier,4250,17.5,1.35,32493,26.2,17.7,TRUE
+Ford,Tourneo Connect,MPV and people carrier,5134,19.2,1.48,22910,21.7,11.0,TRUE
+Ford,Tourneo Custom,MPV and people carrier,5609,20.3,1.56,39594,19.9,24.2,TRUE
+Ford,Transit,Van,15700,19.9,1.53,49585,37.4,18.9,FALSE
+Ford,Transit Connect,Van,37354,24.1,1.85,48769,36.7,16.9,FALSE
+Ford,Transit Courier,Van,10767,22.8,1.75,46613,29.9,43.8,FALSE
+Ford,Transit Custom,Van,101758,21.1,1.62,48992,21.6,26.1,FALSE
+Honda,Civic,Family hatchback,27533,10.2,0.78,26055,33.3,-4.0,TRUE
+Honda,CR-V,Family SUV,21269,8.0,0.62,25796,26.3,-21.9,TRUE
+Honda,HR-V,Small SUV,13218,7.0,0.54,21937,13.6,-27.2,TRUE
+Honda,Jazz,Small car,42547,6.8,0.52,16428,25.8,-12.5,TRUE
+Honda,Stepwagon,MPV and people carrier,290,31.0,2.38,86779,26.2,-25.0,FALSE
+Hyundai,i10,City car,41172,12.9,0.99,17462,26.3,15.8,TRUE
+Hyundai,i20,Small car,18798,10.3,0.79,21710,27.1,7.5,TRUE
+Hyundai,i30,Family hatchback,11114,12.8,0.98,26921,34.3,18.5,TRUE
+Hyundai,i40,Large family car,1242,15.5,1.19,43341,26.9,-2.9,TRUE
+Hyundai,i800,MPV and people carrier,2530,30.6,2.35,38403,37.4,47.5,TRUE
+Hyundai,Ioniq,Family hatchback,25662,11.7,0.9,34551,12.8,-22.7,TRUE
+Hyundai,ix20,Small car,3304,11.6,0.89,15940,27.0,20.9,TRUE
+Hyundai,Kona,Small SUV,26036,11.1,0.85,24183,12.0,-8.4,TRUE
+Hyundai,Santa Fe,Family SUV,3245,12.3,0.95,30914,33.7,5.7,TRUE
+Hyundai,Tucson,Family SUV,59570,14.2,1.09,26881,18.0,-1.8,TRUE
+Infiniti,Q30,Family hatchback,373,9.7,0.75,24924,15.4,-19.7,FALSE
+Isuzu,D-Max,Pickup,9550,19.4,1.49,39199,28.9,22.7,FALSE
+Iveco,Daily,Van,416,9.4,0.72,50571,37.0,-0.5,FALSE
+Jaguar,E-Pace,Small SUV,24676,10.8,0.83,27348,12.5,-11.9,TRUE
+Jaguar,F-Pace,Family SUV,24585,13.8,1.06,30840,15.0,-12.9,TRUE
+Jaguar,F-Type,Sports car and convertible,4030,8.7,0.67,15718,9.0,-44.1,TRUE
+Jaguar,I-Pace,Family SUV,12690,7.6,0.58,29557,8.3,-38.1,TRUE
+Jaguar,XE,Executive car,10422,16.7,1.28,27252,18.5,-5.5,TRUE
+Jaguar,XF,Executive car,8845,13.9,1.07,28046,24.2,-20.0,TRUE
+Jaguar,XJ,Luxury car,963,9.8,0.75,23309,24.3,-32.1,FALSE
+Jeep,Cherokee,Family SUV,260,18.1,1.39,30343,34.0,-4.1,FALSE
+Jeep,Compass,Family SUV,6381,15.1,1.16,25694,25.6,24.2,TRUE
+Jeep,Grand Cherokee,Large SUV,545,11.6,0.89,28359,26.5,-21.0,FALSE
+Jeep,Renegade,Small SUV,4464,9.6,0.74,24334,22.4,11.8,TRUE
+Jeep,Wrangler,Large SUV,1747,9.6,0.74,23341,28.4,-0.9,TRUE
+Kia,Carens,MPV and people carrier,1208,20.0,1.54,28844,35.6,23.2,TRUE
+Kia,Ceed,Family hatchback,19464,14.6,1.12,29884,33.2,15.6,TRUE
+Kia,Niro,Small SUV,33703,11.9,0.92,31248,13.1,-14.9,TRUE
+Kia,Optima,Large family car,3566,16.9,1.3,39748,20.6,-3.9,TRUE
+Kia,Picanto,City car,39822,11.8,0.91,16731,29.6,24.2,TRUE
+Kia,ProCeed,Family hatchback,1992,17.7,1.36,30405,31.5,20.7,TRUE
+Kia,Rio,Small car,12599,11.5,0.88,21790,31.0,15.2,TRUE
+Kia,Sorento,Family SUV,6242,13.9,1.07,30393,31.3,2.9,TRUE
+Kia,Soul,Family hatchback,2785,11.2,0.86,23082,29.1,4.3,TRUE
+Kia,Sportage,Family SUV,79388,14.3,1.1,27299,23.4,1.0,TRUE
+Kia,Stonic,Small SUV,17170,9.7,0.75,23039,12.1,-9.3,TRUE
+Kia,Venga,Small car,5311,12.0,0.92,16018,26.2,13.3,TRUE
+Kia,XCeed,Small SUV,6724,12.8,0.98,25402,13.1,7.4,TRUE
+Land Rover,Defender,Large SUV,6887,8.6,0.66,32232,30.9,-12.7,TRUE
+Land Rover,Discovery,Large SUV,20076,12.5,0.96,37051,27.6,-21.7,TRUE
+Land Rover,Discovery Sport,Family SUV,41311,17.1,1.32,30630,17.7,-6.9,TRUE
+Land Rover,Range Rover,Large SUV,14104,10.6,0.82,32823,22.5,-32.0,TRUE
+Land Rover,Range Rover Evoque,Family SUV,51622,11.8,0.91,26351,16.8,-26.4,TRUE
+Land Rover,Range Rover Sport,Large SUV,26161,11.3,0.87,31334,20.7,-30.0,TRUE
+Land Rover,Range Rover Velar,Large SUV,22078,15.3,1.18,30482,15.8,1.9,TRUE
+LEVC,TX,Taxi,4418,14.4,1.11,80286,13.7,-26.6,FALSE
+LEVC,TX Vista,Taxi,2721,16.9,1.3,75298,13.3,-32.0,FALSE
+Lexus,CT,Family hatchback,5008,9.7,0.75,25231,15.7,-39.7,TRUE
+Lexus,IS,Executive car,2772,10.7,0.82,31517,23.1,-35.1,TRUE
+Lexus,NX,Family SUV,12311,6.4,0.49,25942,9.8,-44.4,TRUE
+Lexus,RC,Executive car,906,8.6,0.66,23614,11.0,-34.0,FALSE
+Lexus,RX,Large SUV,5685,4.9,0.38,27036,19.9,-42.3,TRUE
+Lexus,UX,Small SUV,8142,6.0,0.46,24178,6.3,-49.5,TRUE
+Lotus,Elise,Sports car and convertible,230,7.4,0.57,6916,14.7,-49.9,FALSE
+Maserati,Ghibli,Luxury car,519,15.4,1.18,23638,16.8,-19.9,FALSE
+Maserati,Levante,Family SUV,1340,11.0,0.85,27019,13.7,-13.5,TRUE
+Mazda,2,Small car,19027,8.7,0.67,18997,30.9,9.2,TRUE
+Mazda,3,Family hatchback,14478,10.4,0.8,23926,32.1,6.3,TRUE
+Mazda,6,Large family car,7771,9.5,0.73,28940,30.2,-4.4,TRUE
+Mazda,Bongo,MPV and people carrier,334,32.9,2.53,84384,46.0,17.5,FALSE
+Mazda,CX-3,Small SUV,11557,8.5,0.65,21633,13.4,-17.1,TRUE
+Mazda,CX-30,Small SUV,7418,8.4,0.65,23201,8.8,-24.0,TRUE
+Mazda,CX-5,Family SUV,23624,11.3,0.87,27797,18.5,-14.0,TRUE
+Mazda,MX-5,Sports car and convertible,8393,6.2,0.48,14522,25.9,-16.6,TRUE
+Mercedes-Benz,A-Class,Family hatchback,117862,11.7,0.9,27641,22.1,-5.1,TRUE
+Mercedes-Benz,B-Class,Family hatchback,10339,9.6,0.74,20670,27.2,-5.4,TRUE
+Mercedes-Benz,C-Class,Executive car,54094,11.3,0.87,28631,25.5,-15.0,TRUE
+Mercedes-Benz,Citan,Van,5878,30.4,2.34,53895,37.8,60.3,FALSE
+Mercedes-Benz,CLA,Family hatchback,21444,14.1,1.08,29311,19.3,-5.5,TRUE
+Mercedes-Benz,CLS,Executive car,2091,15.1,1.16,27462,25.4,-21.2,TRUE
+Mercedes-Benz,E-Class,Executive car,46841,12.7,0.98,32955,22.4,-23.3,TRUE
+Mercedes-Benz,GLA,Small SUV,37308,9.4,0.72,25311,14.1,-20.2,TRUE
+Mercedes-Benz,GLC,Family SUV,42981,9.2,0.71,29666,12.2,-27.1,TRUE
+Mercedes-Benz,GLE,Large SUV,13090,10.7,0.82,32354,12.1,-33.0,TRUE
+Mercedes-Benz,GLS,Large SUV,1258,11.0,0.85,31877,12.5,-27.6,TRUE
+Mercedes-Benz,S-Class,Luxury car,4916,6.8,0.52,37425,17.8,-40.5,TRUE
+Mercedes-Benz,SL,Sports car and convertible,893,6.8,0.52,13495,16.8,-47.8,FALSE
+Mercedes-Benz,SLC,Sports car and convertible,2599,7.5,0.58,15137,12.6,-12.0,TRUE
+Mercedes-Benz,Sprinter,Van,3055,14.9,1.15,55355,29.7,-11.5,FALSE
+Mercedes-Benz,V-Class,MPV and people carrier,5444,15.0,1.15,40993,18.8,-10.8,TRUE
+Mercedes-Benz,Vito,Van,18027,24.1,1.85,58809,34.5,7.3,FALSE
+Mercedes-Benz,X-Class,Pickup,2895,18.7,1.44,39090,20.5,23.5,FALSE
+MG,3,Small car,8144,16.5,1.27,19301,23.8,43.6,TRUE
+MG,GS,Family hatchback,1028,11.2,0.86,25396,21.2,30.5,TRUE
+MG,HS,Family SUV,4855,10.2,0.78,24908,10.4,-13.0,TRUE
+MG,ZS,Small SUV,27260,14.6,1.12,24360,17.5,35.7,TRUE
+MINI,Clubman,Small car,4658,11.5,0.88,26049,16.5,-10.5,TRUE
+MINI,Countryman,Small SUV,32865,10.8,0.83,23770,16.1,-27.2,TRUE
+MINI,Hatch,Small car,121692,10.2,0.78,20978,26.7,-8.6,TRUE
+Mitsubishi,ASX,Small SUV,4469,10.9,0.84,23912,22.2,-13.5,TRUE
+Mitsubishi,Eclipse Cross,Family SUV,9171,11.0,0.85,25629,13.0,-6.6,TRUE
+Mitsubishi,L200,Pickup,18985,15.5,1.19,38431,32.4,3.4,FALSE
+Mitsubishi,Mirage,City car,2494,12.9,0.99,16085,18.1,-4.8,TRUE
+Mitsubishi,Outlander,Family SUV,19711,14.0,1.08,34326,22.4,-9.8,TRUE
+Mitsubishi,Shogun,Large SUV,2744,13.7,1.05,31586,34.4,-8.9,TRUE
+Nissan,Cube,Small car,271,27.3,2.1,77456,32.2,-7.5,FALSE
+Nissan,e-NV200,Van,4216,26.2,2.02,23338,26.5,105.7,FALSE
+Nissan,Elgrand,MPV and people carrier,1682,33.0,2.54,83519,31.5,-9.8,FALSE
+Nissan,GT-R,Sports car and convertible,275,4.7,0.36,12177,6.2,-74.5,FALSE
+Nissan,Juke,Small SUV,56517,14.3,1.1,22214,29.6,24.8,TRUE
+Nissan,Leaf,Family hatchback,16067,10.6,0.82,26032,21.0,11.9,TRUE
+Nissan,Micra,Small car,22167,10.8,0.83,19121,36.2,17.8,TRUE
+Nissan,Navara,Pickup,18913,19.4,1.49,42827,33.5,16.6,FALSE
+Nissan,NV200,Van,2366,30.2,2.32,37957,43.0,52.1,FALSE
+Nissan,Pulsar,Family hatchback,1428,10.6,0.82,22526,23.7,15.8,TRUE
+Nissan,Qashqai,Family SUV,119510,10.9,0.84,26674,30.8,14.4,TRUE
+Nissan,Serena,MPV and people carrier,294,28.9,2.22,93205,25.7,-21.8,FALSE
+Nissan,X-Trail,Family SUV,16397,13.6,1.05,28805,29.9,6.6,TRUE
+Peugeot,108,City car,15883,10.2,0.78,15844,17.4,1.5,TRUE
+Peugeot,2008,Small SUV,40172,13.4,1.03,24347,25.5,31.8,TRUE
+Peugeot,208,Small car,43671,13.2,1.02,22029,27.7,24.6,TRUE
+Peugeot,3008,Family SUV,45523,12.4,0.95,28887,29.6,21.1,TRUE
+Peugeot,308,Family hatchback,16410,14.0,1.08,29700,35.3,16.6,TRUE
+Peugeot,5008,Family SUV,14672,16.7,1.28,31518,33.7,36.9,TRUE
+Peugeot,508,Large family car,4411,19.5,1.5,33145,29.2,-2.9,TRUE
+Peugeot,Boxer,Van,4965,15.0,1.15,16187,26.6,-1.4,FALSE
+Peugeot,Expert,Van,14595,19.0,1.46,42766,37.0,23.0,FALSE
+Peugeot,Partner,Van,35665,26.8,2.06,50115,38.3,34.0,FALSE
+Peugeot,Rifter,MPV and people carrier,5775,19.2,1.48,19673,19.1,58.6,TRUE
+Porsche,911,Sports car and convertible,5601,5.4,0.42,12431,12.1,-58.7,TRUE
+Porsche,Boxster,Sports car and convertible,2065,5.7,0.44,14468,18.0,-44.9,TRUE
+Porsche,Cayenne,Large SUV,6861,6.6,0.51,28334,16.4,-44.4,TRUE
+Porsche,Cayman,Sports car and convertible,2366,4.2,0.32,16061,11.4,-55.6,TRUE
+Porsche,Macan,Family SUV,11522,5.9,0.45,25390,8.8,-51.1,TRUE
+Porsche,Panamera,Luxury car,1746,8.4,0.65,25681,12.6,-47.9,TRUE
+Renault,Captur,Small SUV,49189,11.9,0.92,22534,21.7,14.0,TRUE
+Renault,Clio,Small car,42746,16.5,1.27,23354,43.7,42.7,TRUE
+Renault,Grand Scenic,MPV and people carrier,1538,20.7,1.59,27873,46.5,31.2,TRUE
+Renault,Kadjar,Family SUV,26783,14.6,1.12,26155,21.2,19.2,TRUE
+Renault,Kangoo,Van,7137,29.4,2.26,36787,46.8,39.7,FALSE
+Renault,Koleos,Family SUV,1993,13.9,1.07,29481,27.9,10.2,TRUE
+Renault,Master,Van,1764,19.9,1.53,54755,34.9,2.8,FALSE
+Renault,Megane,Family hatchback,5100,20.6,1.58,27513,46.0,30.1,TRUE
+Renault,Scenic,MPV and people carrier,714,12.6,0.97,22053,44.0,24.4,FALSE
+Renault,Trafic,Van,17953,22.8,1.75,47733,42.7,35.7,FALSE
+Renault,Twingo,City car,775,15.6,1.2,14499,36.5,31.0,FALSE
+Renault,Zoe,Small car,9968,15.6,1.2,21383,27.9,79.7,TRUE
+SEAT,Alhambra,MPV and people carrier,4791,14.4,1.11,31322,26.2,-2.8,TRUE
+SEAT,Arona,Small SUV,34193,11.1,0.85,23455,14.5,10.2,TRUE
+SEAT,Ateca,Family SUV,26299,9.9,0.76,28507,11.5,-27.9,TRUE
+SEAT,Ibiza,Small car,29316,12.2,0.94,25258,34.3,21.1,TRUE
+SEAT,Leon,Family hatchback,48347,13.8,1.06,29786,24.1,-11.8,TRUE
+SEAT,Mii,City car,2192,11.0,0.85,17953,21.3,-2.4,TRUE
+SEAT,Tarraco,Family SUV,6274,13.9,1.07,31160,15.0,6.4,TRUE
+SEAT,Toledo,Family hatchback,923,13.2,1.02,27112,29.9,7.9,FALSE
+Skoda,Citigo,City car,8660,9.1,0.7,17908,18.8,-6.7,TRUE
+Skoda,Fabia,Small car,37586,13.2,1.02,22634,29.6,2.4,TRUE
+Skoda,Kamiq,Small SUV,8822,11.1,0.85,24330,11.1,-5.2,TRUE
+Skoda,Karoq,Family SUV,39243,9.1,0.7,27109,9.9,-29.1,TRUE
+Skoda,Kodiaq,Family SUV,22595,10.2,0.78,32360,11.3,-29.0,TRUE
+Skoda,Octavia,Family hatchback,44958,11.8,0.91,36063,25.0,-15.0,TRUE
+Skoda,Rapid,Family hatchback,2046,14.5,1.12,29074,24.0,1.1,TRUE
+Skoda,Scala,Family hatchback,5033,11.8,0.91,25455,12.3,-0.9,TRUE
+Skoda,Superb,Large family car,17484,14.5,1.12,40066,22.1,-13.8,TRUE
+Smart,Forfour,City car,4264,14.4,1.11,16842,25.8,28.2,TRUE
+Smart,Fortwo,City car,4035,11.4,0.88,14641,21.3,7.6,TRUE
+SsangYong,Korando,Family SUV,1974,18.2,1.4,24094,32.9,46.6,TRUE
+SsangYong,Rexton,Large SUV,805,17.5,1.35,28948,37.7,40.6,FALSE
+SsangYong,Rodius,MPV and people carrier,381,25.2,1.94,29674,38.8,65.2,FALSE
+SsangYong,Tivoli,Small SUV,2059,18.1,1.39,22071,27.1,54.1,TRUE
+Subaru,Forester,Family SUV,2214,9.6,0.74,25716,30.3,-9.5,TRUE
+Subaru,Impreza,Family hatchback,431,12.8,0.98,29957,26.5,-35.1,FALSE
+Subaru,Outback,Large family car,1468,9.7,0.75,29493,26.8,-14.4,TRUE
+Subaru,XV,Small SUV,2114,8.1,0.62,23556,18.2,-13.5,TRUE
+Suzuki,Baleno,Small car,2094,13.3,1.02,21612,23.0,40.5,TRUE
+Suzuki,Celerio,City car,4866,10.9,0.84,15898,14.6,-10.1,TRUE
+Suzuki,Ignis,Small car,12000,10.0,0.77,17283,23.8,8.0,TRUE
+Suzuki,Jimny,Small SUV,2447,7.2,0.55,17096,31.4,-4.9,TRUE
+Suzuki,Swift,Small car,26933,10.9,0.84,21323,29.0,6.6,TRUE
+Suzuki,SX4,Family hatchback,5159,9.5,0.73,22059,29.0,4.5,TRUE
+Suzuki,Vitara,Small SUV,27414,9.6,0.74,24221,14.9,-14.0,TRUE
+Tesla,Model 3,Large family car,38138,16.1,1.24,35808,16.5,14.5,TRUE
+Tesla,Model S,Executive car,3006,15.1,1.16,36628,17.6,-14.7,TRUE
+Tesla,Model X,Large SUV,3260,16.4,1.26,34231,17.7,4.0,TRUE
+Toyota,Alphard,MPV and people carrier,1406,31.1,2.39,79862,25.9,-23.7,FALSE
+Toyota,Auris,Family hatchback,10687,15.5,1.19,30864,26.1,-11.6,TRUE
+Toyota,Avensis,Large family car,654,12.8,0.98,47770,33.6,-12.2,FALSE
+Toyota,Aygo,City car,53243,9.6,0.74,17581,24.6,0.1,TRUE
+Toyota,C-HR,Small SUV,48194,11.1,0.85,27617,14.6,-3.9,TRUE
+Toyota,Corolla,Family hatchback,36462,11.2,0.86,32467,32.9,-9.3,TRUE
+Toyota,Estima,MPV and people carrier,2009,27.3,2.1,100097,22.9,-31.5,FALSE
+Toyota,GT86,Sports car and convertible,908,5.5,0.42,19163,14.9,-37.5,FALSE
+Toyota,Hilux,Pickup,15852,18.4,1.42,41995,32.5,6.7,FALSE
+Toyota,Land Cruiser,Large SUV,1572,13.5,1.04,32511,29.8,-23.2,TRUE
+Toyota,Prius,Family hatchback,31854,13.3,1.02,62269,22.0,-26.6,FALSE
+Toyota,Prius+,MPV and people carrier,971,12.0,0.92,70819,16.8,-35.5,FALSE
+Toyota,Proace,Van,4948,25.7,1.98,45051,32.0,53.2,FALSE
+Toyota,RAV4,Family SUV,27322,8.8,0.68,29482,26.1,-20.0,TRUE
+Toyota,Verso,MPV and people carrier,511,14.7,1.13,26973,27.4,-9.6,FALSE
+Toyota,Yaris,Small car,72611,10.8,0.83,19365,29.1,-1.1,TRUE
+Vauxhall,Adam,City car,8359,18.8,1.45,19061,27.7,33.5,TRUE
+Vauxhall,Astra,Family hatchback,49250,13.9,1.07,28766,34.7,5.4,TRUE
+Vauxhall,Combo,Van,33932,29.8,2.29,41616,42.1,29.6,FALSE
+Vauxhall,Corsa,Small car,142306,19.0,1.46,22991,36.7,27.1,TRUE
+Vauxhall,Crossland,Small SUV,45987,11.6,0.89,24103,14.6,10.6,TRUE
+Vauxhall,Grandland,Family SUV,54323,11.8,0.91,27569,14.3,2.7,TRUE
+Vauxhall,Insignia,Large family car,18301,18.4,1.42,41233,31.5,3.1,TRUE
+Vauxhall,Mokka,Small SUV,46247,12.3,0.95,24049,25.6,25.0,TRUE
+Vauxhall,Movano,Van,697,29.6,2.28,42053,39.4,15.9,FALSE
+Vauxhall,Viva,City car,7882,11.5,0.88,16003,15.5,-0.4,TRUE
+Vauxhall,Vivaro,Van,29850,25.1,1.93,49942,44.1,36.4,FALSE
+Vauxhall,Zafira,MPV and people carrier,2921,19.2,1.48,26269,38.5,10.8,TRUE
+Volkswagen,Amarok,Pickup,6523,14.0,1.08,45462,22.8,-9.0,FALSE
+Volkswagen,Arteon,Large family car,5314,13.6,1.05,32727,13.5,-13.7,TRUE
+Volkswagen,Beetle,Family hatchback,630,13.3,1.02,19495,42.0,18.7,FALSE
+Volkswagen,Caddy,Van,25069,19.2,1.48,42575,31.6,1.6,FALSE
+Volkswagen,California,Campervan,2963,10.3,0.79,22746,17.7,-18.1,FALSE
+Volkswagen,Caravelle,MPV and people carrier,2029,16.5,1.27,31559,34.5,-1.2,TRUE
+Volkswagen,Crafter,Van,979,15.1,1.16,39319,30.7,-4.2,FALSE
+Volkswagen,e-Golf,Family hatchback,6249,12.7,0.98,25335,13.4,3.4,TRUE
+Volkswagen,Golf,Family hatchback,139778,10.3,0.79,28605,26.9,-14.7,TRUE
+Volkswagen,Passat,Large family car,21619,13.2,1.02,44786,29.7,-13.4,TRUE
+Volkswagen,Polo,Small car,97098,12.0,0.92,23293,33.4,15.9,TRUE
+Volkswagen,Scirocco,Family hatchback,320,10.0,0.77,24279,29.7,-6.9,FALSE
+Volkswagen,Sharan,MPV and people carrier,10142,15.3,1.18,43144,26.1,-7.3,TRUE
+Volkswagen,T-Cross,Small SUV,14210,10.2,0.78,22472,11.1,-6.5,TRUE
+Volkswagen,T-Roc,Small SUV,52932,8.7,0.67,26492,9.5,-30.3,TRUE
+Volkswagen,Tiguan,Family SUV,84673,11.3,0.87,29851,18.4,-21.7,TRUE
+Volkswagen,Touareg,Large SUV,6721,9.8,0.75,33733,24.4,-21.6,TRUE
+Volkswagen,Touran,MPV and people carrier,7754,13.7,1.05,28962,33.5,-5.6,TRUE
+Volkswagen,Transporter,Van,47188,16.9,1.3,37485,32.5,-2.5,FALSE
+Volkswagen,up!,City car,20889,9.6,0.74,16792,18.9,-8.6,TRUE
+Volvo,S60,Executive car,2839,11.7,0.9,27528,29.5,-14.4,TRUE
+Volvo,S90,Executive car,4692,10.7,0.82,33874,12.2,-27.7,TRUE
+Volvo,V40,Family hatchback,17840,14.3,1.1,26171,26.4,10.8,TRUE
+Volvo,V60,Executive car,11087,13.5,1.04,33627,22.5,-14.2,TRUE
+Volvo,V90,Executive car,9709,13.3,1.02,35150,15.0,-12.5,TRUE
+Volvo,XC40,Small SUV,47978,9.4,0.72,28169,10.1,-25.5,TRUE
+Volvo,XC60,Family SUV,28026,10.0,0.77,32243,20.4,-19.2,TRUE
+Volvo,XC90,Large SUV,17369,13.3,1.02,34991,28.8,-9.5,TRUE
