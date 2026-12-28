@@ -90,6 +90,7 @@ Our over-arching goal for TidyTuesday is to provide real-world datasets so that 
 |49|2026-12-08|[Shelter lifesaving by state in 2025](data/2026/2026-12-08/readme.md)|[Shelter Lifesaving by State, 2025](https://doi.org/10.5281/zenodo.24297214)|[Shelter Lifesaving by State: How Close Is Each State to No-Kill?](https://wagopedia.com/research/shelter-lifesaving-by-state/)|
 |50|2026-12-15|[Time magazine Person of the Year](data/2026/2026-12-15/readme.md)|[Time Person of the Year](https://en.wikipedia.org/wiki/Time_Person_of_the_Year#)|[Time Person of the Year](https://en.wikipedia.org/wiki/Time_Person_of_the_Year#)|
 |51|2026-12-22|[Reported Treasure Finds](data/2026/2026-12-22/readme.md)|[Treasure and portable antiquities statistics](https://www.gov.uk/government/collections/treasure-and-portable-antiquities-statistics)|[Looking for Treasure...](https://bigbookoftorcs.com/2025/11/04/looking-for-treasure/)|
+|52|2026-12-29|[Open Access Article Processing Charges](data/2026/2026-12-29/readme.md)|[Zenodo](https://zenodo.org/records/7086420?preview_file=undefined)|[The oligopoly’s shift to open access: How the big five academic publishers profit from article processing charges](https://direct.mit.edu/qss/article/4/4/778/118070/The-oligopoly-s-shift-to-open-access-How-the-big)|
 
 ***  
 
