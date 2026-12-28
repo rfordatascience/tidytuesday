@@ -17,3 +17,4 @@
 |apc_ upper       |character |Upper estimate of APC for this journal and year. |
 |apc_upper_source |character |Datasource for determining upper estimate of APC for this journal and year. |
 |notes            |character |Additional information about retrieving APC. |
+

@@ -13,3 +13,4 @@ until 2018, along with breakdowns by country and discipline.
 - Which publishers make the most from APCs, and does it come from gold or hybrid journals?
 - How have APCs changed over this period?
 - Which disciplines pay the most to publish open access?
+
